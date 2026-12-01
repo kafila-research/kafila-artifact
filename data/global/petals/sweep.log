@@ -1,0 +1,433 @@
+
+[1m== petals fleet[0m
+   a6000      86cee111c03f  cuda:0
+   5090a      cf1e00ba6a43  cuda:0
+   3090b      45d6e2691cf0  cuda:0
+   4090       6563242db76a  cuda:0
+   3090       cdbcc21c0ffa  cuda:0
+   5080       0ad9a4deac98  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_petals_s1[0m
+   swarm /ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv
+   5090a serves blocks 25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42
+   3090b: the server exited: RuntimeError: DHTNode bootstrap failed: none of the initial_peers responded to a ping. (set ensure_bootstrap_success=False to ignore)
+   not recorded, so it is tried again
+   trying llama-3.3-70b_k7_petals_s1 again (1 of 1)
+
+[1m== llama-3.3-70b_k7_petals_s1[0m
+   swarm /ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv
+   5090a serves blocks 25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42
+   3090b: the server exited: RuntimeError: DHTNode bootstrap failed: none of the initial_peers responded to a ping. (set ensure_bootstrap_success=False to ignore)
+   not recorded, so it is tried again
+   llama-3.3-70b_k7_petals: 5 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      86cee111c03f  cuda:0
+   5090a      cf1e00ba6a43  cuda:0
+   3090b      45d6e2691cf0  cuda:0
+   4090       6563242db76a  cuda:0
+   3090       cdbcc21c0ffa  cuda:0
+   5080       0ad9a4deac98  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_petals_s2[0m
+   swarm /ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv
+
+interrupted
+
+[1m== petals fleet[0m
+   a6000      86cee111c03f  cuda:0
+   5090a      cf1e00ba6a43  cuda:0
+   3090b      45d6e2691cf0  cuda:0
+   4090       6563242db76a  cuda:0
+   3090       cdbcc21c0ffa  cuda:0
+   5080       0ad9a4deac98  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_petals_s1[0m
+   swarm /ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv
+   5090a serves blocks 25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42
+   3090b: the server exited: RuntimeError: DHTNode bootstrap failed: none of the initial_peers responded to a ping. (set ensure_bootstrap_success=False to ignore)
+   not recorded, so it is tried again
+   trying llama-3.3-70b_k7_petals_s1 again (1 of 1)
+
+[1m== llama-3.3-70b_k7_petals_s1[0m
+   swarm /ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv
+   5090a serves blocks 25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42
+
+interrupted
+
+[1m== petals fleet[0m
+   a6000      86cee111c03f  cuda:0
+   5090a      cf1e00ba6a43  cuda:0
+   4090       6563242db76a  cuda:0
+   3090       cdbcc21c0ffa  cuda:0
+   3090b      45d6e2691cf0  cuda:0
+   5080       0ad9a4deac98  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_petals_s1[0m
+   swarm /ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv
+   5090a serves blocks 25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42
+
+[1m== petals fleet[0m
+   a6000      86cee111c03f  cuda:0
+   5090a      cf1e00ba6a43  cuda:0
+   3090b      d17fafd97fe0  cuda:0
+   4090       6563242db76a  cuda:0
+   3090       cdbcc21c0ffa  cuda:0
+   5080       0ad9a4deac98  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_petals_s1[0m
+   swarm /ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv
+   5090a serves blocks 25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42
+   3090b serves blocks 43,44,45,46,47,48,49,50,51,52,53,54,55
+   4090 serves blocks 56,57,58,59,60,61,62,63,64,65,66,67,68
+   3090 serves blocks 67,68,69,70,71,72,73,74,75,76,77,78,79
+   5080 serves blocks 56,57,58,59,60,61,62,63
+   mac serves blocks 57,58,59,60,61,62,63,64,65,66
+   swarm formed in 2669s
+     run: 0.2 tok/s, 64 tokens, ttft 16.555s
+     run: 0.2 tok/s, 64 tokens, ttft 13.03s
+     run: 0.2 tok/s, 64 tokens, ttft 14.041s
+     run: 0.2 tok/s, 64 tokens, ttft 24.255s
+     run: 0.2 tok/s, 64 tokens, ttft 21.5s
+     load 1: 0.23 aggregate tok/s from 1 client(s)
+     load 4: 0.91 aggregate tok/s from 4 client(s)
+   wrote /Users/user/kafila-tierb2-results/petals/llama-3.3-70b_k7_petals_s1.json
+   pipeline util 43%, bottleneck 70.1ms (a6000 [0,25)), compute 181.0ms of a 4191.0ms token over 6 stages
+   llama-3.3-70b_k7_petals: 4 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      86cee111c03f  cuda:0
+   5090a      cf1e00ba6a43  cuda:0
+   3090b      d17fafd97fe0  cuda:0
+   4090       6563242db76a  cuda:0
+   3090       cdbcc21c0ffa  cuda:0
+   5080       0ad9a4deac98  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== stopping: one session per system first (user, 2026-11-30 16:00): Petals stops after session 1[0m
+
+[1m== petals fleet[0m
+   a6000      86cee111c03f  cuda:0
+   5090a      cf1e00ba6a43  cuda:0
+   3090b      d17fafd97fe0  cuda:0
+   4090       6563242db76a  cuda:0
+   3090       cdbcc21c0ffa  cuda:0
+   5080       0ad9a4deac98  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   llama-3.3-70b_k7_petals: 4 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      86cee111c03f  cuda:0
+   5090a      cf1e00ba6a43  cuda:0
+   3090b      d17fafd97fe0  cuda:0
+   4090       6563242db76a  cuda:0
+   3090       cdbcc21c0ffa  cuda:0
+   5080       0ad9a4deac98  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_petals_s2[0m
+   swarm /ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv
+   5090a serves blocks 25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42
+   3090b serves blocks 43,44,45,46,47,48,49,50,51,52,53,54,55
+   4090 serves blocks 56,57,58,59,60,61,62,63,64,65,66,67,68
+   3090: the server exited: RuntimeError: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Se
+   not recorded, so it is tried again
+   trying llama-3.3-70b_k7_petals_s2 again (1 of 1)
+
+[1m== llama-3.3-70b_k7_petals_s2[0m
+   swarm /ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv
+   5090a serves blocks 25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42
+   3090b serves blocks 43,44,45,46,47,48,49,50,51,52,53,54,55
+   4090 serves blocks 56,57,58,59,60,61,62,63,64,65,66,67,68
+
+interrupted
+
+[1m== petals fleet[0m
+   a6000      86cee111c03f  cuda:0
+   5090a      cf1e00ba6a43  cuda:0
+   3090b      d17fafd97fe0  cuda:0
+   4090       6563242db76a  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       0ad9a4deac98  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   llama-3.3-70b_k7_petals: 4 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      86cee111c03f  cuda:0
+   5090a      cf1e00ba6a43  cuda:0
+   3090b      d17fafd97fe0  cuda:0
+   4090       6563242db76a  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       0ad9a4deac98  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_petals_s2[0m
+   swarm /ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv
+   5090a serves blocks 25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42
+   3090b serves blocks 43,44,45,46,47,48,49,50,51,52,53,54,55
+   4090 serves blocks 56,57,58,59,60,61,62,63,64,65,66,67,68
+   3090 serves blocks 67,68,69,70,71,72,73,74,75,76,77,78,79
+   5080 serves blocks 56,57,58,59,60,61,62,63
+   mac serves blocks 64,65,66,67,68,69,70,71,72,73
+   swarm formed in 1449s
+     run: 0.2 tok/s, 64 tokens, ttft 60.897s
+     run: 0.2 tok/s, 64 tokens, ttft 59.103s
+     run: 0.2 tok/s, 64 tokens, ttft 94.233s
+     run: 0.2 tok/s, 64 tokens, ttft 21.524s
+     run: 0.2 tok/s, 64 tokens, ttft 40.287s
+     load 1: 0.26 aggregate tok/s from 1 client(s)
+     load 4: 0.95 aggregate tok/s from 4 client(s)
+   wrote /Users/user/kafila-tierb2-results/petals/llama-3.3-70b_k7_petals_s2.json
+   pipeline util 44%, bottleneck 69.0ms (a6000 [0,25)), compute 180.8ms of a 3697.0ms token over 6 stages
+   llama-3.3-70b_k7_petals: 3 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      86cee111c03f  cuda:0
+   5090a      cf1e00ba6a43  cuda:0
+   3090b      d17fafd97fe0  cuda:0
+   4090       6563242db76a  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       0ad9a4deac98  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_petals_s3[0m
+   swarm /ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv
+   5090a serves blocks 25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42
+   3090b serves blocks 43,44,45,46,47,48,49,50,51,52,53,54,55
+   4090 serves blocks 56,57,58,59,60,61,62,63,64,65,66,67,68
+   3090 serves blocks 67,68,69,70,71,72,73,74,75,76,77,78,79
+   5080 serves blocks 56,57,58,59,60,61,62,63
+   mac serves blocks 64,65,66,67,68,69,70,71,72,73
+   swarm formed in 617s
+     run: 0.3 tok/s, 64 tokens, ttft 27.149s
+     run: 0.4 tok/s, 64 tokens, ttft 21.557s
+     run: 0.3 tok/s, 64 tokens, ttft 28.711s
+     run: 0.3 tok/s, 64 tokens, ttft 32.52s
+     run: 0.3 tok/s, 64 tokens, ttft 34.554s
+     load 1: 0.34 aggregate tok/s from 1 client(s)
+     load 4: 1.13 aggregate tok/s from 4 client(s)
+   wrote /Users/user/kafila-tierb2-results/petals/llama-3.3-70b_k7_petals_s3.json
+   pipeline util 44%, bottleneck 68.7ms (a6000 [0,25)), compute 181.2ms of a 2540.8ms token over 6 stages
+   llama-3.3-70b_k7_petals: 2 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      86cee111c03f  cuda:0
+   5090a      cf1e00ba6a43  cuda:0
+   3090b      d17fafd97fe0  cuda:0
+   4090       6563242db76a  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       0ad9a4deac98  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_petals_s4[0m
+   swarm /ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv
+   5090a serves blocks 25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42
+   3090b serves blocks 43,44,45,46,47,48,49,50,51,52,53,54,55
+   4090 serves blocks 56,57,58,59,60,61,62,63,64,65,66,67,68
+   3090 serves blocks 67,68,69,70,71,72,73,74,75,76,77,78,79
+   5080 serves blocks 56,57,58,59,60,61,62,63
+   mac serves blocks 64,65,66,67,68,69,70,71,72,73
+   swarm formed in 595s
+     run: 0.3 tok/s, 64 tokens, ttft 38.5s
+     run: 0.3 tok/s, 64 tokens, ttft 30.6s
+     run: 0.4 tok/s, 64 tokens, ttft 28.231s
+     run: 0.3 tok/s, 64 tokens, ttft 28.874s
+     run: 0.3 tok/s, 64 tokens, ttft 33.289s
+     load 1: 0.34 aggregate tok/s from 1 client(s)
+     load 4: 0.92 aggregate tok/s from 4 client(s)
+   wrote /Users/user/kafila-tierb2-results/petals/llama-3.3-70b_k7_petals_s4.json
+   pipeline util 44%, bottleneck 68.9ms (a6000 [0,25)), compute 181.0ms of a 2499.6ms token over 6 stages
+   llama-3.3-70b_k7_petals: 1 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      86cee111c03f  cuda:0
+   5090a      cf1e00ba6a43  cuda:0
+   3090b      d17fafd97fe0  cuda:0
+   4090       6563242db76a  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       0ad9a4deac98  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_petals_s5[0m
+   swarm /ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv
+   5090a serves blocks 25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42
+   3090b serves blocks 43,44,45,46,47,48,49,50,51,52,53,54,55
+   4090 serves blocks 56,57,58,59,60,61,62,63,64,65,66,67,68
+   3090 serves blocks 67,68,69,70,71,72,73,74,75,76,77,78,79
+   5080 serves blocks 56,57,58,59,60,61,62,63
+   mac serves blocks 64,65,66,67,68,69,70,71,72,73
+   swarm formed in 591s
+     run: 0.3 tok/s, 64 tokens, ttft 26.896s
+     run: 0.3 tok/s, 64 tokens, ttft 28.426s
+     run: 0.4 tok/s, 64 tokens, ttft 22.699s
+     run: 0.3 tok/s, 64 tokens, ttft 35.559s
+     run: 0.3 tok/s, 64 tokens, ttft 33.523s
+     load 1: 0.35 aggregate tok/s from 1 client(s)
+     load 4: 1.10 aggregate tok/s from 4 client(s)
+   wrote /Users/user/kafila-tierb2-results/petals/llama-3.3-70b_k7_petals_s5.json
+   pipeline util 44%, bottleneck 68.9ms (a6000 [0,25)), compute 180.9ms of a 2538.8ms token over 6 stages
+   llama-3.3-70b_k7_petals: 5/5 sessions, 0.35 tok/s
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      f9f66240b393  cuda:0
+   5090a      51d681002baa  cuda:0
+   3090b      335e3b3820e3  cuda:0
+   4090       d63e0b77027c  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       8853d5fdf0c9  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   skip llama-3.3-70b_k7_petals (recorded)
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      f9f66240b393  cuda:0
+   5090a      51d681002baa  cuda:0
+   3090b      335e3b3820e3  cuda:0
+   4090       d63e0b77027c  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       8853d5fdf0c9  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   skip llama-3.3-70b_k7_petals (recorded)
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      f9f66240b393  cuda:0
+   5090a      51d681002baa  cuda:0
+   3090b      335e3b3820e3  cuda:0
+   4090       d63e0b77027c  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       8853d5fdf0c9  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   skip llama-3.3-70b_k7_petals (recorded)
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      f9f66240b393  cuda:0
+   5090a      51d681002baa  cuda:0
+   3090b      335e3b3820e3  cuda:0
+   4090       d63e0b77027c  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       8853d5fdf0c9  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   skip llama-3.3-70b_k7_petals (recorded)
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      f9f66240b393  cuda:0
+   5090a      51d681002baa  cuda:0
+   3090b      335e3b3820e3  cuda:0
+   4090       d63e0b77027c  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       8853d5fdf0c9  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   skip llama-3.3-70b_k7_petals (recorded)
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      f9f66240b393  cuda:0
+   5090a      51d681002baa  cuda:0
+   3090b      335e3b3820e3  cuda:0
+   4090       d63e0b77027c  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       8853d5fdf0c9  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   skip llama-3.3-70b_k7_petals (recorded)
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      f9f66240b393  cuda:0
+   5090a      51d681002baa  cuda:0
+   3090b      335e3b3820e3  cuda:0
+   4090       d63e0b77027c  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       8853d5fdf0c9  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   skip llama-3.3-70b_k7_petals (recorded)
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      f9f66240b393  cuda:0
+   5090a      51d681002baa  cuda:0
+   3090b      335e3b3820e3  cuda:0
+   4090       d63e0b77027c  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       8853d5fdf0c9  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   skip llama-3.3-70b_k7_petals (recorded)
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      f9f66240b393  cuda:0
+   5090a      51d681002baa  cuda:0
+   3090b      335e3b3820e3  cuda:0
+   4090       d63e0b77027c  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       8853d5fdf0c9  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   skip llama-3.3-70b_k7_petals (recorded)
+
+[1m== done[0m
+
+[1m== petals fleet[0m
+   a6000      f9f66240b393  cuda:0
+   5090a      51d681002baa  cuda:0
+   3090b      335e3b3820e3  cuda:0
+   4090       d63e0b77027c  cuda:0
+   3090       a9f5b32c5af4  cuda:0
+   5080       8853d5fdf0c9  cuda:0
+   mac        UML-Q4H4RL262G  mps:0
+   models: llama-3.3-70b=unsloth/Llama-3.3-70B-Instruct   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   skip llama-3.3-70b_k7_petals (recorded)
+
+[1m== done[0m

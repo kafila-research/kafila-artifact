@@ -1,0 +1,71 @@
+{
+ "started": "2026-09-07T21:02:28+10:00",
+ "product": {
+  "commit": "fb4039568974adb6732325ff211d26984766062d",
+  "clean": true
+ },
+ "harness": {
+  "commit": "2096a0174aaae3090b0da64181ac15fc5d20e1aa",
+  "clean": false
+ },
+ "rendezvous": "34.185.157.10:443",
+ "fleet": [
+  {
+   "name": "a100-prg",
+   "ssh": "cl075",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep"
+  },
+  {
+   "name": "rtx3090-tep",
+   "ssh": "cl080",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep"
+  },
+  {
+   "name": "rtx5090-arad",
+   "ssh": "cl095",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep"
+  },
+  {
+   "name": "l40s",
+   "ssh": "kafila-linux",
+   "serve": "9310",
+   "ring": "9311",
+   "store": "$HOME/sweep"
+  },
+  {
+   "name": "mac",
+   "ssh": "LOCAL",
+   "serve": "9400",
+   "ring": "9401",
+   "store": "/Users/user/.kafila-sweep"
+  }
+ ],
+ "models": [
+  "qwen3-8b",
+  "qwen3-14b"
+ ],
+ "allocations": [
+  "even",
+  "memory",
+  "planner",
+  "pinned",
+  "counted"
+ ],
+ "concurrency": 4,
+ "context": null,
+ "loads": [
+  1,
+  4
+ ],
+ "tokens": 64,
+ "repeats": 5,
+ "prompt": "The capital of France is",
+ "sessions": 5,
+ "weights": "bf16, unquantized"
+}

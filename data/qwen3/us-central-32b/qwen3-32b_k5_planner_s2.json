@@ -1,0 +1,328 @@
+{
+ "cell": "qwen3-32b_k5_planner_s2",
+ "model": "qwen3-32b",
+ "k": 5,
+ "allocation": "planner",
+ "formed": true,
+ "ready_s": 29,
+ "context": 16384,
+ "concurrency": 4,
+ "runs": [
+  {
+   "tokens": 65,
+   "seconds": 9.223,
+   "ttft_s": 2.543,
+   "decode_tok_s": 9.58,
+   "tok_s": 7.05,
+   "text": " Paris. What is the capital of Germany? The capital of Germany is Berlin. Berlin is the largest city in Germany and serves as the political, cultural, and economic center of the country. It became the capital of the reunified Germany in 1990 after the fall of the Berlin Wall and the reunification"
+  },
+  {
+   "tokens": 65,
+   "seconds": 7.063,
+   "ttft_s": 0.371,
+   "decode_tok_s": 9.56,
+   "tok_s": 9.2,
+   "text": " Paris. What is the capital of Germany? The capital of Germany is Berlin. Berlin is the largest city in Germany and serves as the political, cultural, and economic center of the country. It became the capital of the reunified Germany in 1990 after the fall of the Berlin Wall and the reunification"
+  },
+  {
+   "tokens": 65,
+   "seconds": 7.083,
+   "ttft_s": 0.362,
+   "decode_tok_s": 9.52,
+   "tok_s": 9.18,
+   "text": " Paris. What is the capital of Germany? The capital of Germany is Berlin. Berlin is the largest city in Germany and serves as the political, cultural, and economic center of the country. It became the capital of the reunified Germany in 1990 after the fall of the Berlin Wall and the reunification"
+  },
+  {
+   "tokens": 65,
+   "seconds": 7.029,
+   "ttft_s": 0.356,
+   "decode_tok_s": 9.59,
+   "tok_s": 9.25,
+   "text": " Paris. What is the capital of Germany? The capital of Germany is Berlin. Berlin is the largest city in Germany and serves as the political, cultural, and economic center of the country. It became the capital of the reunified Germany in 1990 after the fall of the Berlin Wall and the reunification"
+  },
+  {
+   "tokens": 65,
+   "seconds": 6.999,
+   "ttft_s": 0.358,
+   "decode_tok_s": 9.64,
+   "tok_s": 9.29,
+   "text": " Paris. What is the capital of Germany? The capital of Germany is Berlin. Berlin is the largest city in Germany and serves as the political, cultural, and economic center of the country. It became the capital of the reunified Germany in 1990 after the fall of the Berlin Wall and the reunification"
+  }
+ ],
+ "tok_s_median": 9.25,
+ "deterministic": true,
+ "text": " Paris. What is the capital of Germany? The capital of Germany is Berlin. Berlin is the largest city in Germany and serves as the political, cultural, and economic center of the country. It became the capital of the reunified Germany in 1990 after the fall of the Berlin Wall and the reunification",
+ "loads": [
+  {
+   "concurrency": 1,
+   "clients_ok": 1,
+   "clients": 1,
+   "wall_s": 6.928,
+   "tokens_total": 65,
+   "aggregate_tok_s": 9.38,
+   "per_client_tok_s": 9.38,
+   "ttft_median_s": 0.353,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 6.927,
+     "ttft_s": 0.353,
+     "tok_s": 9.38
+    }
+   ]
+  },
+  {
+   "concurrency": 4,
+   "clients_ok": 4,
+   "clients": 4,
+   "wall_s": 6.937,
+   "tokens_total": 260,
+   "aggregate_tok_s": 37.48,
+   "per_client_tok_s": 9.37,
+   "ttft_median_s": 0.398,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 6.9,
+     "ttft_s": 0.351,
+     "tok_s": 9.42
+    },
+    {
+     "client": 1,
+     "tokens": 65,
+     "seconds": 6.9,
+     "ttft_s": 0.376,
+     "tok_s": 9.42
+    },
+    {
+     "client": 2,
+     "tokens": 65,
+     "seconds": 6.917,
+     "ttft_s": 0.398,
+     "tok_s": 9.4
+    },
+    {
+     "client": 3,
+     "tokens": 65,
+     "seconds": 6.934,
+     "ttft_s": 0.427,
+     "tok_s": 9.37
+    }
+   ]
+  }
+ ],
+ "circuit": {
+  "bottleneck_ms": 17.434692000000002,
+  "bottleneck_node": "[17,31)",
+  "ceiling_tok_s": 57.356906563075505,
+  "circuit_ms": 103.884951,
+  "compute_ms": 68.63520600000001,
+  "hop_bytes": 7065600,
+  "hops": 650,
+  "in_flight_ms": 35.249745,
+  "inconsistent": 0,
+  "per_user_tok_s": 9.626033322189274,
+  "prefill_chunks": 1,
+  "requests": 10,
+  "stages": [
+   {
+    "compute_ms": 11.687469,
+    "node": "[0,17)",
+    "p10_ms": 11.088749,
+    "p90_ms": 11.84966,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 17.434692000000002,
+    "node": "[17,31)",
+    "p10_ms": 17.032181,
+    "p90_ms": 17.654632,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 13.069464,
+    "node": "[31,39)",
+    "p10_ms": 12.800934,
+    "p90_ms": 13.635579,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 13.315318,
+    "node": "[39,47)",
+    "p10_ms": 12.713311,
+    "p90_ms": 13.774427000000001,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 13.128262999999999,
+    "node": "[47,64)",
+    "p10_ms": 12.022563,
+    "p90_ms": 13.629748000000001,
+    "tokens": 650
+   }
+  ],
+  "ttft_decode_ms": 104.16082899999999,
+  "ttft_max_ms": 2419.219209,
+  "ttft_min_ms": 240.922909,
+  "ttft_ms": 251.525328,
+  "ttft_prefill_ms": 148.56897899999998,
+  "ttft_requests": 10,
+  "ttft_series": [
+   {
+    "ms": 2419.219209,
+    "request": "1"
+   },
+   {
+    "ms": 258.5987,
+    "request": "2"
+   },
+   {
+    "ms": 249.874138,
+    "request": "3"
+   },
+   {
+    "ms": 245.232552,
+    "request": "4"
+   },
+   {
+    "ms": 246.780466,
+    "request": "5"
+   },
+   {
+    "ms": 243.481183,
+    "request": "6"
+   },
+   {
+    "ms": 240.922909,
+    "request": "7"
+   },
+   {
+    "ms": 251.525328,
+    "request": "8"
+   },
+   {
+    "ms": 275.558431,
+    "request": "9"
+   },
+   {
+    "ms": 303.300793,
+    "request": "a"
+   }
+  ],
+  "ttft_unsound": 0
+ },
+ "stages": [
+  {
+   "member": "a100-dm3",
+   "blocks": "[0,17)",
+   "held": 17,
+   "head": true,
+   "bandwidth_gbps": 937.6239260307327,
+   "predicted_ms": 19.383302150493797
+  },
+  {
+   "member": "rtx3090-il",
+   "blocks": "[17,31)",
+   "held": 14,
+   "head": false,
+   "bandwidth_gbps": 730.4123299982118,
+   "predicted_ms": 18.725499878077628
+  },
+  {
+   "member": "a6000-kc2",
+   "blocks": "[31,39)",
+   "held": 8,
+   "head": false,
+   "bandwidth_gbps": 425.9695526150044,
+   "predicted_ms": 18.355895727538584
+  },
+  {
+   "member": "a6000-kc1",
+   "blocks": "[39,47)",
+   "held": 8,
+   "head": false,
+   "bandwidth_gbps": 418.1287191561096,
+   "predicted_ms": 18.70448461267113
+  },
+  {
+   "member": "rtx5090-us",
+   "blocks": "[47,64)",
+   "held": 17,
+   "head": false,
+   "bandwidth_gbps": 906.604772072983,
+   "predicted_ms": 18.314712361582064
+  }
+ ],
+ "ordering": {
+  "by": "latency",
+  "circuit_latency_ms": 14,
+  "relayed_edges": 0,
+  "best_available": 0,
+  "checked_exhaustively": true,
+  "optimal": true
+ },
+ "edges": [
+  {
+   "observer": "a100-dm3",
+   "peer": "zfefpra",
+   "at": "50.40.161.201:47590",
+   "took": "8.759636512s"
+  },
+  {
+   "observer": "a100-dm3",
+   "peer": "sdqmbgq",
+   "at": "38.65.239.44:4302",
+   "took": "9.267306014s"
+  },
+  {
+   "observer": "rtx5090-us",
+   "peer": "6c3pmwy",
+   "at": "64.247.196.69:53213",
+   "took": "1.285128145s"
+  },
+  {
+   "observer": "rtx5090-us",
+   "peer": "3tqulqi",
+   "at": "216.81.248.55:40441",
+   "took": "1.28661963s"
+  },
+  {
+   "observer": "rtx3090-il",
+   "peer": "3tqulqi",
+   "at": "216.81.248.55:40441",
+   "took": "1.262683578s"
+  },
+  {
+   "observer": "rtx3090-il",
+   "peer": "uivaoei",
+   "at": "64.247.196.74:58333",
+   "took": "1.264567931s"
+  },
+  {
+   "observer": "a6000-kc1",
+   "peer": "uivaoei",
+   "at": "64.247.196.74:58333",
+   "took": "1.28750722s"
+  },
+  {
+   "observer": "a6000-kc1",
+   "peer": "sdqmbgq",
+   "at": "38.65.239.44:40720",
+   "took": "1.870531221s"
+  },
+  {
+   "observer": "a6000-kc2",
+   "peer": "6c3pmwy",
+   "at": "64.247.196.69:53213",
+   "took": "1.207536918s"
+  },
+  {
+   "observer": "a6000-kc2",
+   "peer": "zfefpra",
+   "at": "50.40.161.201:47590",
+   "took": "1.44193747s"
+  }
+ ]
+}

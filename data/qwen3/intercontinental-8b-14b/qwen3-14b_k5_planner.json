@@ -1,0 +1,2113 @@
+{
+ "cell": "qwen3-14b_k5_planner",
+ "model": "qwen3-14b",
+ "k": 5,
+ "allocation": "planner",
+ "formed": true,
+ "ready_s": 40,
+ "context": null,
+ "concurrency": 4,
+ "runs": [
+  {
+   "tokens": 65,
+   "seconds": 31.104,
+   "ttft_s": 3.75,
+   "decode_tok_s": 2.34,
+   "tok_s": 2.09,
+   "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+  },
+  {
+   "tokens": 65,
+   "seconds": 28.472,
+   "ttft_s": 2.381,
+   "decode_tok_s": 2.45,
+   "tok_s": 2.28,
+   "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+  },
+  {
+   "tokens": 65,
+   "seconds": 28.43,
+   "ttft_s": 2.357,
+   "decode_tok_s": 2.45,
+   "tok_s": 2.29,
+   "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+  },
+  {
+   "tokens": 65,
+   "seconds": 29.524,
+   "ttft_s": 2.367,
+   "decode_tok_s": 2.36,
+   "tok_s": 2.2,
+   "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+  },
+  {
+   "tokens": 65,
+   "seconds": 29.255,
+   "ttft_s": 2.498,
+   "decode_tok_s": 2.39,
+   "tok_s": 2.22,
+   "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+  }
+ ],
+ "tok_s_median": 2.28,
+ "deterministic": true,
+ "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part",
+ "loads": [
+  {
+   "concurrency": 1,
+   "clients_ok": 1,
+   "clients": 1,
+   "wall_s": 32.086,
+   "tokens_total": 65,
+   "aggregate_tok_s": 2.27,
+   "per_client_tok_s": 2.03,
+   "ttft_median_s": 2.371,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 32.084,
+     "ttft_s": 2.371,
+     "tok_s": 2.03
+    }
+   ]
+  },
+  {
+   "concurrency": 4,
+   "clients_ok": 4,
+   "clients": 4,
+   "wall_s": 33.137,
+   "tokens_total": 260,
+   "aggregate_tok_s": 9.05,
+   "per_client_tok_s": 1.96,
+   "ttft_median_s": 3.373,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 33.135,
+     "ttft_s": 3.502,
+     "tok_s": 1.96
+    },
+    {
+     "client": 1,
+     "tokens": 65,
+     "seconds": 32.765,
+     "ttft_s": 3.105,
+     "tok_s": 1.98
+    },
+    {
+     "client": 2,
+     "tokens": 65,
+     "seconds": 33.107,
+     "ttft_s": 3.373,
+     "tok_s": 1.96
+    },
+    {
+     "client": 3,
+     "tokens": 65,
+     "seconds": 32.764,
+     "ttft_s": 3.351,
+     "tok_s": 1.98
+    }
+   ]
+  }
+ ],
+ "circuit": {
+  "bottleneck_ms": 8.340375,
+  "bottleneck_node": "[33,34)",
+  "ceiling_tok_s": 119.89868561065899,
+  "circuit_ms": 409.29037600000004,
+  "compute_ms": 36.210618,
+  "hop_bytes": 7065600,
+  "hops": 650,
+  "in_flight_ms": 373.07975799999997,
+  "inconsistent": 0,
+  "per_user_tok_s": 2.443253148957502,
+  "prefill_chunks": 1,
+  "requests": 10,
+  "stages": [
+   {
+    "compute_ms": 5.517801,
+    "node": "[0,8)",
+    "p10_ms": 5.401621,
+    "p90_ms": 5.656873,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 8.287434999999999,
+    "node": "[8,16)",
+    "p10_ms": 7.868688000000001,
+    "p90_ms": 8.604773,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 8.171206999999999,
+    "node": "[16,33)",
+    "p10_ms": 7.787248,
+    "p90_ms": 8.576447,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 8.317042,
+    "node": "[33,34)",
+    "p10_ms": 7.186208000000001,
+    "p90_ms": 8.862125,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 6.152811,
+    "node": "[34,40)",
+    "p10_ms": 5.9352409999999995,
+    "p90_ms": 6.395249000000001,
+    "tokens": 650
+   }
+  ],
+  "ttft_decode_ms": 408.472399,
+  "ttft_max_ms": 3305.9538549999997,
+  "ttft_min_ms": 1934.0314329999999,
+  "ttft_ms": 2078.7777379999998,
+  "ttft_prefill_ms": 1643.587421,
+  "ttft_requests": 10,
+  "ttft_series": [
+   {
+    "ms": 3305.9538549999997,
+    "request": "1"
+   },
+   {
+    "ms": 1951.622943,
+    "request": "2"
+   },
+   {
+    "ms": 1934.0314329999999,
+    "request": "3"
+   },
+   {
+    "ms": 1949.4435239999998,
+    "request": "4"
+   },
+   {
+    "ms": 2070.184863,
+    "request": "5"
+   },
+   {
+    "ms": 1947.004079,
+    "request": "6"
+   },
+   {
+    "ms": 2618.738441,
+    "request": "7"
+   },
+   {
+    "ms": 2890.9178610000004,
+    "request": "8"
+   },
+   {
+    "ms": 3044.1574020000003,
+    "request": "9"
+   },
+   {
+    "ms": 2891.558609,
+    "request": "a"
+   }
+  ],
+  "ttft_unsound": 0
+ },
+ "stages": [
+  {
+   "member": "a100-prg",
+   "blocks": "[0,8)",
+   "held": 8,
+   "head": true,
+   "bandwidth_gbps": 824.7044342890136,
+   "predicted_ms": 8.319090192120315
+  },
+  {
+   "member": "rtx3090-tep",
+   "blocks": "[8,16)",
+   "held": 8,
+   "head": false,
+   "bandwidth_gbps": 654.5120734967032,
+   "predicted_ms": 8.101784236271143
+  },
+  {
+   "member": "rtx5090-arad",
+   "blocks": "[16,33)",
+   "held": 17,
+   "head": false,
+   "bandwidth_gbps": 1396.0996663475169,
+   "predicted_ms": 8.055197237546981
+  },
+  {
+   "member": "mac",
+   "blocks": "[33,34)",
+   "held": 1,
+   "head": false,
+   "bandwidth_gbps": 123.39496216910057,
+   "predicted_ms": 5.495582610387624
+  },
+  {
+   "member": "l40s",
+   "blocks": "[34,40)",
+   "held": 6,
+   "head": false,
+   "bandwidth_gbps": 525.878788148714,
+   "predicted_ms": 7.563067208957761
+  }
+ ],
+ "ordering": {
+  "by": "latency",
+  "circuit_latency_ms": 1364,
+  "relayed_edges": 5,
+  "best_available": 5,
+  "checked_exhaustively": true,
+  "optimal": true
+ },
+ "edges": [
+  {
+   "observer": "a100-prg",
+   "peer": "yuyqhjq",
+   "took": "20.647944712s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "a100-prg",
+   "peer": "mn3pvdi",
+   "took": "21.08132592s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx3090-tep",
+   "peer": "wfv7m5a",
+   "took": "20.386993928s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx3090-tep",
+   "peer": "63q4cqa",
+   "took": "21.216902393s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx5090-arad",
+   "peer": "yuyqhjq",
+   "took": "20.217146844s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx5090-arad",
+   "peer": "3rbcmlq",
+   "took": "21.272868568s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "l40s",
+   "peer": "3rbcmlq",
+   "at": "10.100.236.254:53371",
+   "took": "2.129285813s"
+  },
+  {
+   "observer": "l40s",
+   "peer": "63q4cqa",
+   "took": "20.778194134s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "mac",
+   "peer": "mn3pvdi",
+   "at": "172.26.147.110:50706",
+   "took": "2.358097709s"
+  },
+  {
+   "observer": "mac",
+   "peer": "wfv7m5a",
+   "took": "20.799440542s",
+   "reason": "no direct path; relaying"
+  }
+ ],
+ "sessions_formed": 5,
+ "sessions_attempted": 5,
+ "representative_session": 1,
+ "stable_across_sessions": {
+  "division": false,
+  "relayed_edges": true,
+  "divisions_seen": 2
+ },
+ "spread": {
+  "tok_s_median": {
+   "n": 5,
+   "min": 1.96,
+   "max": 2.32,
+   "median": 2.28,
+   "rel_range": 0.15789473684210523,
+   "stdev": 0.14696938456699063
+  },
+  "ready_s": {
+   "n": 5,
+   "min": 40,
+   "max": 41,
+   "median": 40,
+   "rel_range": 0.025,
+   "stdev": 0.4472135954999579
+  },
+  "circuit.bottleneck_ms": {
+   "n": 5,
+   "min": 8.302333,
+   "max": 8.461500000000001,
+   "median": 8.340375,
+   "rel_range": 0.019083914092591768,
+   "stdev": 0.0649362106663147
+  },
+  "circuit.compute_ms": {
+   "n": 5,
+   "min": 35.965571000000004,
+   "max": 36.447577,
+   "median": 36.210618,
+   "rel_range": 0.013311178505707868,
+   "stdev": 0.20379092317201014
+  },
+  "circuit.in_flight_ms": {
+   "n": 5,
+   "min": 363.96326600000003,
+   "max": 381.269878,
+   "median": 373.07975799999997,
+   "rel_range": 0.04638850441197073,
+   "stdev": 6.51636019097341
+  },
+  "circuit.circuit_ms": {
+   "n": 5,
+   "min": 399.928837,
+   "max": 417.716174,
+   "median": 409.29037600000004,
+   "rel_range": 0.04345896713681837,
+   "stdev": 6.705788280267427
+  },
+  "circuit.per_user_tok_s": {
+   "n": 5,
+   "min": 2.393970026164225,
+   "max": 2.5004448478917762,
+   "median": 2.443253148957502,
+   "rel_range": 0.04357911981940244,
+   "stdev": 0.040149913666741296
+  },
+  "circuit.ceiling_tok_s": {
+   "n": 5,
+   "min": 118.1823553743426,
+   "max": 120.44807164444018,
+   "median": 119.89868561065899,
+   "rel_range": 0.018896923336215024,
+   "stdev": 0.9242564229708665
+  },
+  "circuit.ttft_ms": {
+   "n": 5,
+   "min": 1937.9153000000001,
+   "max": 2618.738441,
+   "median": 2078.7777379999998,
+   "rel_range": 0.32751127191453494,
+   "stdev": 281.5807480612332
+  },
+  "circuit.ttft_prefill_ms": {
+   "n": 5,
+   "min": 1539.388446,
+   "max": 1797.4406090000002,
+   "median": 1643.587421,
+   "rel_range": 0.1570054380453915,
+   "stdev": 114.94215721559856
+  },
+  "circuit.ttft_decode_ms": {
+   "n": 5,
+   "min": 403.25911599999995,
+   "max": 440.40682,
+   "median": 408.472399,
+   "rel_range": 0.09094299661603338,
+   "stdev": 17.15077924791307
+  },
+  "circuit.hops": {
+   "n": 5,
+   "min": 650,
+   "max": 650,
+   "median": 650,
+   "rel_range": 0.0,
+   "stdev": 0.0
+  },
+  "circuit.hop_bytes": {
+   "n": 5,
+   "min": 7065600,
+   "max": 7065600,
+   "median": 7065600,
+   "rel_range": 0.0,
+   "stdev": 0.0
+  },
+  "circuit.requests": {
+   "n": 5,
+   "min": 10,
+   "max": 10,
+   "median": 10,
+   "rel_range": 0.0,
+   "stdev": 0.0
+  },
+  "aggregate_tok_s@1": {
+   "n": 5,
+   "min": 2.03,
+   "max": 2.31,
+   "median": 2.27,
+   "rel_range": 0.12334801762114549,
+   "stdev": 0.11502173707608494
+  },
+  "aggregate_tok_s@4": {
+   "n": 5,
+   "min": 6.49,
+   "max": 9.23,
+   "median": 9.05,
+   "rel_range": 0.3027624309392265,
+   "stdev": 1.1764692941169355
+  }
+ },
+ "sessions": [
+  {
+   "cell": "qwen3-14b_k5_planner_s1",
+   "model": "qwen3-14b",
+   "k": 5,
+   "allocation": "planner",
+   "formed": true,
+   "ready_s": 41,
+   "context": null,
+   "concurrency": 4,
+   "runs": [
+    {
+     "tokens": 65,
+     "seconds": 31.104,
+     "ttft_s": 3.75,
+     "decode_tok_s": 2.34,
+     "tok_s": 2.09,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 28.472,
+     "ttft_s": 2.381,
+     "decode_tok_s": 2.45,
+     "tok_s": 2.28,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 28.43,
+     "ttft_s": 2.357,
+     "decode_tok_s": 2.45,
+     "tok_s": 2.29,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 29.524,
+     "ttft_s": 2.367,
+     "decode_tok_s": 2.36,
+     "tok_s": 2.2,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 29.255,
+     "ttft_s": 2.498,
+     "decode_tok_s": 2.39,
+     "tok_s": 2.22,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    }
+   ],
+   "tok_s_median": 2.28,
+   "deterministic": true,
+   "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 32.086,
+     "tokens_total": 65,
+     "aggregate_tok_s": 2.03,
+     "per_client_tok_s": 2.03,
+     "ttft_median_s": 2.371,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 32.084,
+       "ttft_s": 2.371,
+       "tok_s": 2.03
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 33.137,
+     "tokens_total": 260,
+     "aggregate_tok_s": 7.85,
+     "per_client_tok_s": 1.96,
+     "ttft_median_s": 3.373,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 33.135,
+       "ttft_s": 3.502,
+       "tok_s": 1.96
+      },
+      {
+       "client": 1,
+       "tokens": 65,
+       "seconds": 32.765,
+       "ttft_s": 3.105,
+       "tok_s": 1.98
+      },
+      {
+       "client": 2,
+       "tokens": 65,
+       "seconds": 33.107,
+       "ttft_s": 3.373,
+       "tok_s": 1.96
+      },
+      {
+       "client": 3,
+       "tokens": 65,
+       "seconds": 32.764,
+       "ttft_s": 3.351,
+       "tok_s": 1.98
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 8.317042,
+    "bottleneck_node": "[33,34)",
+    "ceiling_tok_s": 120.23505472258046,
+    "circuit_ms": 417.716174,
+    "compute_ms": 36.446296000000004,
+    "hop_bytes": 7065600,
+    "hops": 650,
+    "in_flight_ms": 381.269878,
+    "inconsistent": 0,
+    "per_user_tok_s": 2.393970026164225,
+    "prefill_chunks": 1,
+    "requests": 10,
+    "stages": [
+     {
+      "compute_ms": 5.517801,
+      "node": "[0,8)",
+      "p10_ms": 5.401621,
+      "p90_ms": 5.656873,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.287434999999999,
+      "node": "[8,16)",
+      "p10_ms": 7.868688000000001,
+      "p90_ms": 8.604773,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.171206999999999,
+      "node": "[16,33)",
+      "p10_ms": 7.787248,
+      "p90_ms": 8.576447,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.317042,
+      "node": "[33,34)",
+      "p10_ms": 7.186208000000001,
+      "p90_ms": 8.862125,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 6.152811,
+      "node": "[34,40)",
+      "p10_ms": 5.9352409999999995,
+      "p90_ms": 6.395249000000001,
+      "tokens": 650
+     }
+    ],
+    "ttft_decode_ms": 433.582257,
+    "ttft_max_ms": 3305.9538549999997,
+    "ttft_min_ms": 1934.0314329999999,
+    "ttft_ms": 2618.738441,
+    "ttft_prefill_ms": 1731.318026,
+    "ttft_requests": 10,
+    "ttft_series": [
+     {
+      "ms": 3305.9538549999997,
+      "request": "1"
+     },
+     {
+      "ms": 1951.622943,
+      "request": "2"
+     },
+     {
+      "ms": 1934.0314329999999,
+      "request": "3"
+     },
+     {
+      "ms": 1949.4435239999998,
+      "request": "4"
+     },
+     {
+      "ms": 2070.184863,
+      "request": "5"
+     },
+     {
+      "ms": 1947.004079,
+      "request": "6"
+     },
+     {
+      "ms": 2618.738441,
+      "request": "7"
+     },
+     {
+      "ms": 2890.9178610000004,
+      "request": "8"
+     },
+     {
+      "ms": 3044.1574020000003,
+      "request": "9"
+     },
+     {
+      "ms": 2891.558609,
+      "request": "a"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a100-prg",
+     "blocks": "[0,8)",
+     "held": 8,
+     "head": true,
+     "bandwidth_gbps": 824.7044342890136,
+     "predicted_ms": 8.319090192120315
+    },
+    {
+     "member": "rtx3090-tep",
+     "blocks": "[8,16)",
+     "held": 8,
+     "head": false,
+     "bandwidth_gbps": 654.5120734967032,
+     "predicted_ms": 8.101784236271143
+    },
+    {
+     "member": "rtx5090-arad",
+     "blocks": "[16,33)",
+     "held": 17,
+     "head": false,
+     "bandwidth_gbps": 1396.0996663475169,
+     "predicted_ms": 8.055197237546981
+    },
+    {
+     "member": "mac",
+     "blocks": "[33,34)",
+     "held": 1,
+     "head": false,
+     "bandwidth_gbps": 123.39496216910057,
+     "predicted_ms": 5.495582610387624
+    },
+    {
+     "member": "l40s",
+     "blocks": "[34,40)",
+     "held": 6,
+     "head": false,
+     "bandwidth_gbps": 525.878788148714,
+     "predicted_ms": 7.563067208957761
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 1364,
+    "relayed_edges": 5,
+    "best_available": 5,
+    "checked_exhaustively": true,
+    "optimal": true
+   },
+   "edges": [
+    {
+     "observer": "a100-prg",
+     "peer": "yuyqhjq",
+     "took": "20.647944712s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "a100-prg",
+     "peer": "mn3pvdi",
+     "took": "21.08132592s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx3090-tep",
+     "peer": "wfv7m5a",
+     "took": "20.386993928s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx3090-tep",
+     "peer": "63q4cqa",
+     "took": "21.216902393s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx5090-arad",
+     "peer": "yuyqhjq",
+     "took": "20.217146844s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx5090-arad",
+     "peer": "3rbcmlq",
+     "took": "21.272868568s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "l40s",
+     "peer": "3rbcmlq",
+     "at": "10.100.236.254:53371",
+     "took": "2.129285813s"
+    },
+    {
+     "observer": "l40s",
+     "peer": "63q4cqa",
+     "took": "20.778194134s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "mac",
+     "peer": "mn3pvdi",
+     "at": "172.26.147.110:50706",
+     "took": "2.358097709s"
+    },
+    {
+     "observer": "mac",
+     "peer": "wfv7m5a",
+     "took": "20.799440542s",
+     "reason": "no direct path; relaying"
+    }
+   ],
+   "_session": 1
+  },
+  {
+   "cell": "qwen3-14b_k5_planner_s2",
+   "model": "qwen3-14b",
+   "k": 5,
+   "allocation": "planner",
+   "formed": true,
+   "ready_s": 40,
+   "context": null,
+   "concurrency": 4,
+   "runs": [
+    {
+     "tokens": 65,
+     "seconds": 30.109,
+     "ttft_s": 3.565,
+     "decode_tok_s": 2.41,
+     "tok_s": 2.16,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 28.824,
+     "ttft_s": 2.373,
+     "decode_tok_s": 2.42,
+     "tok_s": 2.26,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 29.577,
+     "ttft_s": 2.289,
+     "decode_tok_s": 2.35,
+     "tok_s": 2.2,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 29.185,
+     "ttft_s": 2.523,
+     "decode_tok_s": 2.4,
+     "tok_s": 2.23,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 28.796,
+     "ttft_s": 2.385,
+     "decode_tok_s": 2.42,
+     "tok_s": 2.26,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    }
+   ],
+   "tok_s_median": 2.26,
+   "deterministic": true,
+   "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 28.59,
+     "tokens_total": 65,
+     "aggregate_tok_s": 2.27,
+     "per_client_tok_s": 2.27,
+     "ttft_median_s": 2.549,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 28.589,
+       "ttft_s": 2.549,
+       "tok_s": 2.27
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 40.035,
+     "tokens_total": 260,
+     "aggregate_tok_s": 6.49,
+     "per_client_tok_s": 1.62,
+     "ttft_median_s": 2.659,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 39.715,
+       "ttft_s": 2.414,
+       "tok_s": 1.64
+      },
+      {
+       "client": 1,
+       "tokens": 65,
+       "seconds": 40.032,
+       "ttft_s": 2.696,
+       "tok_s": 1.62
+      },
+      {
+       "client": 2,
+       "tokens": 65,
+       "seconds": 39.443,
+       "ttft_s": 2.335,
+       "tok_s": 1.65
+      },
+      {
+       "client": 3,
+       "tokens": 65,
+       "seconds": 39.764,
+       "ttft_s": 2.659,
+       "tok_s": 1.63
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 8.461500000000001,
+    "bottleneck_node": "[33,34)",
+    "ceiling_tok_s": 118.1823553743426,
+    "circuit_ms": 409.29037600000004,
+    "compute_ms": 36.210618,
+    "hop_bytes": 7065600,
+    "hops": 650,
+    "in_flight_ms": 373.07975799999997,
+    "inconsistent": 0,
+    "per_user_tok_s": 2.443253148957502,
+    "prefill_chunks": 1,
+    "requests": 10,
+    "stages": [
+     {
+      "compute_ms": 5.46436,
+      "node": "[0,8)",
+      "p10_ms": 5.387755,
+      "p90_ms": 5.689654,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.059932,
+      "node": "[8,16)",
+      "p10_ms": 7.730094,
+      "p90_ms": 8.443734,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.194672,
+      "node": "[16,33)",
+      "p10_ms": 7.808879,
+      "p90_ms": 8.648713,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.461500000000001,
+      "node": "[33,34)",
+      "p10_ms": 7.249125,
+      "p90_ms": 8.851417,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 6.0301540000000005,
+      "node": "[34,40)",
+      "p10_ms": 5.950501,
+      "p90_ms": 6.524228,
+      "tokens": 650
+     }
+    ],
+    "ttft_decode_ms": 406.821956,
+    "ttft_max_ms": 3126.9935,
+    "ttft_min_ms": 1858.6973919999998,
+    "ttft_ms": 2078.7777379999998,
+    "ttft_prefill_ms": 1643.587421,
+    "ttft_requests": 10,
+    "ttft_series": [
+     {
+      "ms": 3126.9935,
+      "request": "1"
+     },
+     {
+      "ms": 1947.573099,
+      "request": "2"
+     },
+     {
+      "ms": 1858.6973919999998,
+      "request": "3"
+     },
+     {
+      "ms": 2078.7777379999998,
+      "request": "4"
+     },
+     {
+      "ms": 1966.345693,
+      "request": "5"
+     },
+     {
+      "ms": 2134.941649,
+      "request": "6"
+     },
+     {
+      "ms": 1921.340908,
+      "request": "7"
+     },
+     {
+      "ms": 1995.963729,
+      "request": "8"
+     },
+     {
+      "ms": 2246.668097,
+      "request": "9"
+     },
+     {
+      "ms": 2273.866951,
+      "request": "a"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a100-prg",
+     "blocks": "[0,8)",
+     "held": 8,
+     "head": true,
+     "bandwidth_gbps": 882.6541284984138,
+     "predicted_ms": 7.776820485017418
+    },
+    {
+     "member": "rtx3090-tep",
+     "blocks": "[8,16)",
+     "held": 8,
+     "head": false,
+     "bandwidth_gbps": 654.9618045898189,
+     "predicted_ms": 8.095739037627578
+    },
+    {
+     "member": "rtx5090-arad",
+     "blocks": "[16,33)",
+     "held": 17,
+     "head": false,
+     "bandwidth_gbps": 1373.1261213757223,
+     "predicted_ms": 8.188726240975
+    },
+    {
+     "member": "mac",
+     "blocks": "[33,34)",
+     "held": 1,
+     "head": false,
+     "bandwidth_gbps": 123.29644132182943,
+     "predicted_ms": 5.490551385727763
+    },
+    {
+     "member": "l40s",
+     "blocks": "[34,40)",
+     "held": 6,
+     "head": false,
+     "bandwidth_gbps": 513.9971090284729,
+     "predicted_ms": 7.749703696523546
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 1374,
+    "relayed_edges": 5,
+    "best_available": 5,
+    "checked_exhaustively": true,
+    "optimal": true
+   },
+   "edges": [
+    {
+     "observer": "a100-prg",
+     "peer": "hf5boea",
+     "took": "20.193869274s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "a100-prg",
+     "peer": "kwawfdq",
+     "took": "21.095482195s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx3090-tep",
+     "peer": "zeyvljq",
+     "took": "20.391973233s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx3090-tep",
+     "peer": "x4b4nfy",
+     "took": "20.761532594s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx5090-arad",
+     "peer": "hf5boea",
+     "took": "20.211656875s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx5090-arad",
+     "peer": "b7fg5mi",
+     "took": "21.284475477s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "l40s",
+     "peer": "b7fg5mi",
+     "at": "10.100.236.254:62439",
+     "took": "2.129170737s"
+    },
+    {
+     "observer": "l40s",
+     "peer": "x4b4nfy",
+     "took": "20.786141169s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "mac",
+     "peer": "kwawfdq",
+     "at": "172.26.147.110:39216",
+     "took": "2.347427167s"
+    },
+    {
+     "observer": "mac",
+     "peer": "zeyvljq",
+     "took": "20.806589375s",
+     "reason": "no direct path; relaying"
+    }
+   ],
+   "_session": 2
+  },
+  {
+   "cell": "qwen3-14b_k5_planner_s3",
+   "model": "qwen3-14b",
+   "k": 5,
+   "allocation": "planner",
+   "formed": true,
+   "ready_s": 40,
+   "context": null,
+   "concurrency": 4,
+   "runs": [
+    {
+     "tokens": 65,
+     "seconds": 29.985,
+     "ttft_s": 3.441,
+     "decode_tok_s": 2.41,
+     "tok_s": 2.17,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 34.235,
+     "ttft_s": 2.887,
+     "decode_tok_s": 2.04,
+     "tok_s": 1.9,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 33.167,
+     "ttft_s": 2.837,
+     "decode_tok_s": 2.11,
+     "tok_s": 1.96,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 34.261,
+     "ttft_s": 2.745,
+     "decode_tok_s": 2.03,
+     "tok_s": 1.9,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 30.552,
+     "ttft_s": 2.622,
+     "decode_tok_s": 2.29,
+     "tok_s": 2.13,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    }
+   ],
+   "tok_s_median": 1.96,
+   "deterministic": true,
+   "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 29.216,
+     "tokens_total": 65,
+     "aggregate_tok_s": 2.22,
+     "per_client_tok_s": 2.22,
+     "ttft_median_s": 2.508,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 29.214,
+       "ttft_s": 2.508,
+       "tok_s": 2.22
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 28.733,
+     "tokens_total": 260,
+     "aggregate_tok_s": 9.05,
+     "per_client_tok_s": 2.26,
+     "ttft_median_s": 2.689,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 28.501,
+       "ttft_s": 2.394,
+       "tok_s": 2.28
+      },
+      {
+       "client": 1,
+       "tokens": 65,
+       "seconds": 28.714,
+       "ttft_s": 2.689,
+       "tok_s": 2.26
+      },
+      {
+       "client": 2,
+       "tokens": 65,
+       "seconds": 28.367,
+       "ttft_s": 2.372,
+       "tok_s": 2.29
+      },
+      {
+       "client": 3,
+       "tokens": 65,
+       "seconds": 28.729,
+       "ttft_s": 2.708,
+       "tok_s": 2.26
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 8.392334,
+    "bottleneck_node": "[33,34)",
+    "ceiling_tok_s": 119.15636341451615,
+    "circuit_ms": 411.578204,
+    "compute_ms": 36.447577,
+    "hop_bytes": 7065600,
+    "hops": 650,
+    "in_flight_ms": 375.130627,
+    "inconsistent": 0,
+    "per_user_tok_s": 2.4296719075046065,
+    "prefill_chunks": 1,
+    "requests": 10,
+    "stages": [
+     {
+      "compute_ms": 5.585978,
+      "node": "[0,8)",
+      "p10_ms": 5.464049,
+      "p90_ms": 6.054221,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.257759,
+      "node": "[8,16)",
+      "p10_ms": 7.819812000000001,
+      "p90_ms": 8.544707,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.134898999999999,
+      "node": "[16,33)",
+      "p10_ms": 7.786857,
+      "p90_ms": 8.436815000000001,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.392334,
+      "node": "[33,34)",
+      "p10_ms": 7.157166,
+      "p90_ms": 8.85475,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 6.076607,
+      "node": "[34,40)",
+      "p10_ms": 5.939955,
+      "p90_ms": 6.339913,
+      "tokens": 650
+     }
+    ],
+    "ttft_decode_ms": 440.40682,
+    "ttft_max_ms": 2999.6272670000003,
+    "ttft_min_ms": 1958.2439969999998,
+    "ttft_ms": 2252.789374,
+    "ttft_prefill_ms": 1797.4406090000002,
+    "ttft_requests": 10,
+    "ttft_series": [
+     {
+      "ms": 2999.6272670000003,
+      "request": "1"
+     },
+     {
+      "ms": 2123.465105,
+      "request": "2"
+     },
+     {
+      "ms": 2388.028891,
+      "request": "3"
+     },
+     {
+      "ms": 2252.789374,
+      "request": "4"
+     },
+     {
+      "ms": 2173.5865049999998,
+      "request": "5"
+     },
+     {
+      "ms": 2053.268876,
+      "request": "6"
+     },
+     {
+      "ms": 1958.2439969999998,
+      "request": "7"
+     },
+     {
+      "ms": 1971.423699,
+      "request": "8"
+     },
+     {
+      "ms": 2257.329544,
+      "request": "9"
+     },
+     {
+      "ms": 2276.87331,
+      "request": "a"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a100-prg",
+     "blocks": "[0,8)",
+     "held": 8,
+     "head": true,
+     "bandwidth_gbps": 825.612084361762,
+     "predicted_ms": 8.30907348359716
+    },
+    {
+     "member": "rtx3090-tep",
+     "blocks": "[8,16)",
+     "held": 8,
+     "head": false,
+     "bandwidth_gbps": 673.2788212655677,
+     "predicted_ms": 7.876597240641356
+    },
+    {
+     "member": "rtx5090-arad",
+     "blocks": "[16,33)",
+     "held": 17,
+     "head": false,
+     "bandwidth_gbps": 1363.9814830561327,
+     "predicted_ms": 8.24383123622319
+    },
+    {
+     "member": "mac",
+     "blocks": "[33,34)",
+     "held": 1,
+     "head": false,
+     "bandwidth_gbps": 123.12067672569776,
+     "predicted_ms": 5.5233211439189915
+    },
+    {
+     "member": "l40s",
+     "blocks": "[34,40)",
+     "held": 6,
+     "head": false,
+     "bandwidth_gbps": 525.6853704732366,
+     "predicted_ms": 7.565754914756625
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 1368,
+    "relayed_edges": 5,
+    "best_available": 5,
+    "checked_exhaustively": true,
+    "optimal": true
+   },
+   "edges": [
+    {
+     "observer": "a100-prg",
+     "peer": "3rt5rea",
+     "took": "20.208462584s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "a100-prg",
+     "peer": "jlnrhga",
+     "took": "21.084226479s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx3090-tep",
+     "peer": "ybv74ky",
+     "took": "20.387924222s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx3090-tep",
+     "peer": "ya6yrvq",
+     "took": "20.782602462s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx5090-arad",
+     "peer": "3rt5rea",
+     "took": "20.204191263s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx5090-arad",
+     "peer": "25fhcii",
+     "took": "21.275078178s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "l40s",
+     "peer": "25fhcii",
+     "at": "10.100.236.254:61600",
+     "took": "2.12632791s"
+    },
+    {
+     "observer": "l40s",
+     "peer": "ya6yrvq",
+     "took": "20.778810041s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "mac",
+     "peer": "jlnrhga",
+     "at": "172.26.147.110:37283",
+     "took": "2.353960625s"
+    },
+    {
+     "observer": "mac",
+     "peer": "ybv74ky",
+     "took": "20.807925333s",
+     "reason": "no direct path; relaying"
+    }
+   ],
+   "_session": 3
+  },
+  {
+   "cell": "qwen3-14b_k5_planner_s4",
+   "model": "qwen3-14b",
+   "k": 5,
+   "allocation": "planner",
+   "formed": true,
+   "ready_s": 40,
+   "context": null,
+   "concurrency": 4,
+   "runs": [
+    {
+     "tokens": 65,
+     "seconds": 29.588,
+     "ttft_s": 3.488,
+     "decode_tok_s": 2.45,
+     "tok_s": 2.2,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 28.763,
+     "ttft_s": 2.373,
+     "decode_tok_s": 2.43,
+     "tok_s": 2.26,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 28.458,
+     "ttft_s": 2.378,
+     "decode_tok_s": 2.45,
+     "tok_s": 2.28,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 28.538,
+     "ttft_s": 2.374,
+     "decode_tok_s": 2.45,
+     "tok_s": 2.28,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    },
+    {
+     "tokens": 65,
+     "seconds": 28.39,
+     "ttft_s": 2.264,
+     "decode_tok_s": 2.45,
+     "tok_s": 2.29,
+     "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part"
+    }
+   ],
+   "tok_s_median": 2.28,
+   "deterministic": true,
+   "text": " Paris. What is the capital of the United States of America? The capital of the United States of America is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the Capitol, and the Supreme Court. While it's not part",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 28.275,
+     "tokens_total": 65,
+     "aggregate_tok_s": 2.3,
+     "per_client_tok_s": 2.3,
+     "ttft_median_s": 2.259,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 28.273,
+       "ttft_s": 2.259,
+       "tok_s": 2.3
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 28.562,
+     "tokens_total": 260,
+     "aggregate_tok_s": 9.1,
+     "per_client_tok_s": 2.28,
+     "ttft_median_s": 2.655,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 28.198,
+       "ttft_s": 2.368,
+       "tok_s": 2.31
+      },
+      {
+       "client": 1,
+       "tokens": 65,
+       "seconds": 28.56,
+       "ttft_s": 2.679,
+       "tok_s": 2.28
+      },
+      {
+       "client": 2,
+       "tokens": 65,
+       "seconds": 28.537,
+       "ttft_s": 2.655,
+       "tok_s": 2.28
+      },
+      {
+       "client": 3,
+       "tokens": 65,
+       "seconds": 28.196,
+       "ttft_s": 2.347,
+       "tok_s": 2.31
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 8.340375,
+    "bottleneck_node": "[33,34)",
+    "ceiling_tok_s": 119.89868561065899,
+    "circuit_ms": 405.09232299999996,
+    "compute_ms": 36.171791,
+    "hop_bytes": 7065600,
+    "hops": 650,
+    "in_flight_ms": 368.92053200000004,
+    "inconsistent": 0,
+    "per_user_tok_s": 2.468573071427967,
+    "prefill_chunks": 1,
+    "requests": 10,
+    "stages": [
+     {
+      "compute_ms": 5.481649,
+      "node": "[0,8)",
+      "p10_ms": 5.409516,
+      "p90_ms": 5.71671,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.117499,
+      "node": "[8,16)",
+      "p10_ms": 7.673,
+      "p90_ms": 8.483366,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.150419000000001,
+      "node": "[16,33)",
+      "p10_ms": 7.753986,
+      "p90_ms": 8.554105,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.340375,
+      "node": "[33,34)",
+      "p10_ms": 6.935625,
+      "p90_ms": 8.798625,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 6.081849,
+      "node": "[34,40)",
+      "p10_ms": 5.877024,
+      "p90_ms": 6.30982,
+      "tokens": 650
+     }
+    ],
+    "ttft_decode_ms": 408.472399,
+    "ttft_max_ms": 3047.41345,
+    "ttft_min_ms": 1836.565549,
+    "ttft_ms": 1953.762524,
+    "ttft_prefill_ms": 1539.457291,
+    "ttft_requests": 10,
+    "ttft_series": [
+     {
+      "ms": 3047.41345,
+      "request": "1"
+     },
+     {
+      "ms": 1946.4478760000002,
+      "request": "2"
+     },
+     {
+      "ms": 1958.71968,
+      "request": "3"
+     },
+     {
+      "ms": 1941.9422559999998,
+      "request": "4"
+     },
+     {
+      "ms": 1839.3582560000002,
+      "request": "5"
+     },
+     {
+      "ms": 1836.565549,
+      "request": "6"
+     },
+     {
+      "ms": 1953.762524,
+      "request": "7"
+     },
+     {
+      "ms": 1932.845399,
+      "request": "8"
+     },
+     {
+      "ms": 2248.017408,
+      "request": "9"
+     },
+     {
+      "ms": 2227.252018,
+      "request": "a"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a100-prg",
+     "blocks": "[0,8)",
+     "held": 8,
+     "head": true,
+     "bandwidth_gbps": 823.8424103107876,
+     "predicted_ms": 8.327780446861267
+    },
+    {
+     "member": "rtx3090-tep",
+     "blocks": "[8,16)",
+     "held": 8,
+     "head": false,
+     "bandwidth_gbps": 653.4025888555369,
+     "predicted_ms": 8.117055939528226
+    },
+    {
+     "member": "rtx5090-arad",
+     "blocks": "[16,33)",
+     "held": 17,
+     "head": false,
+     "bandwidth_gbps": 1385.075251779957,
+     "predicted_ms": 8.11924724930089
+    },
+    {
+     "member": "mac",
+     "blocks": "[33,34)",
+     "held": 1,
+     "head": false,
+     "bandwidth_gbps": 123.27284802859239,
+     "predicted_ms": 5.491196243020297
+    },
+    {
+     "member": "l40s",
+     "blocks": "[34,40)",
+     "held": 6,
+     "head": false,
+     "bandwidth_gbps": 518.1741209808852,
+     "predicted_ms": 7.676524925807357
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 1382,
+    "relayed_edges": 5,
+    "best_available": 5,
+    "checked_exhaustively": true,
+    "optimal": true
+   },
+   "edges": [
+    {
+     "observer": "a100-prg",
+     "peer": "7jd6pza",
+     "took": "20.193931673s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "a100-prg",
+     "peer": "rxkdbwi",
+     "took": "21.099864799s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx3090-tep",
+     "peer": "hgzfwoi",
+     "took": "20.403626545s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx3090-tep",
+     "peer": "ofsjqfi",
+     "took": "20.761104502s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx5090-arad",
+     "peer": "7jd6pza",
+     "took": "20.223352059s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx5090-arad",
+     "peer": "2bkvw7y",
+     "took": "21.98570602s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "l40s",
+     "peer": "2bkvw7y",
+     "at": "10.100.236.254:51065",
+     "took": "2.121727263s"
+    },
+    {
+     "observer": "l40s",
+     "peer": "ofsjqfi",
+     "took": "20.791158645s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "mac",
+     "peer": "rxkdbwi",
+     "at": "172.26.147.110:56850",
+     "took": "2.34242175s"
+    },
+    {
+     "observer": "mac",
+     "peer": "hgzfwoi",
+     "took": "20.798945333s",
+     "reason": "no direct path; relaying"
+    }
+   ],
+   "_session": 4
+  },
+  {
+   "cell": "qwen3-14b_k5_planner_s5",
+   "model": "qwen3-14b",
+   "k": 5,
+   "allocation": "planner",
+   "formed": true,
+   "ready_s": 40,
+   "context": null,
+   "concurrency": 4,
+   "runs": [
+    {
+     "tokens": 65,
+     "seconds": 29.852,
+     "ttft_s": 3.713,
+     "decode_tok_s": 2.45,
+     "tok_s": 2.18,
+     "text": " Paris. What is the capital of the United States? The capital of the United States is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the U.S. Capitol, and the Supreme Court. Washington, D.C. was"
+    },
+    {
+     "tokens": 65,
+     "seconds": 28.056,
+     "ttft_s": 2.342,
+     "decode_tok_s": 2.49,
+     "tok_s": 2.32,
+     "text": " Paris. What is the capital of the United States? The capital of the United States is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the U.S. Capitol, and the Supreme Court. Washington, D.C. was"
+    },
+    {
+     "tokens": 65,
+     "seconds": 28.088,
+     "ttft_s": 2.347,
+     "decode_tok_s": 2.49,
+     "tok_s": 2.31,
+     "text": " Paris. What is the capital of the United States? The capital of the United States is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the U.S. Capitol, and the Supreme Court. Washington, D.C. was"
+    },
+    {
+     "tokens": 65,
+     "seconds": 27.968,
+     "ttft_s": 2.241,
+     "decode_tok_s": 2.49,
+     "tok_s": 2.32,
+     "text": " Paris. What is the capital of the United States? The capital of the United States is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the U.S. Capitol, and the Supreme Court. Washington, D.C. was"
+    },
+    {
+     "tokens": 65,
+     "seconds": 27.982,
+     "ttft_s": 2.34,
+     "decode_tok_s": 2.5,
+     "tok_s": 2.32,
+     "text": " Paris. What is the capital of the United States? The capital of the United States is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the U.S. Capitol, and the Supreme Court. Washington, D.C. was"
+    }
+   ],
+   "tok_s_median": 2.32,
+   "deterministic": true,
+   "text": " Paris. What is the capital of the United States? The capital of the United States is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the U.S. Capitol, and the Supreme Court. Washington, D.C. was",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 28.137,
+     "tokens_total": 65,
+     "aggregate_tok_s": 2.31,
+     "per_client_tok_s": 2.31,
+     "ttft_median_s": 2.346,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 28.135,
+       "ttft_s": 2.346,
+       "tok_s": 2.31
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 28.181,
+     "tokens_total": 260,
+     "aggregate_tok_s": 9.23,
+     "per_client_tok_s": 2.31,
+     "ttft_median_s": 2.656,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 27.927,
+       "ttft_s": 2.347,
+       "tok_s": 2.33
+      },
+      {
+       "client": 1,
+       "tokens": 65,
+       "seconds": 28.16,
+       "ttft_s": 2.656,
+       "tok_s": 2.31
+      },
+      {
+       "client": 2,
+       "tokens": 65,
+       "seconds": 27.921,
+       "ttft_s": 2.365,
+       "tok_s": 2.33
+      },
+      {
+       "client": 3,
+       "tokens": 65,
+       "seconds": 28.177,
+       "ttft_s": 2.676,
+       "tok_s": 2.31
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 8.302333,
+    "bottleneck_node": "[33,34)",
+    "ceiling_tok_s": 120.44807164444018,
+    "circuit_ms": 399.928837,
+    "compute_ms": 35.965571000000004,
+    "hop_bytes": 7065600,
+    "hops": 650,
+    "in_flight_ms": 363.96326600000003,
+    "inconsistent": 0,
+    "per_user_tok_s": 2.5004448478917762,
+    "prefill_chunks": 1,
+    "requests": 10,
+    "stages": [
+     {
+      "compute_ms": 6.035551999999999,
+      "node": "[0,9)",
+      "p10_ms": 5.900784,
+      "p90_ms": 6.309919,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 7.414251,
+      "node": "[9,16)",
+      "p10_ms": 7.160552,
+      "p90_ms": 7.59753,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.136993,
+      "node": "[16,33)",
+      "p10_ms": 7.795584000000001,
+      "p90_ms": 8.281995,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.302333,
+      "node": "[33,34)",
+      "p10_ms": 6.988,
+      "p90_ms": 8.866666,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 6.076441999999999,
+      "node": "[34,40)",
+      "p10_ms": 5.863388,
+      "p90_ms": 6.310631,
+      "tokens": 650
+     }
+    ],
+    "ttft_decode_ms": 403.25911599999995,
+    "ttft_max_ms": 3286.911542,
+    "ttft_min_ms": 1828.0419860000002,
+    "ttft_ms": 1937.9153000000001,
+    "ttft_prefill_ms": 1539.388446,
+    "ttft_requests": 10,
+    "ttft_series": [
+     {
+      "ms": 3286.911542,
+      "request": "1"
+     },
+     {
+      "ms": 1924.236512,
+      "request": "2"
+     },
+     {
+      "ms": 1926.1108089999998,
+      "request": "3"
+     },
+     {
+      "ms": 1828.0419860000002,
+      "request": "4"
+     },
+     {
+      "ms": 1931.5372989999998,
+      "request": "5"
+     },
+     {
+      "ms": 1934.653607,
+      "request": "6"
+     },
+     {
+      "ms": 1937.9153000000001,
+      "request": "7"
+     },
+     {
+      "ms": 1956.977435,
+      "request": "8"
+     },
+     {
+      "ms": 2246.6977190000002,
+      "request": "9"
+     },
+     {
+      "ms": 2229.225064,
+      "request": "a"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a100-prg",
+     "blocks": "[0,9)",
+     "held": 9,
+     "head": true,
+     "bandwidth_gbps": 898.3783550559223,
+     "predicted_ms": 8.376959243529207
+    },
+    {
+     "member": "rtx3090-tep",
+     "blocks": "[9,16)",
+     "held": 7,
+     "head": false,
+     "bandwidth_gbps": 632.3564842228249,
+     "predicted_ms": 7.3536031322141575
+    },
+    {
+     "member": "rtx5090-arad",
+     "blocks": "[16,33)",
+     "held": 17,
+     "head": false,
+     "bandwidth_gbps": 1341.363187818393,
+     "predicted_ms": 8.381139804496422
+    },
+    {
+     "member": "mac",
+     "blocks": "[33,34)",
+     "held": 1,
+     "head": false,
+     "bandwidth_gbps": 122.53647516394977,
+     "predicted_ms": 5.524685366455198
+    },
+    {
+     "member": "l40s",
+     "blocks": "[34,40)",
+     "held": 6,
+     "head": false,
+     "bandwidth_gbps": 521.2638251149584,
+     "predicted_ms": 7.631665668528945
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 1350,
+    "relayed_edges": 5,
+    "best_available": 5,
+    "checked_exhaustively": true,
+    "optimal": true
+   },
+   "edges": [
+    {
+     "observer": "a100-prg",
+     "peer": "haufnvy",
+     "took": "20.486779908s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "a100-prg",
+     "peer": "shuvj4a",
+     "took": "20.589354375s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx3090-tep",
+     "peer": "7vxadyq",
+     "took": "20.195100197s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx3090-tep",
+     "peer": "b2kucpy",
+     "took": "20.203225814s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx5090-arad",
+     "peer": "cpbzpxa",
+     "took": "21.277487531s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "rtx5090-arad",
+     "peer": "shuvj4a",
+     "took": "28.299964335s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "l40s",
+     "peer": "cpbzpxa",
+     "at": "10.100.236.254:54204",
+     "took": "2.122794475s"
+    },
+    {
+     "observer": "l40s",
+     "peer": "7vxadyq",
+     "took": "27.499315061s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "mac",
+     "peer": "haufnvy",
+     "at": "172.26.147.110:38977",
+     "took": "2.34544375s"
+    },
+    {
+     "observer": "mac",
+     "peer": "b2kucpy",
+     "took": "20.807805083s",
+     "reason": "no direct path; relaying"
+    }
+   ],
+   "_session": 5
+  }
+ ]
+}

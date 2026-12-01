@@ -1,0 +1,6 @@
+# uname
+Linux 0ad9a4deac98 7.0.0-38-generic #38~24.04.4-Ubuntu SMP PREEMPT_DYNAMIC Mon Sep 14 16:37:11 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+# gpu
+NVIDIA GeForce RTX 5080, 16303 MiB, 595.99.02, 12.0
+# petals
+petals 2.3.0.dev2 torch 2.7.1+cu128 transformers 4.43.1 hivemind 1.2.0.dev0

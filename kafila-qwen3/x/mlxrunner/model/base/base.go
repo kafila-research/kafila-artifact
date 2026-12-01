@@ -1,0 +1,248 @@
+package base
+
+import (
+	"encoding/json"
+	"fmt"
+	"log/slog"
+	"sync"
+
+	"github.com/ollama/ollama/x/mlxrunner/batch"
+	"github.com/ollama/ollama/x/mlxrunner/cache"
+	"github.com/ollama/ollama/x/mlxrunner/mlx"
+	"github.com/ollama/ollama/x/mlxrunner/model"
+	"github.com/ollama/ollama/x/tokenizer"
+)
+
+// Model is the interface that model implementations must satisfy.
+type Model interface {
+	// LoadWeights receives all tensors loaded from the manifest and assigns
+	// them to model fields. Model-specific logic (MLA absorption, expert
+	// stacking, quantized layer creation) happens here.
+	LoadWeights(tensors map[string]*mlx.Array) error
+
+	// NewCaches builds the cache slots this model's layers need.
+	NewCaches() []cache.Cache
+
+	// Forward returns the hidden state to unembed and the state a draft
+	// model conditions on; plain models return the final hidden for both.
+	Forward(b *batch.Batch, cache []cache.Cache) (hidden, auxHidden *mlx.Array)
+	Unembed(x *mlx.Array) *mlx.Array
+
+	Tokenizer() *tokenizer.Tokenizer
+	MaxContextLength() int
+}
+
+// Sharded is an optional interface for models that can hold a contiguous range
+// of transformer blocks rather than the whole stack.
+//
+// Most of what a shard needs is already true of these implementations: Forward
+// ranges over the Layers slice and NewCaches sizes itself from it, so a shorter
+// slice is coherent on its own. What a model cannot infer is which ends of the
+// pipeline it is responsible for — whether to embed input tokens or receive a
+// hidden state, and whether to apply the final norm — because that depends on
+// where it sits among its peers rather than on anything in the checkpoint.
+//
+// SetShard is called after construction and before LoadWeights. A model that
+// does not implement this runs whole, which is what every caller outside the
+// cluster path wants.
+type Sharded interface {
+	Model
+
+	// SetShard tells the model it owns count blocks, and whether it is the
+	// head (owns the embedding, the output projection and the sampler) or the
+	// tail (owns the final norm). Tensors are handed to LoadWeights renumbered
+	// from zero, so the model does not need to know its absolute offset.
+	SetShard(count int, head, tail bool)
+}
+
+// Distributed is an optional interface for models that keep cache state
+// somewhere other than this process.
+//
+// The runner reuses cache across requests by rewinding the caches it holds to a
+// prefix the previous request left behind. That is sound for a model whose
+// state is entirely here, and wrong for one that is not: rewinding the local
+// caches while the other nodes keep appending leaves them attending over the
+// previous request's keys, and the model answers a question nobody asked. The
+// symptom is a fluent, confident reply on the wrong subject, which is a great
+// deal harder to recognise as a cache bug than a crash would be.
+//
+// A model that implements this keeps each request's state under its own name on
+// every node, so requests do not read each other's keys, and is told when one
+// ends so the state can be freed. The runner drops its own reuse state to
+// match, since it can only rewind the caches in this process.
+type Distributed interface {
+	Model
+
+	// Reset clears all cache state everywhere, including on nodes this process
+	// does not own. It is the recovery path, not the per-request one.
+	Reset() error
+
+	// Release frees the state one finished request left behind. Called when a
+	// generation ends, however it ended: a node has no other way to learn that
+	// a request is over, and an abandoned one would otherwise stay resident.
+	Release(sequence string) error
+}
+
+// DraftModel is an auxiliary model alongside a target that proposes speculative
+// tokens.
+type DraftModel interface {
+	// LoadWeights assigns manifest tensors to the draft model's fields. An
+	// inline head has nothing to do here; its weights load with the target's.
+	LoadWeights(tensors map[string]*mlx.Array) error
+
+	// NewCaches builds the cache slots this draft model writes, or nil
+	// when it keeps no KV.
+	NewCaches() []cache.Cache
+
+	// Forward consumes b.Hidden (the draft-conditioning state) and returns
+	// its hidden plus the aux hidden that seeds the next step. targetCaches
+	// is read-only, for drafts that attend over the target's history.
+	Forward(b *batch.Batch, targetCaches, draftCaches []cache.Cache) (hidden, auxHidden *mlx.Array)
+
+	// Unembed projects a hidden state to vocabulary logits.
+	Unembed(x *mlx.Array) *mlx.Array
+}
+
+// BlockDraft is a DraftModel that drafts a whole block per forward (block
+// diffusion), conditioned on features tapped from target layers rather than
+// the final hidden state.
+type BlockDraft interface {
+	DraftModel
+
+	// BlockParams returns the trained block length and the mask token
+	// standing in for undrafted positions.
+	BlockParams() (blockSize int, maskToken int32)
+}
+
+// SelfDraft is implemented by models whose draft head ships inline with the
+// target weights; it returns the head, or nil when the checkpoint shipped none.
+type SelfDraft interface {
+	SelfDraft() DraftModel
+}
+
+var (
+	mu            sync.Mutex
+	registry      = make(map[string]func(root *model.Root) (Model, error))
+	draftRegistry = make(map[string]func(root *model.Root, target Model) (DraftModel, error))
+)
+
+// Register registers a model constructor by architecture name.
+// Called from init() in model packages. Panics on duplicate registration.
+func Register(arch string, fn func(root *model.Root) (Model, error)) {
+	mu.Lock()
+	defer mu.Unlock()
+
+	if _, exists := registry[arch]; exists {
+		panic(fmt.Sprintf("model architecture %q already registered", arch))
+	}
+	registry[arch] = fn
+}
+
+// RegisterDraft registers a draft model constructor by architecture name.
+func RegisterDraft(arch string, fn func(root *model.Root, target Model) (DraftModel, error)) {
+	mu.Lock()
+	defer mu.Unlock()
+
+	if _, exists := draftRegistry[arch]; exists {
+		panic(fmt.Sprintf("draft model architecture %q already registered", arch))
+	}
+	draftRegistry[arch] = fn
+}
+
+// New reads config.json from the manifest, detects the architecture, looks up
+// the registered constructor, and calls it to create the model (with config
+// parsed and struct created, but weights not yet loaded).
+func New(root *model.Root) (Model, error) {
+	configData, err := root.Manifest.ReadConfig("config.json")
+	if err != nil {
+		return nil, fmt.Errorf("failed to read config.json: %w", err)
+	}
+
+	var archConfig struct {
+		Architectures []string `json:"architectures"`
+	}
+	if err := json.Unmarshal(configData, &archConfig); err != nil {
+		return nil, fmt.Errorf("failed to parse config.json: %w", err)
+	}
+
+	if len(archConfig.Architectures) == 0 {
+		return nil, fmt.Errorf("no architectures found in config.json")
+	}
+
+	arch := archConfig.Architectures[0]
+	slog.Info("Model architecture", "arch", arch)
+
+	mu.Lock()
+	fn, ok := registry[arch]
+	mu.Unlock()
+
+	if !ok {
+		return nil, fmt.Errorf("unsupported architecture: %s", arch)
+	}
+
+	return fn(root)
+}
+
+// NewDraft constructs the draft model described by the manifest config, if any.
+func NewDraft(root *model.Root, target Model) (DraftModel, error) {
+	if root == nil || root.Draft == nil {
+		return nil, nil
+	}
+
+	configPath := root.Draft.Config
+	if configPath == "" {
+		configPath = "draft/config.json"
+	}
+	configData, err := root.Manifest.ReadConfig(configPath)
+	if err != nil {
+		return nil, fmt.Errorf("failed to read %s: %w", configPath, err)
+	}
+
+	var archConfig struct {
+		Architectures []string `json:"architectures"`
+		ModelType     string   `json:"model_type"`
+	}
+	if err := json.Unmarshal(configData, &archConfig); err != nil {
+		return nil, fmt.Errorf("failed to parse %s: %w", configPath, err)
+	}
+
+	arch := root.Draft.Architecture
+	if arch == "" && len(archConfig.Architectures) > 0 {
+		arch = archConfig.Architectures[0]
+	}
+	if arch == "" {
+		arch = archConfig.ModelType
+	}
+	if arch == "" {
+		return nil, fmt.Errorf("no draft architecture found in %s", configPath)
+	}
+	slog.Info("Draft model architecture", "arch", arch)
+
+	mu.Lock()
+	fn, ok := draftRegistry[arch]
+	mu.Unlock()
+	if !ok {
+		return nil, fmt.Errorf("unsupported draft architecture: %s", arch)
+	}
+
+	return fn(root, target)
+}
+
+// Weights returns a function that loads model weights, then pins all
+// arrays reachable from the model struct and sweeps everything else.
+func Weights(m Model) func(map[string]*mlx.Array) error {
+	return func(tensors map[string]*mlx.Array) error {
+		if err := m.LoadWeights(tensors); err != nil {
+			return err
+		}
+
+		collected := mlx.Collect(m)
+		for _, arr := range collected {
+			mlx.Pin(arr)
+		}
+		mlx.Sweep()
+		mlx.Eval(collected...)
+
+		return nil
+	}
+}

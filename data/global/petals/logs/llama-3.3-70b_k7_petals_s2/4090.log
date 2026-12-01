@@ -1,0 +1,124 @@
+Nov 30 20:56:28.034 [INFO] Running Petals 2.3.0.dev2
+Nov 30 20:56:30.364 [INFO] Make sure you follow the Llama terms of use: https://llama.meta.com/llama3/license, https://llama.meta.com/llama2/license
+Nov 30 20:56:30.364 [INFO] Using DHT prefix: Llama-3-3-70B-Instruct-hf
+Nov 30 20:56:30.914 [INFO] Checking that identity from `/root/petals-store/identity.key` is not used by other peers
+Nov 30 20:57:10.647 [INFO] This server is accessible directly
+Nov 30 20:57:10.975 [INFO] Checking that identity from `/root/petals-store/identity.key` is not used by other peers
+Nov 30 20:57:25.929 [INFO] Connecting to a private swarm, initial peers: ['/ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv', '/ip4/127.0.0.1/tcp/31338/p2p/QmWcL6PmDXdchPnjAZLyTPNRA7vqQYeRNQTSe4yfFMUg5F', '/ip4/127.0.0.1/tcp/31339/p2p/QmWRNX853i8w9w228m6zKXGahF3cNNrSXvsi2pZA5qMwzU']
+Nov 30 20:57:25.929 [INFO] Running a server on ['/ip4/127.0.0.1/tcp/31340/p2p/QmaZZQ9NwnSX2QaAPwWExYzd46G9rKpLDLQ8q4PkouUehB']
+Nov 30 20:57:25.929 [INFO] Model weights are loaded in float16 format
+Nov 30 20:57:26.127 [INFO] Server will fill your GPU memory with 13 transformer blocks. If you want to leave some free GPU memory, please specify a lesser --num_blocks manually
+Nov 30 20:57:26.127 [INFO] Attention cache for all blocks will consume up to 0.81 GiB
+Nov 30 20:57:26.128 [INFO] Loading throughput info
+Nov 30 20:57:26.128 [INFO] Reporting throughput: 144.1 tokens/sec for 13 blocks
+Nov 30 20:57:31.111 [INFO] Announced that blocks [56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68] are joining
+Nov 30 20:57:31.801 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 56
+Nov 30 20:57:41.599 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 57
+Nov 30 20:57:50.597 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 58
+Nov 30 20:57:59.499 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 59
+Nov 30 20:58:08.492 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 60
+Nov 30 20:58:17.480 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 61
+Nov 30 20:58:26.430 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 62
+Nov 30 20:58:35.432 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 63
+Nov 30 20:58:44.282 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 64
+Nov 30 20:58:53.223 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 65
+Nov 30 20:59:02.284 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 66
+Nov 30 20:59:11.374 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 67
+Nov 30 20:59:20.329 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 68
+Nov 30 20:59:29.148 [INFO] Started
+Nov 30 20:59:48.448 [INFO] reachability.rpc_check(remote_peer=...ZppePq, check_peer=...ZppePq) -> True
+Nov 30 21:03:55.931 [INFO] reachability.rpc_check(remote_peer=...GDpbZr, check_peer=...GDpbZr) -> True
+Nov 30 21:09:34.561 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:09:50.237 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:10:43.560 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:11:04.780 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:12:00.100 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:13:19.802 [INFO] rpc_inference.open(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:13:19.804 [INFO] rpc_inference.wait_for_alloc(size=0.01 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 21:13:19.806 [INFO] rpc_inference.alloc_done(size=0.01 GiB)
+Nov 30 21:13:28.685 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:13:47.335 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:15:21.386 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:15:26.964 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:15:39.158 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:15:48.518 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:17:11.985 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:18:27.089 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:18:37.421 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:19:06.912 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:19:34.497 [INFO] rpc_inference.close(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:20:15.802 [INFO] rpc_inference.open(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:20:15.805 [INFO] rpc_inference.wait_for_alloc(size=0.01 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 21:20:15.807 [INFO] rpc_inference.alloc_done(size=0.01 GiB)
+Nov 30 21:21:02.457 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:21:38.092 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:23:32.215 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:23:58.210 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:25:07.434 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:25:19.655 [INFO] rpc_inference.close(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:26:16.845 [INFO] rpc_inference.open(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:26:16.847 [INFO] rpc_inference.wait_for_alloc(size=0.01 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 21:26:16.850 [INFO] rpc_inference.alloc_done(size=0.01 GiB)
+Nov 30 21:27:01.438 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:27:47.856 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:28:44.201 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:30:10.180 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:30:48.757 [INFO] rpc_inference.close(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:31:54.280 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:32:01.203 [INFO] rpc_inference.open(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:32:01.205 [INFO] rpc_inference.wait_for_alloc(size=0.01 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 21:32:01.206 [INFO] rpc_inference.alloc_done(size=0.01 GiB)
+Nov 30 21:33:50.527 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:35:15.241 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:35:19.707 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:36:21.572 [INFO] rpc_inference.close(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:36:23.156 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:36:30.450 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:36:39.891 [INFO] rpc_inference.open(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:36:39.894 [INFO] rpc_inference.wait_for_alloc(size=0.01 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 21:36:39.896 [INFO] rpc_inference.alloc_done(size=0.01 GiB)
+Nov 30 21:37:32.224 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:38:10.376 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:38:31.034 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:39:32.513 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:40:32.851 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:40:37.975 [INFO] rpc_inference.close(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:40:54.614 [INFO] rpc_inference.open(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:40:54.615 [INFO] rpc_inference.wait_for_alloc(size=0.01 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 21:40:54.616 [INFO] rpc_inference.alloc_done(size=0.01 GiB)
+Nov 30 21:41:36.881 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:43:16.741 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:45:00.930 [INFO] rpc_inference.close(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:45:02.441 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:45:19.681 [INFO] rpc_inference.open(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:45:19.683 [INFO] rpc_inference.wait_for_alloc(size=0.01 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 21:45:19.684 [INFO] rpc_inference.alloc_done(size=0.01 GiB)
+Nov 30 21:45:44.928 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:45:49.557 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:46:15.997 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:46:59.078 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:48:08.847 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:49:07.501 [INFO] rpc_inference.close(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:49:32.616 [INFO] rpc_inference.open(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:49:32.618 [INFO] rpc_inference.wait_for_alloc(size=0.01 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 21:49:32.620 [INFO] rpc_inference.alloc_done(size=0.01 GiB)
+Nov 30 21:49:32.627 [INFO] rpc_inference.open(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:49:32.630 [INFO] rpc_inference.wait_for_alloc(size=0.01 GiB), already used 0.01/0.81 GiB (0.7%)
+Nov 30 21:49:32.633 [INFO] rpc_inference.alloc_done(size=0.01 GiB)
+Nov 30 21:49:34.820 [INFO] rpc_inference.open(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:49:34.822 [INFO] rpc_inference.wait_for_alloc(size=0.01 GiB), already used 0.01/0.81 GiB (1.4%)
+Nov 30 21:49:34.824 [INFO] rpc_inference.alloc_done(size=0.01 GiB)
+Nov 30 21:49:34.825 [INFO] rpc_inference.open(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:49:34.826 [INFO] rpc_inference.wait_for_alloc(size=0.01 GiB), already used 0.02/0.81 GiB (2.1%)
+Nov 30 21:49:34.828 [INFO] rpc_inference.alloc_done(size=0.01 GiB)
+Nov 30 21:49:50.489 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:50:11.628 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:50:16.302 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:51:10.018 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:52:07.705 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:53:24.202 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:53:35.626 [INFO] rpc_inference.close(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:53:35.789 [INFO] rpc_inference.close(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:53:36.601 [INFO] Swarm balance quality: 100.0%
+Nov 30 21:53:37.901 [INFO] rpc_inference.close(blocks=56:69, remote_peer=...CMv4Gp)
+Nov 30 21:53:38.013 [INFO] rpc_inference.close(blocks=56:69, remote_peer=...CMv4Gp)

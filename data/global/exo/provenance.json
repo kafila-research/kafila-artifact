@@ -1,0 +1,143 @@
+{
+ "started": "2026-11-30T12:43:36+11:00",
+ "system": "exo",
+ "exo": {
+  "repo": "exo-explore/ex-exo",
+  "commit": "e4238f9",
+  "engine": "tinygrad",
+  "weights": "fp16 (tinygrad casts bf16 on load)"
+ },
+ "harness": {
+  "commit": "d1844af252b395ac73725c58cac364d95e5f5f7a",
+  "clean": true
+ },
+ "fleet": [
+  {
+   "name": "a6000",
+   "ssh": "tierb2-a6000",
+   "addr": "100.72.69.50",
+   "grpc": "50051",
+   "api": "52415",
+   "store": "/root/exo-store"
+  },
+  {
+   "name": "5090a",
+   "ssh": "tierb2-5090",
+   "addr": "100.109.171.116",
+   "grpc": "50051",
+   "api": "52415",
+   "store": "/root/exo-store"
+  },
+  {
+   "name": "3090b",
+   "ssh": "tierb2-3090b",
+   "addr": "100.89.202.76",
+   "grpc": "50051",
+   "api": "52415",
+   "store": "/root/exo-store"
+  },
+  {
+   "name": "4090",
+   "ssh": "tierb2-4090",
+   "addr": "100.124.103.30",
+   "grpc": "50051",
+   "api": "52415",
+   "store": "/root/exo-store"
+  },
+  {
+   "name": "3090",
+   "ssh": "tierb2-3090",
+   "addr": "100.79.26.114",
+   "grpc": "50051",
+   "api": "52415",
+   "store": "/root/exo-store"
+  },
+  {
+   "name": "5080",
+   "ssh": "tierb2-5080",
+   "addr": "100.79.129.66",
+   "grpc": "50051",
+   "api": "52415",
+   "store": "/root/exo-store"
+  },
+  {
+   "name": "mac",
+   "ssh": "LOCAL",
+   "addr": "100.110.119.77",
+   "grpc": "50051",
+   "api": "52415",
+   "store": "/Users/user/kafila-tierb2-run/mac/exo-store",
+   "env": "/Users/user/kafila-tierb2-run/mac/exo-env"
+  }
+ ],
+ "models": [
+  "llama-3.3-70b"
+ ],
+ "allocations": [
+  "exo"
+ ],
+ "sessions": 5,
+ "repeats": 5,
+ "loads": [
+  1,
+  4
+ ],
+ "tokens": 64,
+ "temperatures": [
+  0.0
+ ],
+ "temperatures_raw": [
+  "0"
+ ],
+ "prompt": "Write a detailed history of the Roman Empire, from its founding to its fall.",
+ "rounds": [
+  {
+   "session": 1,
+   "started": "2026-11-30T13:27:32+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-11-30T14:01:03+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-11-30T14:07:08+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-11-30T14:17:19+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-11-30T16:52:16+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-12-01T11:17:35+11:00"
+  },
+  {
+   "session": 2,
+   "started": "2026-12-01T11:18:59+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-12-01T12:41:22+11:00"
+  },
+  {
+   "session": 2,
+   "started": "2026-12-01T12:42:34+11:00"
+  },
+  {
+   "session": 3,
+   "started": "2026-12-01T13:31:49+11:00"
+  },
+  {
+   "session": 4,
+   "started": "2026-12-01T15:09:06+11:00"
+  },
+  {
+   "session": 5,
+   "started": "2026-12-01T15:56:58+11:00"
+  }
+ ]
+}

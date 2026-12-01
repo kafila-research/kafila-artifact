@@ -1,0 +1,10 @@
+# uname
+Linux 86cee111c03f 6.8.0-90-generic #91~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Nov 20 15:20:45 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+# gpu
+NVIDIA RTX A6000, 49140 MiB, 580.126.09, 8.6
+# exo
+ex-exo e4238f9
+tinygrad patched: PTX version by arch number (8.7 for sm_120+); fp16 constants beyond range render as +-inf
+tinygrad CUDA PTX=1
+Python 3.12.16
+tinygrad 0.10.0

@@ -1,0 +1,10 @@
+present model-00001-of-00030.safetensors 1 tensors
+present model-00008-of-00030.safetensors 12 tensors
+present model-00009-of-00030.safetensors 24 tensors
+present model-00010-of-00030.safetensors 24 tensors
+present model-00011-of-00030.safetensors 26 tensors
+present model-00012-of-00030.safetensors 26 tensors
+present model-00013-of-00030.safetensors 14 tensors
+present model-00029-of-00030.safetensors 1 tensors
+present model-00030-of-00030.safetensors 1 tensors
+seeded layers 20 to 33 of 80 (fp16) in 9 file(s), 0 MiB fetched in 11s, into /root/exo-store/downloads/unsloth--Llama-3.3-70B-Instruct

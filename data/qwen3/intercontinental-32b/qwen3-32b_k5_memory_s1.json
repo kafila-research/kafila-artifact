@@ -1,0 +1,328 @@
+{
+ "cell": "qwen3-32b_k5_memory_s1",
+ "model": "qwen3-32b",
+ "k": 5,
+ "allocation": "memory",
+ "formed": true,
+ "ready_s": 297,
+ "context": 16384,
+ "concurrency": 4,
+ "runs": [
+  {
+   "tokens": 65,
+   "seconds": 37.138,
+   "ttft_s": 5.021,
+   "decode_tok_s": 1.99,
+   "tok_s": 1.75,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is the capital and largest city of France. It is located in the northern part of the country, along the Seine River. As the capital, Paris serves"
+  },
+  {
+   "tokens": 65,
+   "seconds": 34.004,
+   "ttft_s": 2.8,
+   "decode_tok_s": 2.05,
+   "tok_s": 1.91,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is the capital and largest city of France. It is located in the northern part of the country, along the Seine River. As the capital, Paris serves"
+  },
+  {
+   "tokens": 65,
+   "seconds": 34.82,
+   "ttft_s": 2.78,
+   "decode_tok_s": 2.0,
+   "tok_s": 1.87,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is the capital and largest city of France. It is located in the northern part of the country, along the Seine River. As the capital, Paris serves"
+  },
+  {
+   "tokens": 65,
+   "seconds": 41.041,
+   "ttft_s": 2.993,
+   "decode_tok_s": 1.68,
+   "tok_s": 1.58,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is the capital and largest city of France. It is located in the northern part of the country, along the Seine River. As the capital, Paris serves"
+  },
+  {
+   "tokens": 65,
+   "seconds": 43.804,
+   "ttft_s": 3.419,
+   "decode_tok_s": 1.58,
+   "tok_s": 1.48,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is the capital and largest city of France. It is located in the northern part of the country, along the Seine River. As the capital, Paris serves"
+  }
+ ],
+ "tok_s_median": 1.87,
+ "deterministic": true,
+ "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is the capital and largest city of France. It is located in the northern part of the country, along the Seine River. As the capital, Paris serves",
+ "loads": [
+  {
+   "concurrency": 1,
+   "clients_ok": 1,
+   "clients": 1,
+   "wall_s": 35.97,
+   "tokens_total": 65,
+   "aggregate_tok_s": 1.81,
+   "per_client_tok_s": 1.81,
+   "ttft_median_s": 2.962,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 35.969,
+     "ttft_s": 2.962,
+     "tok_s": 1.81
+    }
+   ]
+  },
+  {
+   "concurrency": 4,
+   "clients_ok": 4,
+   "clients": 4,
+   "wall_s": 36.079,
+   "tokens_total": 260,
+   "aggregate_tok_s": 7.21,
+   "per_client_tok_s": 1.8,
+   "ttft_median_s": 3.164,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 35.78,
+     "ttft_s": 2.881,
+     "tok_s": 1.82
+    },
+    {
+     "client": 1,
+     "tokens": 65,
+     "seconds": 35.811,
+     "ttft_s": 3.164,
+     "tok_s": 1.82
+    },
+    {
+     "client": 2,
+     "tokens": 65,
+     "seconds": 35.779,
+     "ttft_s": 2.937,
+     "tok_s": 1.82
+    },
+    {
+     "client": 3,
+     "tokens": 65,
+     "seconds": 36.076,
+     "ttft_s": 3.214,
+     "tok_s": 1.8
+    }
+   ]
+  }
+ ],
+ "circuit": {
+  "bottleneck_ms": 54.758792,
+  "bottleneck_node": "[30,37)",
+  "ceiling_tok_s": 18.26190760380543,
+  "circuit_ms": 498.429014,
+  "compute_ms": 111.87004,
+  "hop_bytes": 7065600,
+  "hops": 650,
+  "in_flight_ms": 386.558974,
+  "inconsistent": 0,
+  "per_user_tok_s": 2.0063037502066443,
+  "prefill_chunks": 1,
+  "requests": 10,
+  "stages": [
+   {
+    "compute_ms": 15.194357,
+    "node": "[0,19)",
+    "p10_ms": 15.088399,
+    "p90_ms": 15.927359,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 15.078901,
+    "node": "[19,30)",
+    "p10_ms": 14.330115,
+    "p90_ms": 15.35958,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 54.758792,
+    "node": "[30,37)",
+    "p10_ms": 52.868458,
+    "p90_ms": 56.614375,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 16.861377,
+    "node": "[37,49)",
+    "p10_ms": 16.609029,
+    "p90_ms": 17.520023,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 9.976613,
+    "node": "[49,64)",
+    "p10_ms": 9.732625,
+    "p90_ms": 10.171538,
+    "tokens": 650
+   }
+  ],
+  "ttft_decode_ms": 559.0759509999999,
+  "ttft_max_ms": 4484.39765,
+  "ttft_min_ms": 2282.8849619999996,
+  "ttft_ms": 2479.1305509999997,
+  "ttft_prefill_ms": 1855.5553200000002,
+  "ttft_requests": 10,
+  "ttft_series": [
+   {
+    "ms": 4484.39765,
+    "request": "1"
+   },
+   {
+    "ms": 2305.4439159999997,
+    "request": "2"
+   },
+   {
+    "ms": 2282.8849619999996,
+    "request": "3"
+   },
+   {
+    "ms": 2479.1305509999997,
+    "request": "4"
+   },
+   {
+    "ms": 2874.0238329999997,
+    "request": "5"
+   },
+   {
+    "ms": 2442.816432,
+    "request": "6"
+   },
+   {
+    "ms": 2351.3570870000003,
+    "request": "7"
+   },
+   {
+    "ms": 2690.891835,
+    "request": "8"
+   },
+   {
+    "ms": 2636.777694,
+    "request": "9"
+   },
+   {
+    "ms": 2384.033624,
+    "request": "a"
+   }
+  ],
+  "ttft_unsound": 0
+ },
+ "stages": [
+  {
+   "member": "a100-prg",
+   "blocks": "[0,19)",
+   "held": 19,
+   "head": true,
+   "bandwidth_gbps": 933.2909936149346,
+   "predicted_ms": 21.541173859951233
+  },
+  {
+   "member": "rtx3090-tep",
+   "blocks": "[19,30)",
+   "held": 11,
+   "head": false,
+   "bandwidth_gbps": 647.3893349218484,
+   "predicted_ms": 16.596897249681472
+  },
+  {
+   "member": "mac",
+   "blocks": "[30,37)",
+   "held": 7,
+   "head": false,
+   "bandwidth_gbps": 122.4684860736802,
+   "predicted_ms": 55.900664504114694
+  },
+  {
+   "member": "l40s",
+   "blocks": "[37,49)",
+   "held": 12,
+   "head": false,
+   "bandwidth_gbps": 515.0894530703763,
+   "predicted_ms": 22.747714377648354
+  },
+  {
+   "member": "rtx5090-arad",
+   "blocks": "[49,64)",
+   "held": 15,
+   "head": false,
+   "bandwidth_gbps": 1383.9921985102999,
+   "predicted_ms": 10.579847652421586
+  }
+ ],
+ "ordering": {
+  "by": "latency",
+  "circuit_latency_ms": 1364,
+  "relayed_edges": 5,
+  "best_available": 5,
+  "checked_exhaustively": true,
+  "optimal": true
+ },
+ "edges": [
+  {
+   "observer": "a100-prg",
+   "peer": "sfj7ejq",
+   "took": "20.193303834s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "a100-prg",
+   "peer": "y6o5naa",
+   "took": "1m6.23822465s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx3090-tep",
+   "peer": "wwwxwuy",
+   "took": "20.917698103s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx3090-tep",
+   "peer": "ujnhhdy",
+   "took": "0s",
+   "reason": "no coordination stream: rendezvous: no reply: read tcp 172.17.0.2:50748->34.185.157.10:443: i/o timeout"
+  },
+  {
+   "observer": "rtx5090-arad",
+   "peer": "wwwxwuy",
+   "took": "20.210002038s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx5090-arad",
+   "peer": "nl3puha",
+   "took": "0s",
+   "reason": "no coordination stream: session: the peer did not open a punch stream within the window"
+  },
+  {
+   "observer": "l40s",
+   "peer": "y6o5naa",
+   "took": "0s",
+   "reason": "no coordination stream: rendezvous: no reply: read tcp 172.26.147.110:35308->34.185.157.10:443: i/o timeout"
+  },
+  {
+   "observer": "l40s",
+   "peer": "ujnhhdy",
+   "at": "10.100.236.254:65108",
+   "took": "1m10.515452547s"
+  },
+  {
+   "observer": "mac",
+   "peer": "sfj7ejq",
+   "took": "781.923083ms",
+   "reason": "direct: exchange candidates: read theirs: EOF"
+  },
+  {
+   "observer": "mac",
+   "peer": "nl3puha",
+   "at": "172.26.147.110:38116",
+   "took": "2.139977542s"
+  }
+ ]
+}

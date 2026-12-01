@@ -1,0 +1,10 @@
+time=2026-09-07T18:05:17.460Z level=INFO source=sessionnode.go:467 msg="device measured" bandwidth_gbps=831.5563408880334 dispatch_us=22.584862304687498 compute_gflops=19951.331745493888
+time=2026-09-07T18:05:20.523Z level=INFO source=sessionnode.go:179 msg="network measured" class=restrictive mapping=port-dependent filtering=port-restricted udp_blocked=false
+
+  session code: vi7ydtr7
+  model qwen3-32b: 64 blocks, waiting for 4 more machine(s)
+
+  on each other machine, run:
+    ollama runner --session --rendezvous 34.185.157.10:443 --code vi7ydtr7
+
+Error: session: rtx5090-arad was given 26 blocks and can hold 25 at this context

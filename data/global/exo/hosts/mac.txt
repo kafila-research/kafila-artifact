@@ -1,0 +1,9 @@
+# uname
+Darwin UML-Q4H4RL262G 27.2.0 Darwin Kernel Version 27.2.0: Wed Oct 14 23:47:21 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T6030 arm64
+# gpu
+      Chipset Model: Apple M3 Pro
+      Metal Support: Metal 4
+# exo
+ex-exo e4238f9 (MacBook M3 Pro, tinygrad Metal)
+Python 3.12.13
+tinygrad 0.10.0

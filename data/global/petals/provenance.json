@@ -1,0 +1,195 @@
+{
+ "started": "2026-11-30T14:27:38+11:00",
+ "system": "petals",
+ "head_num_blocks": 25,
+ "petals": {
+  "repo": "bigscience-workshop/petals",
+  "commit": "22afba6",
+  "torch": "2.7.1",
+  "weights": "fp16, --quant_type none",
+  "placement": "Petals' own"
+ },
+ "transport": "libp2p over the tailnet, through tailscaled's proxy (petals_forward.py)",
+ "harness": {
+  "commit": "6d7693ff219923e9199c5ca5b36d475ab362e284",
+  "clean": false
+ },
+ "fleet": [
+  {
+   "name": "a6000",
+   "ssh": "tierb2-a6000",
+   "announce": "100.72.69.50",
+   "port": "31337",
+   "store": "/root/petals-store",
+   "env": "/root/petals-env",
+   "device": "cuda"
+  },
+  {
+   "name": "5090a",
+   "ssh": "tierb2-5090",
+   "announce": "100.109.171.116",
+   "port": "31338",
+   "store": "/root/petals-store",
+   "env": "/root/petals-env",
+   "device": "cuda"
+  },
+  {
+   "name": "3090b",
+   "ssh": "tierb2-3090b",
+   "announce": "100.89.202.76",
+   "port": "31339",
+   "store": "/root/petals-store",
+   "env": "/root/petals-env",
+   "device": "cuda"
+  },
+  {
+   "name": "4090",
+   "ssh": "tierb2-4090",
+   "announce": "100.124.103.30",
+   "port": "31340",
+   "store": "/root/petals-store",
+   "env": "/root/petals-env",
+   "device": "cuda"
+  },
+  {
+   "name": "3090",
+   "ssh": "tierb2-3090",
+   "announce": "100.79.26.114",
+   "port": "31341",
+   "store": "/root/petals-store",
+   "env": "/root/petals-env",
+   "device": "cuda"
+  },
+  {
+   "name": "5080",
+   "ssh": "tierb2-5080",
+   "announce": "100.79.129.66",
+   "port": "31342",
+   "store": "/root/petals-store",
+   "env": "/root/petals-env",
+   "device": "cuda"
+  },
+  {
+   "name": "mac",
+   "ssh": "LOCAL",
+   "announce": "100.110.119.77",
+   "port": "31343",
+   "store": "/Users/user/kafila-tierb2-run/mac/petals-store",
+   "env": "/Users/user/kafila-tierb2-run/mac/petals-env",
+   "device": "mps"
+  }
+ ],
+ "models": [
+  "llama-3.3-70b"
+ ],
+ "repos": {
+  "llama-3.3-70b": "unsloth/Llama-3.3-70B-Instruct"
+ },
+ "allocations": [
+  "petals"
+ ],
+ "sessions": 5,
+ "repeats": 5,
+ "loads": [
+  1,
+  4
+ ],
+ "tokens": 64,
+ "temperatures": [
+  0.0
+ ],
+ "temperatures_raw": [
+  "0"
+ ],
+ "prompt": "Write a detailed history of the Roman Empire, from its founding to its fall.",
+ "rounds": [
+  {
+   "session": 2,
+   "started": "2026-11-30T14:47:52+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-11-30T14:50:06+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-11-30T14:56:00+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-11-30T15:01:30+11:00"
+  },
+  {
+   "session": 2,
+   "started": "2026-11-30T16:26:12+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-12-01T06:45:22+11:00"
+  },
+  {
+   "session": 2,
+   "started": "2026-12-01T06:46:25+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-12-01T07:46:58+11:00"
+  },
+  {
+   "session": 2,
+   "started": "2026-12-01T07:47:58+11:00"
+  },
+  {
+   "session": 3,
+   "started": "2026-12-01T08:55:15+11:00"
+  },
+  {
+   "session": 4,
+   "started": "2026-12-01T09:33:34+11:00"
+  },
+  {
+   "session": 5,
+   "started": "2026-12-01T10:12:29+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-12-01T11:12:04+11:00"
+  },
+  {
+   "session": 2,
+   "started": "2026-12-01T11:13:04+11:00"
+  },
+  {
+   "session": 3,
+   "started": "2026-12-01T11:14:06+11:00"
+  },
+  {
+   "session": 4,
+   "started": "2026-12-01T11:15:08+11:00"
+  },
+  {
+   "session": 5,
+   "started": "2026-12-01T11:16:17+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-12-01T12:35:58+11:00"
+  },
+  {
+   "session": 2,
+   "started": "2026-12-01T12:36:58+11:00"
+  },
+  {
+   "session": 3,
+   "started": "2026-12-01T12:37:58+11:00"
+  },
+  {
+   "session": 4,
+   "started": "2026-12-01T12:38:57+11:00"
+  },
+  {
+   "session": 5,
+   "started": "2026-12-01T12:39:57+11:00"
+  }
+ ]
+}

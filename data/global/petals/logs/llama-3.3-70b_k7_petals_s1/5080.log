@@ -1,0 +1,28 @@
+Nov 30 04:34:42.138 [INFO] Running Petals 2.3.0.dev2
+Nov 30 04:34:43.331 [INFO] Make sure you follow the Llama terms of use: https://llama.meta.com/llama3/license, https://llama.meta.com/llama2/license
+Nov 30 04:34:43.331 [INFO] Using DHT prefix: Llama-3-3-70B-Instruct-hf
+Nov 30 04:34:43.598 [INFO] Generating new identity to be saved in `/root/petals-store/identity.key`
+Nov 30 04:35:04.183 [INFO] This server is accessible directly
+Nov 30 04:35:04.374 [INFO] Checking that identity from `/root/petals-store/identity.key` is not used by other peers
+Nov 30 04:35:16.415 [INFO] Connecting to a private swarm, initial peers: ['/ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv', '/ip4/127.0.0.1/tcp/31338/p2p/QmWcL6PmDXdchPnjAZLyTPNRA7vqQYeRNQTSe4yfFMUg5F', '/ip4/127.0.0.1/tcp/31339/p2p/QmWRNX853i8w9w228m6zKXGahF3cNNrSXvsi2pZA5qMwzU', '/ip4/127.0.0.1/tcp/31340/p2p/QmaZZQ9NwnSX2QaAPwWExYzd46G9rKpLDLQ8q4PkouUehB', '/ip4/127.0.0.1/tcp/31341/p2p/QmVJUmGPry7BoU3qiL61mvVJVF8azNRnCBqZo9xDzhg9VJ']
+Nov 30 04:35:16.415 [INFO] Running a server on ['/ip4/127.0.0.1/tcp/31342/p2p/QmeJ6zC5jKMzgbuQSDZrQZ3CfnqrvHQ6uYCNS6rCGDpbZr']
+Nov 30 04:35:16.415 [INFO] Model weights are loaded in float16 format
+Nov 30 04:35:16.623 [INFO] Server will fill your GPU memory with 8 transformer blocks. If you want to leave some free GPU memory, please specify a lesser --num_blocks manually
+Nov 30 04:35:16.623 [INFO] Attention cache for all blocks will consume up to 0.50 GiB
+Nov 30 04:35:16.623 [INFO] Loading throughput info
+Nov 30 04:35:16.623 [INFO] Measuring network and compute throughput. This takes about a minute and will be cached for future runs
+Nov 30 04:35:22.050 [INFO] Inference throughput: 506.1 tokens/sec per block (1 tokens/batch, NVIDIA GeForce RTX 5080 GPU, float16)
+Nov 30 04:35:26.359 [INFO] Forward pass throughput: 51415.8 tokens/sec per block (1024 tokens/batch, NVIDIA GeForce RTX 5080 GPU, float16)
+Nov 30 04:35:39.693 [INFO] Network throughput is not available: speedtest has returned network_rps == 0. Using default of 100.00 Mbit/s
+Nov 30 04:35:39.693 [INFO] Reporting throughput: 762.9 tokens/sec for 8 blocks
+Nov 30 04:35:49.092 [INFO] Announced that blocks [56, 57, 58, 59, 60, 61, 62, 63] are joining
+Nov 30 04:36:14.445 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 56
+Nov 30 04:36:48.279 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 57
+Nov 30 04:37:16.114 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 58
+Nov 30 04:37:44.283 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 59
+Nov 30 04:38:13.960 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 60
+Nov 30 04:38:41.742 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 61
+Nov 30 04:39:10.498 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 62
+Nov 30 04:39:39.800 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 63
+Nov 30 04:39:41.668 [INFO] Started
+Nov 30 04:40:08.119 [INFO] reachability.rpc_check(remote_peer=...37aS3G, check_peer=...37aS3G) -> True

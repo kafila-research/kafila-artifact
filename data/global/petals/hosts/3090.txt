@@ -1,0 +1,6 @@
+# uname
+Linux cdbcc21c0ffa 6.8.0-149-generic #149~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 28 20:58:45 UTC  x86_64 x86_64 x86_64 GNU/Linux
+# gpu
+NVIDIA GeForce RTX 3090, 24576 MiB, 595.99.02, 8.6
+# petals
+petals 2.3.0.dev2 torch 2.7.1+cu128 transformers 4.43.1 hivemind 1.2.0.dev0

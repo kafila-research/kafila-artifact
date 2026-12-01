@@ -1,0 +1,171 @@
+{"node": "3090", "kind": "recv_tensor", "t": 1796089626.4137404, "bytes": 851968, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796089626.4147654, "ms": 3368.7546, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 52, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796089629.783984, "ms": 1835.254, "bytes": 851968, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796089688.1160061, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796089688.1164513, "ms": 638.037, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796089688.7552912, "ms": 956.914, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796089749.3842487, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796089749.384677, "ms": 571.1285, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796089749.9564414, "ms": 642.321, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796089822.2878327, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796089822.2883003, "ms": 179.4768, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796089822.4683206, "ms": 300.929, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796089873.6423638, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796089873.6427512, "ms": 127.3336, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796089873.770476, "ms": 172.325, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796089933.3841794, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796089933.384596, "ms": 141.326, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796089933.5265274, "ms": 369.287, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796089996.382698, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796089996.3831995, "ms": 139.7255, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796089996.5233521, "ms": 265.311, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090039.7510238, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090039.751514, "ms": 128.4571, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090039.88061, "ms": 234.169, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090073.2552884, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090073.2558649, "ms": 141.0446, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090073.3974466, "ms": 226.176, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090108.9741025, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090108.9745388, "ms": 148.2397, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090109.1233573, "ms": 226.128, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090138.0899634, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090138.0903175, "ms": 129.9395, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090138.2206957, "ms": 226.041, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090164.8064172, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090164.8068593, "ms": 141.7063, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090164.949127, "ms": 377.997, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090189.9681993, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090189.968552, "ms": 149.5834, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090190.1185598, "ms": 216.557, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090220.7663279, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090220.7669673, "ms": 133.5134, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090220.900775, "ms": 636.167, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090250.9206874, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090250.9210567, "ms": 140.683, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090251.0620728, "ms": 606.428, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090289.6489875, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090289.649381, "ms": 140.0876, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090289.789779, "ms": 331.52, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090344.2072792, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090344.2077837, "ms": 143.2247, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090344.3514524, "ms": 231.978, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090461.6631045, "bytes": 851968, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d"}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090461.753946, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090461.6636047, "ms": 2820.0625, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "positions": 52, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "infer", "t": 1796090464.483842, "ms": 132.9107, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090464.4848495, "ms": 1035.197, "bytes": 851968, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "error": null}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090464.6170962, "ms": 1072.182, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090520.3565168, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d"}
+{"node": "3090", "kind": "infer", "t": 1796090520.3572488, "ms": 132.1295, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090520.4899821, "ms": 632.332, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090570.5202832, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090570.5207016, "ms": 141.3943, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090570.6624696, "ms": 546.044, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090637.9372916, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d"}
+{"node": "3090", "kind": "infer", "t": 1796090637.9376817, "ms": 130.0955, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090638.068191, "ms": 467.33, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090688.15864, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090688.158981, "ms": 143.9415, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090688.3034084, "ms": 333.316, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090756.7744427, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d"}
+{"node": "3090", "kind": "infer", "t": 1796090756.7748652, "ms": 145.73, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090756.9209952, "ms": 216.126, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090806.4084115, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090806.408908, "ms": 140.9688, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090806.5503488, "ms": 522.127, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090855.4537416, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d"}
+{"node": "3090", "kind": "infer", "t": 1796090855.4543755, "ms": 140.1208, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090855.595004, "ms": 480.2, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090922.4801452, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796090922.4805908, "ms": 140.0773, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090922.6210837, "ms": 2596.551, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796090963.7848709, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d"}
+{"node": "3090", "kind": "infer", "t": 1796090963.7857995, "ms": 149.1075, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796090963.935745, "ms": 1806.638, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091002.1550915, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796091002.1555283, "ms": 147.6676, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091002.3037405, "ms": 272.381, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091034.308139, "bytes": 851968, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d"}
+{"node": "3090", "kind": "infer", "t": 1796091034.3089516, "ms": 2799.4606, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "positions": 52, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091037.1090868, "ms": 942.096, "bytes": 851968, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091041.1498933, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d"}
+{"node": "3090", "kind": "infer", "t": 1796091041.1503618, "ms": 297.0695, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091041.447853, "ms": 764.294, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091094.4784007, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796091094.478729, "ms": 363.3593, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091094.8426063, "ms": 679.416, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091126.7224221, "bytes": 16384, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d"}
+{"node": "3090", "kind": "infer", "t": 1796091126.7229648, "ms": 357.2493, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091127.0807002, "ms": 551.793, "bytes": 16384, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091184.6499407, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d"}
+{"node": "3090", "kind": "infer", "t": 1796091184.6504645, "ms": 475.6577, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091185.126687, "ms": 652.268, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091243.0323076, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796091243.032847, "ms": 353.3967, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091243.386892, "ms": 446.905, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091310.749372, "bytes": 16384, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d"}
+{"node": "3090", "kind": "infer", "t": 1796091310.7497385, "ms": 262.1279, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091311.0122156, "ms": 589.473, "bytes": 16384, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091363.1514554, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d"}
+{"node": "3090", "kind": "infer", "t": 1796091363.15188, "ms": 393.4387, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091363.5459118, "ms": 642.771, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091397.1054225, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796091397.1059456, "ms": 270.2455, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091397.3766823, "ms": 635.737, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091455.840927, "bytes": 16384, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d"}
+{"node": "3090", "kind": "infer", "t": 1796091455.8413599, "ms": 382.3326, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091456.2240794, "ms": 660.162, "bytes": 16384, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091500.0387836, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d"}
+{"node": "3090", "kind": "infer", "t": 1796091500.039127, "ms": 280.6398, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091500.3203087, "ms": 728.857, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091554.2587442, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796091554.2591603, "ms": 361.3153, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091554.6210396, "ms": 639.522, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091591.4433413, "bytes": 16384, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d"}
+{"node": "3090", "kind": "infer", "t": 1796091591.4437559, "ms": 293.9195, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091591.7380874, "ms": 518.556, "bytes": 16384, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091632.540582, "bytes": 851968, "request": "85fde774-af3a-4ba4-b6a8-aee3734526e6"}
+{"node": "3090", "kind": "infer", "t": 1796091632.5410535, "ms": 2793.0506, "request": "85fde774-af3a-4ba4-b6a8-aee3734526e6", "positions": 52, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091635.3346798, "ms": 1090.981, "bytes": 851968, "request": "85fde774-af3a-4ba4-b6a8-aee3734526e6", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091644.0667794, "bytes": 851968, "request": "1628fdcc-f362-42eb-807e-dd412853e08a"}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091646.6895874, "bytes": 851968, "request": "56f522a8-ce77-4d02-b007-9665ae12b04b"}
+{"node": "3090", "kind": "infer", "t": 1796091644.0673206, "ms": 2785.2718, "request": "1628fdcc-f362-42eb-807e-dd412853e08a", "positions": 52, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091646.853997, "ms": 1122.419, "bytes": 851968, "request": "1628fdcc-f362-42eb-807e-dd412853e08a", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091649.374699, "bytes": 851968, "request": "ac8c05ef-cf2d-4095-b69b-152ab6104a9d"}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091649.375457, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d"}
+{"node": "3090", "kind": "infer", "t": 1796091646.8527617, "ms": 2802.4564, "request": "56f522a8-ce77-4d02-b007-9665ae12b04b", "positions": 52, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091649.6567512, "ms": 1772.419, "bytes": 851968, "request": "56f522a8-ce77-4d02-b007-9665ae12b04b", "error": null}
+{"node": "3090", "kind": "infer", "t": 1796091649.655379, "ms": 2814.8407, "request": "ac8c05ef-cf2d-4095-b69b-152ab6104a9d", "positions": 52, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "infer", "t": 1796091652.470436, "ms": 390.8993, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091652.4729931, "ms": 1669.806, "bytes": 851968, "request": "ac8c05ef-cf2d-4095-b69b-152ab6104a9d", "error": null}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091652.8617764, "ms": 1684.66, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091682.9150248, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796091682.9154935, "ms": 360.6555, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091683.27672, "ms": 614.159, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091728.348635, "bytes": 16384, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d"}
+{"node": "3090", "kind": "infer", "t": 1796091728.3489897, "ms": 270.1902, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091728.619617, "ms": 652.662, "bytes": 16384, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091791.8466756, "bytes": 16384, "request": "85fde774-af3a-4ba4-b6a8-aee3734526e6"}
+{"node": "3090", "kind": "infer", "t": 1796091791.8471386, "ms": 363.6996, "request": "85fde774-af3a-4ba4-b6a8-aee3734526e6", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091792.211179, "ms": 846.962, "bytes": 16384, "request": "85fde774-af3a-4ba4-b6a8-aee3734526e6", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091858.7516236, "bytes": 16384, "request": "1628fdcc-f362-42eb-807e-dd412853e08a"}
+{"node": "3090", "kind": "infer", "t": 1796091858.7521589, "ms": 357.4794, "request": "1628fdcc-f362-42eb-807e-dd412853e08a", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091859.1100752, "ms": 656.035, "bytes": 16384, "request": "1628fdcc-f362-42eb-807e-dd412853e08a", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091925.5829644, "bytes": 16384, "request": "56f522a8-ce77-4d02-b007-9665ae12b04b"}
+{"node": "3090", "kind": "infer", "t": 1796091925.5841196, "ms": 468.3304, "request": "56f522a8-ce77-4d02-b007-9665ae12b04b", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091926.0529966, "ms": 624.346, "bytes": 16384, "request": "56f522a8-ce77-4d02-b007-9665ae12b04b", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796091990.3493366, "bytes": 16384, "request": "ac8c05ef-cf2d-4095-b69b-152ab6104a9d"}
+{"node": "3090", "kind": "infer", "t": 1796091990.3497071, "ms": 283.7779, "request": "ac8c05ef-cf2d-4095-b69b-152ab6104a9d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796091990.633911, "ms": 713.574, "bytes": 16384, "request": "ac8c05ef-cf2d-4095-b69b-152ab6104a9d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796092032.2182446, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d"}
+{"node": "3090", "kind": "infer", "t": 1796092032.2188802, "ms": 261.9815, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796092032.481444, "ms": 738.542, "bytes": 16384, "request": "6d9912c1-1565-416e-815f-29cb0ed2de2d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796092079.0615606, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f"}
+{"node": "3090", "kind": "infer", "t": 1796092079.0619614, "ms": 359.3535, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796092079.4217541, "ms": 877.875, "bytes": 16384, "request": "0a50aa43-1f23-49a3-a886-712a49b4fd1f", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796092125.503888, "bytes": 16384, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d"}
+{"node": "3090", "kind": "infer", "t": 1796092125.5043344, "ms": 264.1651, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796092125.769037, "ms": 571.825, "bytes": 16384, "request": "8ae0f49b-cf51-405a-9d49-94aa170bc24d", "error": null}
+{"node": "3090", "kind": "recv_tensor", "t": 1796092188.2858279, "bytes": 16384, "request": "85fde774-af3a-4ba4-b6a8-aee3734526e6"}
+{"node": "3090", "kind": "infer", "t": 1796092188.2862277, "ms": 384.1966, "request": "85fde774-af3a-4ba4-b6a8-aee3734526e6", "positions": 1, "layers": [44, 54, 80]}
+{"node": "3090", "kind": "send_tensor", "to": "4090", "t": 1796092188.6709647, "ms": 798.134, "bytes": 16384, "request": "85fde774-af3a-4ba4-b6a8-aee3734526e6", "error": null}

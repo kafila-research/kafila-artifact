@@ -1,0 +1,12 @@
+# uname
+Linux 6563242db76a 6.8.0-138-generic #138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC  x86_64 x86_64 x86_64 GNU/Linux
+# gpu
+NVIDIA GeForce RTX 4090, 24564 MiB, 595.84, 8.9
+# kafila
+Warning: could not connect to a running Ollama instance
+Warning: client version is 3fc792ceeddd
+version 3fc792ceeddd
+built 2026-11-30T05:04:24Z on build-host
+go go1.26.10
+# disk
+overlay         146G   93G   54G  64% /

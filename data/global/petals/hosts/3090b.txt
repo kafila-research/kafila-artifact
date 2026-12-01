@@ -1,0 +1,6 @@
+# uname
+Linux 45d6e2691cf0 6.8.0-146-generic #146-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep  3 16:12:30 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+# gpu
+NVIDIA GeForce RTX 3090, 24576 MiB, 580.178.04, 8.6
+# petals
+petals 2.3.0.dev2 torch 2.7.1+cu128 transformers 4.43.1 hivemind 1.2.0.dev0

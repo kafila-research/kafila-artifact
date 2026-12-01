@@ -1,0 +1,1 @@
+<s>{{- range .Messages }}{{ if eq .Role "system" }}[SYSTEM_PROMPT]{{ .Content }}[/SYSTEM_PROMPT]{{ else if eq .Role "assistant" }}{{ .Content }}</s>{{ else }}[INST]{{ .Content }}[/INST]{{ end }}{{ end }}

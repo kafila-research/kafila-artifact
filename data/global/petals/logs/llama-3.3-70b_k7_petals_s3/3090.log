@@ -1,0 +1,74 @@
+Nov 30 22:01:46.434 [INFO] Running Petals 2.3.0.dev2
+Nov 30 22:01:46.735 [INFO] Make sure you follow the Llama terms of use: https://llama.meta.com/llama3/license, https://llama.meta.com/llama2/license
+Nov 30 22:01:46.735 [INFO] Using DHT prefix: Llama-3-3-70B-Instruct-hf
+Nov 30 22:01:46.882 [INFO] Checking that identity from `/root/petals-store/identity.key` is not used by other peers
+Nov 30 22:02:06.069 [INFO] This server is accessible directly
+Nov 30 22:02:06.342 [INFO] Checking that identity from `/root/petals-store/identity.key` is not used by other peers
+Nov 30 22:02:18.531 [INFO] Connecting to a private swarm, initial peers: ['/ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv', '/ip4/127.0.0.1/tcp/31338/p2p/QmWcL6PmDXdchPnjAZLyTPNRA7vqQYeRNQTSe4yfFMUg5F', '/ip4/127.0.0.1/tcp/31339/p2p/QmWRNX853i8w9w228m6zKXGahF3cNNrSXvsi2pZA5qMwzU', '/ip4/127.0.0.1/tcp/31340/p2p/QmaZZQ9NwnSX2QaAPwWExYzd46G9rKpLDLQ8q4PkouUehB']
+Nov 30 22:02:18.531 [INFO] Running a server on ['/ip4/127.0.0.1/tcp/31341/p2p/QmVPq1mEJva5bCFSZjjg26yiAgamwSVPu9VRvR14ZppePq']
+Nov 30 22:02:18.531 [INFO] Model weights are loaded in float16 format
+Nov 30 22:02:18.720 [INFO] Server will fill your GPU memory with 13 transformer blocks. If you want to leave some free GPU memory, please specify a lesser --num_blocks manually
+Nov 30 22:02:18.720 [INFO] Attention cache for all blocks will consume up to 0.81 GiB
+Nov 30 22:02:18.720 [INFO] Loading throughput info
+Nov 30 22:02:18.721 [INFO] Reporting throughput: 665.3 tokens/sec for 13 blocks
+Nov 30 22:02:26.294 [INFO] Announced that blocks [67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79] are joining
+Nov 30 22:02:26.775 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 67
+Nov 30 22:02:28.679 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 68
+Nov 30 22:02:29.479 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 69
+Nov 30 22:02:30.274 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 70
+Nov 30 22:02:31.078 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 71
+Nov 30 22:02:31.878 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 72
+Nov 30 22:02:32.885 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 73
+Nov 30 22:02:34.072 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 74
+Nov 30 22:02:35.096 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 75
+Nov 30 22:02:35.996 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 76
+Nov 30 22:02:36.878 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 77
+Nov 30 22:02:37.596 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 78
+Nov 30 22:02:38.473 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 79
+Nov 30 22:02:39.077 [INFO] Started
+Nov 30 22:03:03.059 [INFO] reachability.rpc_check(remote_peer=...GDpbZr, check_peer=...GDpbZr) -> True
+Nov 30 22:04:25.803 [INFO] reachability.rpc_check(remote_peer=...37aS3G, check_peer=...37aS3G) -> True
+Nov 30 22:06:45.451 [INFO] rpc_inference.open(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:06:45.453 [INFO] rpc_inference.wait_for_alloc(size=0.00 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 22:06:45.454 [INFO] rpc_inference.alloc_done(size=0.00 GiB)
+Nov 30 22:09:46.102 [INFO] rpc_inference.close(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:10:13.077 [INFO] rpc_inference.open(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:10:13.079 [INFO] rpc_inference.wait_for_alloc(size=0.00 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 22:10:13.081 [INFO] rpc_inference.alloc_done(size=0.00 GiB)
+Nov 30 22:12:49.839 [INFO] rpc_inference.close(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:13:11.307 [INFO] rpc_inference.open(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:13:11.309 [INFO] rpc_inference.wait_for_alloc(size=0.00 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 22:13:11.311 [INFO] rpc_inference.alloc_done(size=0.00 GiB)
+Nov 30 22:15:47.506 [INFO] rpc_inference.close(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:16:16.147 [INFO] rpc_inference.open(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:16:16.149 [INFO] rpc_inference.wait_for_alloc(size=0.00 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 22:16:16.150 [INFO] rpc_inference.alloc_done(size=0.00 GiB)
+Nov 30 22:18:50.458 [INFO] rpc_inference.close(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:19:22.773 [INFO] rpc_inference.open(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:19:22.775 [INFO] rpc_inference.wait_for_alloc(size=0.00 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 22:19:22.776 [INFO] rpc_inference.alloc_done(size=0.00 GiB)
+Nov 30 22:21:57.713 [INFO] rpc_inference.close(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:22:32.075 [INFO] rpc_inference.open(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:22:32.077 [INFO] rpc_inference.wait_for_alloc(size=0.00 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 22:22:32.079 [INFO] rpc_inference.alloc_done(size=0.00 GiB)
+Nov 30 22:25:13.144 [INFO] rpc_inference.close(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:25:41.199 [INFO] rpc_inference.open(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:25:41.201 [INFO] rpc_inference.wait_for_alloc(size=0.00 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 22:25:41.203 [INFO] rpc_inference.alloc_done(size=0.00 GiB)
+Nov 30 22:28:23.186 [INFO] rpc_inference.close(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:29:06.760 [INFO] rpc_inference.open(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:29:06.760 [INFO] rpc_inference.wait_for_alloc(size=0.00 GiB), already used 0.00/0.81 GiB (0.0%)
+Nov 30 22:29:06.761 [INFO] rpc_inference.alloc_done(size=0.00 GiB)
+Nov 30 22:29:11.313 [INFO] rpc_inference.open(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:29:11.314 [INFO] rpc_inference.wait_for_alloc(size=0.00 GiB), already used 0.00/0.81 GiB (0.6%)
+Nov 30 22:29:11.315 [INFO] rpc_inference.alloc_done(size=0.00 GiB)
+Nov 30 22:29:23.431 [INFO] rpc_inference.open(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:29:23.432 [INFO] rpc_inference.wait_for_alloc(size=0.00 GiB), already used 0.01/0.81 GiB (1.2%)
+Nov 30 22:29:23.432 [INFO] rpc_inference.alloc_done(size=0.00 GiB)
+Nov 30 22:29:28.473 [INFO] rpc_inference.open(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:29:28.474 [INFO] rpc_inference.wait_for_alloc(size=0.00 GiB), already used 0.01/0.81 GiB (1.8%)
+Nov 30 22:29:28.475 [INFO] rpc_inference.alloc_done(size=0.00 GiB)
+Nov 30 22:32:10.161 [INFO] rpc_inference.close(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:32:10.161 [INFO] rpc_inference.close(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:32:10.161 [INFO] rpc_inference.close(blocks=69:80, remote_peer=...5kh3Sr)
+Nov 30 22:32:10.283 [INFO] rpc_inference.close(blocks=69:80, remote_peer=...5kh3Sr)

@@ -1,0 +1,1 @@
+{"client": 0, "tokens": 1, "counted_from": "stream_chunks", "finish_reason": null, "seconds": 600.013, "ttft_s": 116.903, "decode_tok_s": null, "tok_s": 0.0, "text": "The", "error": null, "options": {"temperature": 0.0, "max_generate_tokens": 64}}

@@ -1,0 +1,61 @@
+{
+ "started": "2026-09-08T12:38:11+10:00",
+ "product": {
+  "commit": "fb4039568974adb6732325ff211d26984766062d",
+  "clean": false
+ },
+ "harness": {
+  "commit": "90f67cb56e0aca5cd23be0228df0d81093000adb",
+  "clean": false
+ },
+ "rendezvous": "35.189.30.29:443",
+ "fleet": [
+  {
+   "name": "campus-l40s",
+   "ssh": "kafila-linux",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/tmp/sweep"
+  },
+  {
+   "name": "campus-l40",
+   "ssh": "gr1o11",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/tmp/sweep"
+  },
+  {
+   "name": "campus-a40",
+   "ssh": "ho8icq",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/tmp/sweep"
+  },
+  {
+   "name": "mac",
+   "ssh": "LOCAL",
+   "serve": "9400",
+   "ring": "9401",
+   "store": "/Users/user/.kafila-sweep"
+  }
+ ],
+ "models": [
+  "qwen3-8b"
+ ],
+ "allocations": [
+  "planner",
+  "pinned",
+  "counted"
+ ],
+ "concurrency": 4,
+ "context": 16384,
+ "loads": [
+  1,
+  4
+ ],
+ "tokens": 64,
+ "repeats": 5,
+ "prompt": "The capital of France is",
+ "sessions": 5,
+ "weights": "bf16, unquantized"
+}

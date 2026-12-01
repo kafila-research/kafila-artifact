@@ -1,0 +1,6 @@
+# uname
+Linux 86cee111c03f 6.8.0-90-generic #91~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Nov 20 15:20:45 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+# gpu
+NVIDIA RTX A6000, 49140 MiB, 580.126.09, 8.6
+# petals
+petals 2.3.0.dev2 torch 2.7.1+cu128 transformers 4.43.1 hivemind 1.2.0.dev0

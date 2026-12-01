@@ -1,0 +1,2206 @@
+{
+  "schema": 1,
+  "session": "hmod6buss5vfc",
+  "model": "llama-3.3-70b",
+  "started": "2026-11-30T17:02:26.220562904Z",
+  "node": "5090",
+  "peer_id": "ujwdi3y",
+  "role": "middle",
+  "blocks": "[60,77)",
+  "members": [
+    {
+      "name": "a6000",
+      "peer_id": "jmxigki",
+      "blocks": "[0,16)",
+      "working_set_bytes": 45934803518,
+      "gpu": true,
+      "device": "NVIDIA RTX A6000",
+      "backend": "cuda",
+      "head": true,
+      "bandwidth_gbps": 610.9935789349433,
+      "dispatch_us": 65.1217958984375,
+      "compute_gflops": 15452.619772150827,
+      "class": "restrictive",
+      "reach": {
+        "mapping": "port-dependent",
+        "filtering": "port-restricted",
+        "reflexive": "64.247.196.178:57867",
+        "evidence": {
+          "mapped_primary": "64.247.196.178:57867",
+          "mapped_alt": "64.247.196.178:18481",
+          "alt_reply_heard": false,
+          "round_trip_ms": 192
+        }
+      },
+      "links": {
+        "227433y": {
+          "direct": false,
+          "one_way_ms": 267.706193,
+          "bytes_per_s": 248422.48843704734
+        },
+        "4abek5y": {
+          "direct": false,
+          "one_way_ms": 246.3500465,
+          "bytes_per_s": 273421.2655667249
+        },
+        "73ldqda": {
+          "direct": false,
+          "one_way_ms": 110.73175,
+          "bytes_per_s": 452781.59774155973
+        },
+        "gothsta": {
+          "direct": false,
+          "one_way_ms": 245.1544865,
+          "bytes_per_s": 293502.1497663173
+        },
+        "tq7uygy": {
+          "direct": false,
+          "one_way_ms": 263.7582135,
+          "bytes_per_s": 256506.34226716304
+        },
+        "ujwdi3y": {
+          "direct": false,
+          "one_way_ms": 170.6422335,
+          "bytes_per_s": 451316.1285541102
+        }
+      }
+    },
+    {
+      "name": "3090b",
+      "peer_id": "tq7uygy",
+      "blocks": "[16,28)",
+      "working_set_bytes": 22829679739,
+      "gpu": true,
+      "device": "NVIDIA GeForce RTX 3090",
+      "backend": "cuda",
+      "bandwidth_gbps": 846.6483108498364,
+      "dispatch_us": 24.09384130859375,
+      "compute_gflops": 16757.464815731408,
+      "class": "restrictive",
+      "reach": {
+        "mapping": "port-dependent",
+        "filtering": "port-restricted",
+        "reflexive": "90.95.12.246:42049",
+        "evidence": {
+          "mapped_primary": "90.95.12.246:42049",
+          "mapped_alt": "90.95.12.246:46530",
+          "alt_reply_heard": false,
+          "round_trip_ms": 331
+        }
+      },
+      "links": {
+        "227433y": {
+          "direct": false,
+          "one_way_ms": 345.5231735,
+          "bytes_per_s": 238942.8380002988
+        },
+        "4abek5y": {
+          "direct": false,
+          "one_way_ms": 319.002535,
+          "bytes_per_s": 254525.9754504306
+        },
+        "73ldqda": {
+          "direct": false,
+          "one_way_ms": 179.8569375,
+          "bytes_per_s": 255846.49834724402
+        },
+        "gothsta": {
+          "direct": false,
+          "one_way_ms": 312.168944,
+          "bytes_per_s": 260338.18009440418
+        },
+        "jmxigki": {
+          "direct": false,
+          "one_way_ms": 263.7582135,
+          "bytes_per_s": 256506.34226716304
+        },
+        "ujwdi3y": {
+          "direct": false,
+          "one_way_ms": 238.8941585,
+          "bytes_per_s": 263436.70525104
+        }
+      }
+    },
+    {
+      "name": "3090",
+      "peer_id": "4abek5y",
+      "blocks": "[28,40)",
+      "working_set_bytes": 22831572418,
+      "gpu": true,
+      "device": "NVIDIA GeForce RTX 3090",
+      "backend": "cuda",
+      "bandwidth_gbps": 793.3528340760105,
+      "dispatch_us": 27.13992431640625,
+      "compute_gflops": 15916.605048453426,
+      "class": "restrictive",
+      "reach": {
+        "mapping": "port-dependent",
+        "filtering": "port-restricted",
+        "reflexive": "80.15.7.37:48203",
+        "evidence": {
+          "mapped_primary": "80.15.7.37:48203",
+          "mapped_alt": "80.15.7.37:60149",
+          "alt_reply_heard": false,
+          "round_trip_ms": 333
+        }
+      },
+      "links": {
+        "227433y": {
+          "direct": false,
+          "one_way_ms": 326.667364,
+          "bytes_per_s": 249644.50865380236
+        },
+        "73ldqda": {
+          "direct": false,
+          "one_way_ms": 170.270349,
+          "bytes_per_s": 277985.28501928493
+        },
+        "gothsta": {
+          "direct": false,
+          "one_way_ms": 298.7417345,
+          "bytes_per_s": 273912.0405414145
+        },
+        "jmxigki": {
+          "direct": false,
+          "one_way_ms": 246.3500465,
+          "bytes_per_s": 273421.2655667249
+        },
+        "tq7uygy": {
+          "direct": false,
+          "one_way_ms": 319.002535,
+          "bytes_per_s": 254525.9754504306
+        },
+        "ujwdi3y": {
+          "direct": false,
+          "one_way_ms": 227.3394025,
+          "bytes_per_s": 278717.3203598989
+        }
+      }
+    },
+    {
+      "name": "4090",
+      "peer_id": "227433y",
+      "blocks": "[40,52)",
+      "working_set_bytes": 22790584075,
+      "gpu": true,
+      "device": "NVIDIA GeForce RTX 4090",
+      "backend": "cuda",
+      "bandwidth_gbps": 973.8536546432427,
+      "dispatch_us": 75.99878466796875,
+      "compute_gflops": 26917.407465529497,
+      "class": "ordinary",
+      "reach": {
+        "mapping": "endpoint-independent",
+        "filtering": "port-restricted",
+        "reflexive": "94.70.140.194:48670",
+        "evidence": {
+          "mapped_primary": "94.70.140.194:48670",
+          "mapped_alt": "94.70.140.194:48670",
+          "alt_reply_heard": false,
+          "round_trip_ms": 343
+        }
+      },
+      "links": {
+        "4abek5y": {
+          "direct": false,
+          "one_way_ms": 326.667364,
+          "bytes_per_s": 249644.50865380236
+        },
+        "73ldqda": {
+          "direct": false,
+          "one_way_ms": 194.608007,
+          "bytes_per_s": 239002.95128310166
+        },
+        "gothsta": {
+          "direct": true,
+          "one_way_ms": 128.121364,
+          "bytes_per_s": 502105.22224942275
+        },
+        "jmxigki": {
+          "direct": false,
+          "one_way_ms": 267.706193,
+          "bytes_per_s": 248422.48843704734
+        },
+        "tq7uygy": {
+          "direct": false,
+          "one_way_ms": 345.5231735,
+          "bytes_per_s": 238942.8380002988
+        },
+        "ujwdi3y": {
+          "direct": true,
+          "one_way_ms": 145.250669,
+          "bytes_per_s": 447322.6216256325
+        }
+      }
+    },
+    {
+      "name": "5080",
+      "peer_id": "gothsta",
+      "blocks": "[52,60)",
+      "working_set_bytes": 14959799337,
+      "gpu": true,
+      "device": "NVIDIA GeForce RTX 5080",
+      "backend": "cuda",
+      "bandwidth_gbps": 853.9375299181753,
+      "dispatch_us": 197.1105625,
+      "compute_gflops": 14335.457311193659,
+      "class": "ordinary",
+      "reach": {
+        "mapping": "endpoint-independent",
+        "filtering": "port-restricted",
+        "reflexive": "217.164.125.5:60847",
+        "evidence": {
+          "mapped_primary": "217.164.125.5:60847",
+          "mapped_alt": "217.164.125.5:60847",
+          "alt_reply_heard": false,
+          "round_trip_ms": 293
+        }
+      },
+      "links": {
+        "227433y": {
+          "direct": true,
+          "one_way_ms": 128.121364,
+          "bytes_per_s": 502105.22224942275
+        },
+        "4abek5y": {
+          "direct": false,
+          "one_way_ms": 298.7417345,
+          "bytes_per_s": 273912.0405414145
+        },
+        "73ldqda": {
+          "direct": false,
+          "one_way_ms": 161.736917,
+          "bytes_per_s": 222232.56797445973
+        },
+        "jmxigki": {
+          "direct": false,
+          "one_way_ms": 245.1544865,
+          "bytes_per_s": 293502.1497663173
+        },
+        "tq7uygy": {
+          "direct": false,
+          "one_way_ms": 312.168944,
+          "bytes_per_s": 260338.18009440418
+        },
+        "ujwdi3y": {
+          "direct": true,
+          "one_way_ms": 79.9740595,
+          "bytes_per_s": 814985.3060366604
+        }
+      }
+    },
+    {
+      "name": "5090",
+      "peer_id": "ujwdi3y",
+      "blocks": "[60,77)",
+      "working_set_bytes": 30386025922,
+      "gpu": true,
+      "device": "NVIDIA GeForce RTX 5090",
+      "backend": "cuda",
+      "bandwidth_gbps": 1616.0053458390653,
+      "dispatch_us": 11.494723632812502,
+      "compute_gflops": 35535.04384123201,
+      "class": "restrictive",
+      "reach": {
+        "mapping": "port-dependent",
+        "filtering": "port-restricted",
+        "reflexive": "180.189.55.38:40869",
+        "evidence": {
+          "mapped_primary": "180.189.55.38:40869",
+          "mapped_alt": "180.189.55.38:50093",
+          "alt_reply_heard": false,
+          "round_trip_ms": 150
+        }
+      },
+      "links": {
+        "227433y": {
+          "direct": true,
+          "one_way_ms": 145.250669,
+          "bytes_per_s": 447322.6216256325
+        },
+        "4abek5y": {
+          "direct": false,
+          "one_way_ms": 227.3394025,
+          "bytes_per_s": 278717.3203598989
+        },
+        "73ldqda": {
+          "direct": false,
+          "one_way_ms": 87.9375205,
+          "bytes_per_s": 584084.4205547397
+        },
+        "gothsta": {
+          "direct": true,
+          "one_way_ms": 79.9740595,
+          "bytes_per_s": 814985.3060366604
+        },
+        "jmxigki": {
+          "direct": false,
+          "one_way_ms": 170.6422335,
+          "bytes_per_s": 451316.1285541102
+        },
+        "tq7uygy": {
+          "direct": false,
+          "one_way_ms": 238.8941585,
+          "bytes_per_s": 263436.70525104
+        }
+      }
+    },
+    {
+      "name": "mac",
+      "peer_id": "73ldqda",
+      "blocks": "[77,80)",
+      "working_set_bytes": 10189815808,
+      "gpu": true,
+      "device": "Apple M3 Pro",
+      "backend": "metal",
+      "bandwidth_gbps": 140.16563938666837,
+      "dispatch_us": 142.477294921875,
+      "compute_gflops": 2744.3354962911153,
+      "class": "restrictive",
+      "reach": {
+        "mapping": "port-dependent",
+        "filtering": "port-restricted",
+        "reflexive": "128.250.0.126:16384",
+        "evidence": {
+          "mapped_primary": "128.250.0.126:16384",
+          "mapped_alt": "128.250.0.126:28978",
+          "alt_reply_heard": false,
+          "round_trip_ms": 32
+        }
+      },
+      "links": {
+        "227433y": {
+          "direct": false,
+          "one_way_ms": 194.608007,
+          "bytes_per_s": 239002.95128310166
+        },
+        "4abek5y": {
+          "direct": false,
+          "one_way_ms": 170.270349,
+          "bytes_per_s": 277985.28501928493
+        },
+        "gothsta": {
+          "direct": false,
+          "one_way_ms": 161.736917,
+          "bytes_per_s": 222232.56797445973
+        },
+        "jmxigki": {
+          "direct": false,
+          "one_way_ms": 110.73175,
+          "bytes_per_s": 452781.59774155973
+        },
+        "tq7uygy": {
+          "direct": false,
+          "one_way_ms": 179.8569375,
+          "bytes_per_s": 255846.49834724402
+        },
+        "ujwdi3y": {
+          "direct": false,
+          "one_way_ms": 87.9375205,
+          "bytes_per_s": 584084.4205547397
+        }
+      }
+    }
+  ],
+  "predicted": [
+    {
+      "a": "3090",
+      "b": "3090b",
+      "direct": false
+    },
+    {
+      "a": "3090",
+      "b": "4090",
+      "direct": false
+    },
+    {
+      "a": "3090",
+      "b": "5080",
+      "direct": false
+    },
+    {
+      "a": "3090",
+      "b": "5090",
+      "direct": false
+    },
+    {
+      "a": "3090",
+      "b": "a6000",
+      "direct": false
+    },
+    {
+      "a": "3090",
+      "b": "mac",
+      "direct": false
+    },
+    {
+      "a": "3090b",
+      "b": "4090",
+      "direct": false
+    },
+    {
+      "a": "3090b",
+      "b": "5080",
+      "direct": false
+    },
+    {
+      "a": "3090b",
+      "b": "5090",
+      "direct": false
+    },
+    {
+      "a": "3090b",
+      "b": "a6000",
+      "direct": false
+    },
+    {
+      "a": "3090b",
+      "b": "mac",
+      "direct": false
+    },
+    {
+      "a": "4090",
+      "b": "5080",
+      "direct": true
+    },
+    {
+      "a": "4090",
+      "b": "5090",
+      "direct": false
+    },
+    {
+      "a": "4090",
+      "b": "a6000",
+      "direct": false
+    },
+    {
+      "a": "4090",
+      "b": "mac",
+      "direct": false
+    },
+    {
+      "a": "5080",
+      "b": "5090",
+      "direct": false
+    },
+    {
+      "a": "5080",
+      "b": "a6000",
+      "direct": false
+    },
+    {
+      "a": "5080",
+      "b": "mac",
+      "direct": false
+    },
+    {
+      "a": "5090",
+      "b": "a6000",
+      "direct": false
+    },
+    {
+      "a": "5090",
+      "b": "mac",
+      "direct": false
+    },
+    {
+      "a": "a6000",
+      "b": "mac",
+      "direct": false
+    }
+  ],
+  "edges": [
+    {
+      "peer": "73ldqda",
+      "direct": false,
+      "took": 20814241395,
+      "error": "no direct path; relaying",
+      "relayed_quic": true
+    },
+    {
+      "peer": "gothsta",
+      "direct": true,
+      "addr": "217.164.125.5:60847",
+      "took": 2702669040
+    }
+  ],
+  "setup": [
+    {
+      "name": "probe",
+      "took_ns": 3448357546
+    },
+    {
+      "name": "measure device",
+      "took_ns": 9996965504
+    },
+    {
+      "name": "wait for the plan",
+      "took_ns": 47133469713
+    },
+    {
+      "name": "load",
+      "took_ns": 33770337040
+    },
+    {
+      "name": "close the ring",
+      "took_ns": 90731
+    }
+  ],
+  "setup_total_ns": 505383326438,
+  "trace": "/root/sweep/trace-llama-3.3-70b_k7_counted_s5.ndjson",
+  "run": {
+    "command": [
+      "/root/kafila-3fc7/bin/kafila",
+      "runner",
+      "--session",
+      "--rendezvous",
+      "34.129.114.53:19400",
+      "--code",
+      "xtejjopp",
+      "--serve",
+      "9300",
+      "--port",
+      "9301",
+      "--name",
+      "5090",
+      "--trace",
+      "/root/sweep/trace-llama-3.3-70b_k7_counted_s5.ndjson",
+      "--record",
+      "/root/sweep/records/llama-3.3-70b_k7_counted_s5"
+    ],
+    "flags": {
+      "baseline": "",
+      "code": "xtejjopp",
+      "concurrency": "0",
+      "context": "0",
+      "control": "",
+      "count-relays": "false",
+      "describe": "false",
+      "draft-depth": "0",
+      "drafter": "",
+      "drafting-data": "",
+      "group": "",
+      "hold-drafter": "false",
+      "host": "false",
+      "join": "",
+      "kv-residency": "false",
+      "listen": ":9400",
+      "members": "2",
+      "membership": "auto",
+      "model": "",
+      "name": "5090",
+      "pin-head": "false",
+      "port": "9301",
+      "predraft": "on",
+      "probe-pairs": "auto",
+      "profile": "false",
+      "profile-block-us": "0",
+      "profile-head-us": "0",
+      "record": "/root/sweep/records/llama-3.3-70b_k7_counted_s5",
+      "relay-only": "false",
+      "rendezvous": "34.129.114.53:19400",
+      "serve": "9300",
+      "serve-rendezvous": "",
+      "share": "all",
+      "simulate-bandwidth": "0",
+      "simulate-memory": "0",
+      "simulate-overhead": "0",
+      "simulate-rtt": "0",
+      "simulate-site": "",
+      "site-latency": "",
+      "trace": "/root/sweep/trace-llama-3.3-70b_k7_counted_s5.ndjson",
+      "wait": "10m0s"
+    },
+    "env": {
+      "CUDA_HOME": "/root/kafila-3fc7/lib/ollama/mlx_cuda_v13",
+      "CUDA_VERSION": "12.8.1",
+      "KAFILA_FETCH_WORKERS": "32",
+      "LD_LIBRARY_PATH": "/root/kafila-3fc7/lib/ollama/mlx_cuda_v13:/root/kafila-3fc7/lib/ollama/mlx_cuda_v13",
+      "MLX_CUDA_USE_CUDNN_SDPA": "0",
+      "OLLAMA_MODELS": "/root/sweep"
+    },
+    "build": {
+      "version": "3fc792ceeddd",
+      "revision": "3fc792ceeddd7bf9578f079af8d531b2acde9d54",
+      "time": "2026-11-30T04:37:03Z",
+      "go_version": "go1.26.10"
+    },
+    "host": {
+      "os": "linux",
+      "arch": "amd64",
+      "os_version": "Ubuntu 22.04.5 LTS",
+      "kernel": "7.0.0-38-generic",
+      "mlx": "0.32.1-37-gc793734",
+      "device": "NVIDIA GeForce RTX 5090",
+      "backend": "cuda",
+      "cuda": "libcudart.so.12",
+      "driver": "580.178.04"
+    },
+    "checkpoint": {
+      "name": "llama-3.3-70b",
+      "repo": "mlx-community/Llama-3.3-70B-Instruct-bf16",
+      "revision": "7ced2d99aa416177f4a9b582bb1d7f6f45457e44",
+      "dtype": "BF16"
+    },
+    "activation_encoding": "q8"
+  },
+  "plan": {
+    "serve_addr": "",
+    "model": "llama-3.3-70b",
+    "total_blocks": 80,
+    "tied_embeddings": false,
+    "members": [
+      {
+        "id": 0,
+        "capability": {
+          "name": "a6000",
+          "working_set_bytes": 45934803518,
+          "gpu": true,
+          "upload_bps": 46043372.203518234,
+          "wire": [
+            "q8"
+          ],
+          "device": "NVIDIA RTX A6000",
+          "backend": "cuda",
+          "port": 0,
+          "serve_port": 9300,
+          "direct_interface": true,
+          "bandwidth_gbps": 610.9935789349433,
+          "dispatch_us": 65.1217958984375,
+          "block_host_us": 519.8682421875001,
+          "draft_steps_us": {
+            "gemma-3-1b": 15841.7244375,
+            "gemma-3-270m": 9690.4574375,
+            "gemma-3-4b": 23179.7276875,
+            "granite-4.0-1b": 17943.6280625,
+            "granite-4.0-350m": 11780.163812499999,
+            "llama-3.1-8b": 25518.129,
+            "llama-3.2-1b": 8242.108999999999,
+            "llama-3.2-3b": 12668.391,
+            "ministral-3-3b": 13201.381562499999,
+            "ministral-3-3b-8bit": 7934.43703125,
+            "qwen3-0.6b": 12907.94575,
+            "qwen3-1.7b": 13284.269812499999,
+            "qwen3-4b": 18106.5634375,
+            "qwen3-8b": 26688.777125
+          },
+          "drafting": [
+            {
+              "drafter": "llama-3.2-1b",
+              "target": "llama-3.3-70b",
+              "agreed": 215,
+              "trials": 332,
+              "hits": 250,
+              "tries": 332,
+              "step_us": 127764,
+              "steps": 12
+            },
+            {
+              "drafter": "llama-3.2-3b",
+              "target": "llama-3.3-70b",
+              "agreed": 9840,
+              "trials": 10775,
+              "hits": 2436,
+              "tries": 2910,
+              "step_us": 41863427,
+              "steps": 2847
+            }
+          ],
+          "compute_gflops": 15452.619772150827,
+          "reach": {
+            "mapping": "port-dependent",
+            "filtering": "port-restricted",
+            "reflexive": "64.247.196.178:57867",
+            "evidence": {
+              "mapped_primary": "64.247.196.178:57867",
+              "mapped_alt": "64.247.196.178:18481",
+              "alt_reply_heard": false,
+              "round_trip_ms": 192
+            }
+          },
+          "direct": {
+            "fingerprint": "8tSGC22ywXIo5DEAP0zLxprH53WWjnmIttyp3ez53BI",
+            "local": "172.25.1.2:57867"
+          },
+          "identity": "THY0w6w4QXGjYcNLjGTYVe5AhS-UqEa9XVhasvtVxTQ"
+        },
+        "host": "",
+        "peer_id": "jmxigki",
+        "links": {
+          "227433y": {
+            "direct": false,
+            "one_way_ms": 267.706193,
+            "bytes_per_s": 248422.48843704734
+          },
+          "4abek5y": {
+            "direct": false,
+            "one_way_ms": 246.3500465,
+            "bytes_per_s": 273421.2655667249
+          },
+          "73ldqda": {
+            "direct": false,
+            "one_way_ms": 110.73175,
+            "bytes_per_s": 452781.59774155973
+          },
+          "gothsta": {
+            "direct": false,
+            "one_way_ms": 245.1544865,
+            "bytes_per_s": 293502.1497663173
+          },
+          "tq7uygy": {
+            "direct": false,
+            "one_way_ms": 263.7582135,
+            "bytes_per_s": 256506.34226716304
+          },
+          "ujwdi3y": {
+            "direct": false,
+            "one_way_ms": 170.6422335,
+            "bytes_per_s": 451316.1285541102
+          }
+        }
+      },
+      {
+        "id": 2,
+        "capability": {
+          "name": "3090b",
+          "working_set_bytes": 22829679739,
+          "gpu": true,
+          "upload_bps": 41863489.39606721,
+          "wire": [
+            "q8"
+          ],
+          "device": "NVIDIA GeForce RTX 3090",
+          "backend": "cuda",
+          "port": 0,
+          "serve_port": 9300,
+          "direct_interface": true,
+          "bandwidth_gbps": 846.6483108498364,
+          "dispatch_us": 24.09384130859375,
+          "block_host_us": 181.22539062500002,
+          "draft_steps_us": {
+            "gemma-3-1b": 5167.9450156249995,
+            "gemma-3-270m": 3502.075265625,
+            "gemma-3-4b": 13139.87275,
+            "granite-4.0-1b": 7091.02778125,
+            "granite-4.0-350m": 4511.9585625,
+            "llama-3.2-1b": 4386.772531250001,
+            "llama-3.2-3b": 10640.8975,
+            "ministral-3-3b": 11028.11946875,
+            "ministral-3-3b-8bit": 5866.694359375,
+            "qwen3-0.6b": 4886.857,
+            "qwen3-1.7b": 7060.0376562500005,
+            "qwen3-4b": 12863.499562500001
+          },
+          "compute_gflops": 16757.464815731408,
+          "reach": {
+            "mapping": "port-dependent",
+            "filtering": "port-restricted",
+            "reflexive": "90.95.12.246:42049",
+            "evidence": {
+              "mapped_primary": "90.95.12.246:42049",
+              "mapped_alt": "90.95.12.246:46530",
+              "alt_reply_heard": false,
+              "round_trip_ms": 331
+            }
+          },
+          "direct": {
+            "fingerprint": "tQenmukQSeBwtI3o9XnujO9cUXgxOj7lia-goLQ3DF4",
+            "local": "172.25.1.2:42049"
+          },
+          "identity": "DiZFyMD8jivhR3FLCwSd_tK82Y2MsmlTkMPFzaIouXY"
+        },
+        "host": "",
+        "peer_id": "tq7uygy",
+        "links": {
+          "227433y": {
+            "direct": false,
+            "one_way_ms": 345.5231735,
+            "bytes_per_s": 238942.8380002988
+          },
+          "4abek5y": {
+            "direct": false,
+            "one_way_ms": 319.002535,
+            "bytes_per_s": 254525.9754504306
+          },
+          "73ldqda": {
+            "direct": false,
+            "one_way_ms": 179.8569375,
+            "bytes_per_s": 255846.49834724402
+          },
+          "gothsta": {
+            "direct": false,
+            "one_way_ms": 312.168944,
+            "bytes_per_s": 260338.18009440418
+          },
+          "jmxigki": {
+            "direct": false,
+            "one_way_ms": 263.7582135,
+            "bytes_per_s": 256506.34226716304
+          },
+          "ujwdi3y": {
+            "direct": false,
+            "one_way_ms": 238.8941585,
+            "bytes_per_s": 263436.70525104
+          }
+        }
+      },
+      {
+        "id": 6,
+        "capability": {
+          "name": "3090",
+          "working_set_bytes": 22831572418,
+          "gpu": true,
+          "upload_bps": 17966790.10870864,
+          "wire": [
+            "q8"
+          ],
+          "device": "NVIDIA GeForce RTX 3090",
+          "backend": "cuda",
+          "port": 0,
+          "serve_port": 9300,
+          "direct_interface": true,
+          "bandwidth_gbps": 793.3528340760105,
+          "dispatch_us": 27.13992431640625,
+          "block_host_us": 297.04709375,
+          "draft_steps_us": {
+            "gemma-3-1b": 8032.399812500001,
+            "gemma-3-270m": 5668.76340625,
+            "gemma-3-4b": 13743.39625,
+            "granite-4.0-1b": 10875.9968125,
+            "granite-4.0-350m": 7317.84484375,
+            "llama-3.2-1b": 4830.024171875,
+            "llama-3.2-3b": 11211.130562499999,
+            "ministral-3-3b": 11361.575156249999,
+            "ministral-3-3b-8bit": 6292.042937499999,
+            "qwen3-0.6b": 6253.1831875,
+            "qwen3-1.7b": 7566.21209375,
+            "qwen3-4b": 13453.4813125
+          },
+          "compute_gflops": 15916.605048453426,
+          "reach": {
+            "mapping": "port-dependent",
+            "filtering": "port-restricted",
+            "reflexive": "80.15.7.37:48203",
+            "evidence": {
+              "mapped_primary": "80.15.7.37:48203",
+              "mapped_alt": "80.15.7.37:60149",
+              "alt_reply_heard": false,
+              "round_trip_ms": 333
+            }
+          },
+          "direct": {
+            "fingerprint": "CX4sQvrWhZfrIUEt26e-IldlfAZkYCiTCprwoLhqrOs",
+            "local": "172.17.0.5:48203"
+          },
+          "identity": "DJEt_xPq2Ps3ZzeHJ2oitzMyVIWqe_ImablX6K8dIGg"
+        },
+        "host": "",
+        "peer_id": "4abek5y",
+        "links": {
+          "227433y": {
+            "direct": false,
+            "one_way_ms": 326.667364,
+            "bytes_per_s": 249644.50865380236
+          },
+          "73ldqda": {
+            "direct": false,
+            "one_way_ms": 170.270349,
+            "bytes_per_s": 277985.28501928493
+          },
+          "gothsta": {
+            "direct": false,
+            "one_way_ms": 298.7417345,
+            "bytes_per_s": 273912.0405414145
+          },
+          "jmxigki": {
+            "direct": false,
+            "one_way_ms": 246.3500465,
+            "bytes_per_s": 273421.2655667249
+          },
+          "tq7uygy": {
+            "direct": false,
+            "one_way_ms": 319.002535,
+            "bytes_per_s": 254525.9754504306
+          },
+          "ujwdi3y": {
+            "direct": false,
+            "one_way_ms": 227.3394025,
+            "bytes_per_s": 278717.3203598989
+          }
+        }
+      },
+      {
+        "id": 4,
+        "capability": {
+          "name": "4090",
+          "working_set_bytes": 22790584075,
+          "gpu": true,
+          "upload_bps": 2627022.842522557,
+          "wire": [
+            "q8"
+          ],
+          "device": "NVIDIA GeForce RTX 4090",
+          "backend": "cuda",
+          "port": 0,
+          "serve_port": 9300,
+          "direct_interface": true,
+          "bandwidth_gbps": 973.8536546432427,
+          "dispatch_us": 75.99878466796875,
+          "block_host_us": 99.35543359375,
+          "draft_steps_us": {
+            "gemma-3-1b": 8548.321249999999,
+            "gemma-3-270m": 2520.1808593749997,
+            "gemma-3-4b": 24109.485625,
+            "granite-4.0-1b": 6579.802671875,
+            "granite-4.0-350m": 2608.95159375,
+            "llama-3.2-1b": 5107.33178125,
+            "llama-3.2-3b": 8785.289468750001,
+            "ministral-3-3b": 9641.641437499999,
+            "ministral-3-3b-8bit": 5402.078890625,
+            "qwen3-0.6b": 4372.363046875,
+            "qwen3-1.7b": 6390.61240625,
+            "qwen3-4b": 11424.5246875
+          },
+          "compute_gflops": 26917.407465529497,
+          "reach": {
+            "mapping": "endpoint-independent",
+            "filtering": "port-restricted",
+            "reflexive": "94.70.140.194:48670",
+            "evidence": {
+              "mapped_primary": "94.70.140.194:48670",
+              "mapped_alt": "94.70.140.194:48670",
+              "alt_reply_heard": false,
+              "round_trip_ms": 343
+            }
+          },
+          "direct": {
+            "fingerprint": "cMElB4S_7Qc9560t5HFsdhFjYqvP649EWd4U5YAUSVw",
+            "local": "172.25.1.3:48670"
+          },
+          "identity": "CepABYXzzCcCJAXv2XrlAbMpm_0PNv_lTV9VRBIhgHo"
+        },
+        "host": "",
+        "peer_id": "227433y",
+        "links": {
+          "4abek5y": {
+            "direct": false,
+            "one_way_ms": 326.667364,
+            "bytes_per_s": 249644.50865380236
+          },
+          "73ldqda": {
+            "direct": false,
+            "one_way_ms": 194.608007,
+            "bytes_per_s": 239002.95128310166
+          },
+          "gothsta": {
+            "direct": true,
+            "one_way_ms": 128.121364,
+            "bytes_per_s": 502105.22224942275
+          },
+          "jmxigki": {
+            "direct": false,
+            "one_way_ms": 267.706193,
+            "bytes_per_s": 248422.48843704734
+          },
+          "tq7uygy": {
+            "direct": false,
+            "one_way_ms": 345.5231735,
+            "bytes_per_s": 238942.8380002988
+          },
+          "ujwdi3y": {
+            "direct": true,
+            "one_way_ms": 145.250669,
+            "bytes_per_s": 447322.6216256325
+          }
+        }
+      },
+      {
+        "id": 5,
+        "capability": {
+          "name": "5080",
+          "working_set_bytes": 14959799337,
+          "gpu": true,
+          "upload_bps": 35357841.41631977,
+          "wire": [
+            "q8"
+          ],
+          "device": "NVIDIA GeForce RTX 5080",
+          "backend": "cuda",
+          "port": 0,
+          "serve_port": 9300,
+          "direct_interface": true,
+          "bandwidth_gbps": 853.9375299181753,
+          "dispatch_us": 197.1105625,
+          "block_host_us": 114.50233593749999,
+          "draft_steps_us": {
+            "gemma-3-1b": 4954.94346875,
+            "gemma-3-270m": 2748.9834531250003,
+            "granite-4.0-1b": 7960.35790625,
+            "granite-4.0-350m": 3202.6802031250004,
+            "llama-3.2-1b": 4585.70940625,
+            "llama-3.2-3b": 10296.3926875,
+            "ministral-3-3b": 10543.48553125,
+            "ministral-3-3b-8bit": 6012.438203125,
+            "qwen3-0.6b": 4152.890875,
+            "qwen3-1.7b": 7237.52421875
+          },
+          "compute_gflops": 14335.457311193659,
+          "reach": {
+            "mapping": "endpoint-independent",
+            "filtering": "port-restricted",
+            "reflexive": "217.164.125.5:60847",
+            "evidence": {
+              "mapped_primary": "217.164.125.5:60847",
+              "mapped_alt": "217.164.125.5:60847",
+              "alt_reply_heard": false,
+              "round_trip_ms": 293
+            }
+          },
+          "direct": {
+            "fingerprint": "8-t29ctLU7Usknb6ZO0DEYgT3t_E0k7ns0l10l5WWRk",
+            "local": "172.25.1.2:60847"
+          },
+          "identity": "nlxmSxkWmWahdcAm2EmQQ-OtnsIbH-nfngxSAp-kIBw"
+        },
+        "host": "",
+        "peer_id": "gothsta",
+        "links": {
+          "227433y": {
+            "direct": true,
+            "one_way_ms": 128.121364,
+            "bytes_per_s": 502105.22224942275
+          },
+          "4abek5y": {
+            "direct": false,
+            "one_way_ms": 298.7417345,
+            "bytes_per_s": 273912.0405414145
+          },
+          "73ldqda": {
+            "direct": false,
+            "one_way_ms": 161.736917,
+            "bytes_per_s": 222232.56797445973
+          },
+          "jmxigki": {
+            "direct": false,
+            "one_way_ms": 245.1544865,
+            "bytes_per_s": 293502.1497663173
+          },
+          "tq7uygy": {
+            "direct": false,
+            "one_way_ms": 312.168944,
+            "bytes_per_s": 260338.18009440418
+          },
+          "ujwdi3y": {
+            "direct": true,
+            "one_way_ms": 79.9740595,
+            "bytes_per_s": 814985.3060366604
+          }
+        }
+      },
+      {
+        "id": 1,
+        "capability": {
+          "name": "5090",
+          "working_set_bytes": 30386025922,
+          "gpu": true,
+          "upload_bps": 52651183.11129284,
+          "wire": [
+            "q8"
+          ],
+          "device": "NVIDIA GeForce RTX 5090",
+          "backend": "cuda",
+          "port": 0,
+          "serve_port": 9300,
+          "direct_interface": true,
+          "bandwidth_gbps": 1616.0053458390653,
+          "dispatch_us": 11.494723632812502,
+          "block_host_us": 112.410826171875,
+          "draft_steps_us": {
+            "gemma-3-1b": 3399.500328125,
+            "gemma-3-270m": 2082.8120703125,
+            "gemma-3-4b": 8560.23678125,
+            "granite-4.0-1b": 6083.686453124999,
+            "granite-4.0-350m": 3065.756546875,
+            "llama-3.2-1b": 3090.365125,
+            "llama-3.2-3b": 6637.86365625,
+            "ministral-3-3b": 7013.5984375,
+            "ministral-3-3b-8bit": 3627.66359375,
+            "qwen3-0.6b": 2914.6774375,
+            "qwen3-1.7b": 4498.35628125,
+            "qwen3-4b": 8995.37921875
+          },
+          "compute_gflops": 35535.04384123201,
+          "reach": {
+            "mapping": "port-dependent",
+            "filtering": "port-restricted",
+            "reflexive": "180.189.55.38:40869",
+            "evidence": {
+              "mapped_primary": "180.189.55.38:40869",
+              "mapped_alt": "180.189.55.38:50093",
+              "alt_reply_heard": false,
+              "round_trip_ms": 150
+            }
+          },
+          "direct": {
+            "fingerprint": "utGaMd-hfrQugSfFMxzinCJKttf_1JnQdN7OLz3mBNg",
+            "local": "172.17.0.2:40869"
+          },
+          "identity": "zbVjpU0YMiQgcC1KEP82OrQzQKkq6CeBrUlZYnQXqrk"
+        },
+        "host": "",
+        "peer_id": "ujwdi3y",
+        "links": {
+          "227433y": {
+            "direct": true,
+            "one_way_ms": 145.250669,
+            "bytes_per_s": 447322.6216256325
+          },
+          "4abek5y": {
+            "direct": false,
+            "one_way_ms": 227.3394025,
+            "bytes_per_s": 278717.3203598989
+          },
+          "73ldqda": {
+            "direct": false,
+            "one_way_ms": 87.9375205,
+            "bytes_per_s": 584084.4205547397
+          },
+          "gothsta": {
+            "direct": true,
+            "one_way_ms": 79.9740595,
+            "bytes_per_s": 814985.3060366604
+          },
+          "jmxigki": {
+            "direct": false,
+            "one_way_ms": 170.6422335,
+            "bytes_per_s": 451316.1285541102
+          },
+          "tq7uygy": {
+            "direct": false,
+            "one_way_ms": 238.8941585,
+            "bytes_per_s": 263436.70525104
+          }
+        }
+      },
+      {
+        "id": 3,
+        "capability": {
+          "name": "mac",
+          "working_set_bytes": 10189815808,
+          "gpu": true,
+          "upload_bps": 10154309.496151805,
+          "wire": [
+            "q8"
+          ],
+          "device": "Apple M3 Pro",
+          "backend": "metal",
+          "port": 0,
+          "serve_port": 9400,
+          "direct_interface": true,
+          "bandwidth_gbps": 140.16563938666837,
+          "dispatch_us": 142.477294921875,
+          "block_host_us": 141.84065625,
+          "draft_steps_us": {
+            "gemma-3-1b": 17334.8359375,
+            "gemma-3-270m": 7077.0299374999995,
+            "granite-4.0-1b": 29037.739625,
+            "granite-4.0-350m": 8435.078125,
+            "llama-3.2-1b": 23020.5703125,
+            "llama-3.2-3b": 53587.2915,
+            "ministral-3-3b": 56756.854250000004,
+            "ministral-3-3b-8bit": 30134.854124999998,
+            "qwen3-0.6b": 11845.05078125,
+            "qwen3-1.7b": 30704.515625
+          },
+          "drafting": [
+            {
+              "drafter": "gemma-3-1b",
+              "target": "qwen3-32b",
+              "agreed": 456,
+              "trials": 1288,
+              "tries": 1288,
+              "step_us": 978864,
+              "steps": 48
+            },
+            {
+              "drafter": "gemma-3-270m",
+              "target": "qwen3-32b",
+              "agreed": 456,
+              "trials": 1288,
+              "tries": 1288,
+              "step_us": 391332,
+              "steps": 48
+            },
+            {
+              "drafter": "granite-4.0-1b",
+              "target": "qwen3-32b",
+              "agreed": 230,
+              "trials": 332,
+              "tries": 332,
+              "step_us": 416148,
+              "steps": 12
+            },
+            {
+              "drafter": "granite-4.0-350m",
+              "target": "qwen3-32b",
+              "agreed": 577,
+              "trials": 1014,
+              "tries": 996,
+              "step_us": 597338,
+              "steps": 53
+            },
+            {
+              "drafter": "llama-3.2-1b",
+              "target": "qwen3-32b",
+              "agreed": 200,
+              "trials": 332,
+              "tries": 332,
+              "step_us": 316488,
+              "steps": 12
+            },
+            {
+              "drafter": "qwen3-0.6b",
+              "target": "qwen3-32b",
+              "agreed": 530,
+              "trials": 892,
+              "hits": 330,
+              "tries": 598,
+              "step_us": 8727219,
+              "steps": 565
+            },
+            {
+              "drafter": "gemma-3-270m",
+              "target": "qwen3-1.7b",
+              "agreed": 130,
+              "trials": 322,
+              "tries": 322,
+              "step_us": 87672,
+              "steps": 12
+            },
+            {
+              "drafter": "granite-4.0-350m",
+              "target": "qwen3-1.7b",
+              "agreed": 330,
+              "trials": 512,
+              "tries": 332,
+              "step_us": 3428560,
+              "steps": 238
+            },
+            {
+              "drafter": "qwen3-0.6b",
+              "target": "qwen3-1.7b",
+              "agreed": 2286,
+              "trials": 3249,
+              "hits": 421,
+              "tries": 654,
+              "step_us": 61256124,
+              "steps": 3851
+            }
+          ],
+          "compute_gflops": 2744.3354962911153,
+          "reach": {
+            "mapping": "port-dependent",
+            "filtering": "port-restricted",
+            "reflexive": "128.250.0.126:16384",
+            "evidence": {
+              "mapped_primary": "128.250.0.126:16384",
+              "mapped_alt": "128.250.0.126:28978",
+              "alt_reply_heard": false,
+              "round_trip_ms": 32
+            }
+          },
+          "direct": {
+            "fingerprint": "Fox1uadxfme2Nq659cTULhSlaShiBM-YqwOtP5JwPRA",
+            "local": "10.100.238.158:58008"
+          },
+          "identity": "REFUL7o5h3t3zFD6u2T7prg_bfUw0CgmWI2uZqNHD-g"
+        },
+        "host": "",
+        "peer_id": "73ldqda",
+        "links": {
+          "227433y": {
+            "direct": false,
+            "one_way_ms": 194.608007,
+            "bytes_per_s": 239002.95128310166
+          },
+          "4abek5y": {
+            "direct": false,
+            "one_way_ms": 170.270349,
+            "bytes_per_s": 277985.28501928493
+          },
+          "gothsta": {
+            "direct": false,
+            "one_way_ms": 161.736917,
+            "bytes_per_s": 222232.56797445973
+          },
+          "jmxigki": {
+            "direct": false,
+            "one_way_ms": 110.73175,
+            "bytes_per_s": 452781.59774155973
+          },
+          "tq7uygy": {
+            "direct": false,
+            "one_way_ms": 179.8569375,
+            "bytes_per_s": 255846.49834724402
+          },
+          "ujwdi3y": {
+            "direct": false,
+            "one_way_ms": 87.9375205,
+            "bytes_per_s": 584084.4205547397
+          }
+        }
+      }
+    ],
+    "assignments": [
+      {
+        "member_id": 0,
+        "blocks": {
+          "Start": 0,
+          "End": 16
+        },
+        "head": true,
+        "tail": false,
+        "listen": ":0",
+        "next": "tq7uygy"
+      },
+      {
+        "member_id": 2,
+        "blocks": {
+          "Start": 16,
+          "End": 28
+        },
+        "head": false,
+        "tail": false,
+        "listen": ":0",
+        "next": "4abek5y"
+      },
+      {
+        "member_id": 6,
+        "blocks": {
+          "Start": 28,
+          "End": 40
+        },
+        "head": false,
+        "tail": false,
+        "listen": ":0",
+        "next": "227433y"
+      },
+      {
+        "member_id": 4,
+        "blocks": {
+          "Start": 40,
+          "End": 52
+        },
+        "head": false,
+        "tail": false,
+        "listen": ":0",
+        "next": "gothsta"
+      },
+      {
+        "member_id": 5,
+        "blocks": {
+          "Start": 52,
+          "End": 60
+        },
+        "head": false,
+        "tail": false,
+        "listen": ":0",
+        "next": "ujwdi3y"
+      },
+      {
+        "member_id": 1,
+        "blocks": {
+          "Start": 60,
+          "End": 77
+        },
+        "head": false,
+        "tail": false,
+        "listen": ":0",
+        "next": "73ldqda"
+      },
+      {
+        "member_id": 3,
+        "blocks": {
+          "Start": 77,
+          "End": 80
+        },
+        "head": false,
+        "tail": true,
+        "listen": ":0",
+        "next": "jmxigki"
+      }
+    ],
+    "ordering": {
+      "Members": [
+        {
+          "id": 0,
+          "capability": {
+            "name": "a6000",
+            "working_set_bytes": 45934803518,
+            "gpu": true,
+            "upload_bps": 46043372.203518234,
+            "wire": [
+              "q8"
+            ],
+            "device": "NVIDIA RTX A6000",
+            "backend": "cuda",
+            "port": 0,
+            "serve_port": 9300,
+            "direct_interface": true,
+            "bandwidth_gbps": 610.9935789349433,
+            "dispatch_us": 65.1217958984375,
+            "block_host_us": 519.8682421875001,
+            "draft_steps_us": {
+              "gemma-3-1b": 15841.7244375,
+              "gemma-3-270m": 9690.4574375,
+              "gemma-3-4b": 23179.7276875,
+              "granite-4.0-1b": 17943.6280625,
+              "granite-4.0-350m": 11780.163812499999,
+              "llama-3.1-8b": 25518.129,
+              "llama-3.2-1b": 8242.108999999999,
+              "llama-3.2-3b": 12668.391,
+              "ministral-3-3b": 13201.381562499999,
+              "ministral-3-3b-8bit": 7934.43703125,
+              "qwen3-0.6b": 12907.94575,
+              "qwen3-1.7b": 13284.269812499999,
+              "qwen3-4b": 18106.5634375,
+              "qwen3-8b": 26688.777125
+            },
+            "drafting": [
+              {
+                "drafter": "llama-3.2-1b",
+                "target": "llama-3.3-70b",
+                "agreed": 215,
+                "trials": 332,
+                "hits": 250,
+                "tries": 332,
+                "step_us": 127764,
+                "steps": 12
+              },
+              {
+                "drafter": "llama-3.2-3b",
+                "target": "llama-3.3-70b",
+                "agreed": 9840,
+                "trials": 10775,
+                "hits": 2436,
+                "tries": 2910,
+                "step_us": 41863427,
+                "steps": 2847
+              }
+            ],
+            "compute_gflops": 15452.619772150827,
+            "reach": {
+              "mapping": "port-dependent",
+              "filtering": "port-restricted",
+              "reflexive": "64.247.196.178:57867",
+              "evidence": {
+                "mapped_primary": "64.247.196.178:57867",
+                "mapped_alt": "64.247.196.178:18481",
+                "alt_reply_heard": false,
+                "round_trip_ms": 192
+              }
+            },
+            "direct": {
+              "fingerprint": "8tSGC22ywXIo5DEAP0zLxprH53WWjnmIttyp3ez53BI",
+              "local": "172.25.1.2:57867"
+            },
+            "identity": "THY0w6w4QXGjYcNLjGTYVe5AhS-UqEa9XVhasvtVxTQ"
+          },
+          "host": "",
+          "peer_id": "jmxigki",
+          "links": {
+            "227433y": {
+              "direct": false,
+              "one_way_ms": 267.706193,
+              "bytes_per_s": 248422.48843704734
+            },
+            "4abek5y": {
+              "direct": false,
+              "one_way_ms": 246.3500465,
+              "bytes_per_s": 273421.2655667249
+            },
+            "73ldqda": {
+              "direct": false,
+              "one_way_ms": 110.73175,
+              "bytes_per_s": 452781.59774155973
+            },
+            "gothsta": {
+              "direct": false,
+              "one_way_ms": 245.1544865,
+              "bytes_per_s": 293502.1497663173
+            },
+            "tq7uygy": {
+              "direct": false,
+              "one_way_ms": 263.7582135,
+              "bytes_per_s": 256506.34226716304
+            },
+            "ujwdi3y": {
+              "direct": false,
+              "one_way_ms": 170.6422335,
+              "bytes_per_s": 451316.1285541102
+            }
+          }
+        },
+        {
+          "id": 2,
+          "capability": {
+            "name": "3090b",
+            "working_set_bytes": 22829679739,
+            "gpu": true,
+            "upload_bps": 41863489.39606721,
+            "wire": [
+              "q8"
+            ],
+            "device": "NVIDIA GeForce RTX 3090",
+            "backend": "cuda",
+            "port": 0,
+            "serve_port": 9300,
+            "direct_interface": true,
+            "bandwidth_gbps": 846.6483108498364,
+            "dispatch_us": 24.09384130859375,
+            "block_host_us": 181.22539062500002,
+            "draft_steps_us": {
+              "gemma-3-1b": 5167.9450156249995,
+              "gemma-3-270m": 3502.075265625,
+              "gemma-3-4b": 13139.87275,
+              "granite-4.0-1b": 7091.02778125,
+              "granite-4.0-350m": 4511.9585625,
+              "llama-3.2-1b": 4386.772531250001,
+              "llama-3.2-3b": 10640.8975,
+              "ministral-3-3b": 11028.11946875,
+              "ministral-3-3b-8bit": 5866.694359375,
+              "qwen3-0.6b": 4886.857,
+              "qwen3-1.7b": 7060.0376562500005,
+              "qwen3-4b": 12863.499562500001
+            },
+            "compute_gflops": 16757.464815731408,
+            "reach": {
+              "mapping": "port-dependent",
+              "filtering": "port-restricted",
+              "reflexive": "90.95.12.246:42049",
+              "evidence": {
+                "mapped_primary": "90.95.12.246:42049",
+                "mapped_alt": "90.95.12.246:46530",
+                "alt_reply_heard": false,
+                "round_trip_ms": 331
+              }
+            },
+            "direct": {
+              "fingerprint": "tQenmukQSeBwtI3o9XnujO9cUXgxOj7lia-goLQ3DF4",
+              "local": "172.25.1.2:42049"
+            },
+            "identity": "DiZFyMD8jivhR3FLCwSd_tK82Y2MsmlTkMPFzaIouXY"
+          },
+          "host": "",
+          "peer_id": "tq7uygy",
+          "links": {
+            "227433y": {
+              "direct": false,
+              "one_way_ms": 345.5231735,
+              "bytes_per_s": 238942.8380002988
+            },
+            "4abek5y": {
+              "direct": false,
+              "one_way_ms": 319.002535,
+              "bytes_per_s": 254525.9754504306
+            },
+            "73ldqda": {
+              "direct": false,
+              "one_way_ms": 179.8569375,
+              "bytes_per_s": 255846.49834724402
+            },
+            "gothsta": {
+              "direct": false,
+              "one_way_ms": 312.168944,
+              "bytes_per_s": 260338.18009440418
+            },
+            "jmxigki": {
+              "direct": false,
+              "one_way_ms": 263.7582135,
+              "bytes_per_s": 256506.34226716304
+            },
+            "ujwdi3y": {
+              "direct": false,
+              "one_way_ms": 238.8941585,
+              "bytes_per_s": 263436.70525104
+            }
+          }
+        },
+        {
+          "id": 6,
+          "capability": {
+            "name": "3090",
+            "working_set_bytes": 22831572418,
+            "gpu": true,
+            "upload_bps": 17966790.10870864,
+            "wire": [
+              "q8"
+            ],
+            "device": "NVIDIA GeForce RTX 3090",
+            "backend": "cuda",
+            "port": 0,
+            "serve_port": 9300,
+            "direct_interface": true,
+            "bandwidth_gbps": 793.3528340760105,
+            "dispatch_us": 27.13992431640625,
+            "block_host_us": 297.04709375,
+            "draft_steps_us": {
+              "gemma-3-1b": 8032.399812500001,
+              "gemma-3-270m": 5668.76340625,
+              "gemma-3-4b": 13743.39625,
+              "granite-4.0-1b": 10875.9968125,
+              "granite-4.0-350m": 7317.84484375,
+              "llama-3.2-1b": 4830.024171875,
+              "llama-3.2-3b": 11211.130562499999,
+              "ministral-3-3b": 11361.575156249999,
+              "ministral-3-3b-8bit": 6292.042937499999,
+              "qwen3-0.6b": 6253.1831875,
+              "qwen3-1.7b": 7566.21209375,
+              "qwen3-4b": 13453.4813125
+            },
+            "compute_gflops": 15916.605048453426,
+            "reach": {
+              "mapping": "port-dependent",
+              "filtering": "port-restricted",
+              "reflexive": "80.15.7.37:48203",
+              "evidence": {
+                "mapped_primary": "80.15.7.37:48203",
+                "mapped_alt": "80.15.7.37:60149",
+                "alt_reply_heard": false,
+                "round_trip_ms": 333
+              }
+            },
+            "direct": {
+              "fingerprint": "CX4sQvrWhZfrIUEt26e-IldlfAZkYCiTCprwoLhqrOs",
+              "local": "172.17.0.5:48203"
+            },
+            "identity": "DJEt_xPq2Ps3ZzeHJ2oitzMyVIWqe_ImablX6K8dIGg"
+          },
+          "host": "",
+          "peer_id": "4abek5y",
+          "links": {
+            "227433y": {
+              "direct": false,
+              "one_way_ms": 326.667364,
+              "bytes_per_s": 249644.50865380236
+            },
+            "73ldqda": {
+              "direct": false,
+              "one_way_ms": 170.270349,
+              "bytes_per_s": 277985.28501928493
+            },
+            "gothsta": {
+              "direct": false,
+              "one_way_ms": 298.7417345,
+              "bytes_per_s": 273912.0405414145
+            },
+            "jmxigki": {
+              "direct": false,
+              "one_way_ms": 246.3500465,
+              "bytes_per_s": 273421.2655667249
+            },
+            "tq7uygy": {
+              "direct": false,
+              "one_way_ms": 319.002535,
+              "bytes_per_s": 254525.9754504306
+            },
+            "ujwdi3y": {
+              "direct": false,
+              "one_way_ms": 227.3394025,
+              "bytes_per_s": 278717.3203598989
+            }
+          }
+        },
+        {
+          "id": 4,
+          "capability": {
+            "name": "4090",
+            "working_set_bytes": 22790584075,
+            "gpu": true,
+            "upload_bps": 2627022.842522557,
+            "wire": [
+              "q8"
+            ],
+            "device": "NVIDIA GeForce RTX 4090",
+            "backend": "cuda",
+            "port": 0,
+            "serve_port": 9300,
+            "direct_interface": true,
+            "bandwidth_gbps": 973.8536546432427,
+            "dispatch_us": 75.99878466796875,
+            "block_host_us": 99.35543359375,
+            "draft_steps_us": {
+              "gemma-3-1b": 8548.321249999999,
+              "gemma-3-270m": 2520.1808593749997,
+              "gemma-3-4b": 24109.485625,
+              "granite-4.0-1b": 6579.802671875,
+              "granite-4.0-350m": 2608.95159375,
+              "llama-3.2-1b": 5107.33178125,
+              "llama-3.2-3b": 8785.289468750001,
+              "ministral-3-3b": 9641.641437499999,
+              "ministral-3-3b-8bit": 5402.078890625,
+              "qwen3-0.6b": 4372.363046875,
+              "qwen3-1.7b": 6390.61240625,
+              "qwen3-4b": 11424.5246875
+            },
+            "compute_gflops": 26917.407465529497,
+            "reach": {
+              "mapping": "endpoint-independent",
+              "filtering": "port-restricted",
+              "reflexive": "94.70.140.194:48670",
+              "evidence": {
+                "mapped_primary": "94.70.140.194:48670",
+                "mapped_alt": "94.70.140.194:48670",
+                "alt_reply_heard": false,
+                "round_trip_ms": 343
+              }
+            },
+            "direct": {
+              "fingerprint": "cMElB4S_7Qc9560t5HFsdhFjYqvP649EWd4U5YAUSVw",
+              "local": "172.25.1.3:48670"
+            },
+            "identity": "CepABYXzzCcCJAXv2XrlAbMpm_0PNv_lTV9VRBIhgHo"
+          },
+          "host": "",
+          "peer_id": "227433y",
+          "links": {
+            "4abek5y": {
+              "direct": false,
+              "one_way_ms": 326.667364,
+              "bytes_per_s": 249644.50865380236
+            },
+            "73ldqda": {
+              "direct": false,
+              "one_way_ms": 194.608007,
+              "bytes_per_s": 239002.95128310166
+            },
+            "gothsta": {
+              "direct": true,
+              "one_way_ms": 128.121364,
+              "bytes_per_s": 502105.22224942275
+            },
+            "jmxigki": {
+              "direct": false,
+              "one_way_ms": 267.706193,
+              "bytes_per_s": 248422.48843704734
+            },
+            "tq7uygy": {
+              "direct": false,
+              "one_way_ms": 345.5231735,
+              "bytes_per_s": 238942.8380002988
+            },
+            "ujwdi3y": {
+              "direct": true,
+              "one_way_ms": 145.250669,
+              "bytes_per_s": 447322.6216256325
+            }
+          }
+        },
+        {
+          "id": 5,
+          "capability": {
+            "name": "5080",
+            "working_set_bytes": 14959799337,
+            "gpu": true,
+            "upload_bps": 35357841.41631977,
+            "wire": [
+              "q8"
+            ],
+            "device": "NVIDIA GeForce RTX 5080",
+            "backend": "cuda",
+            "port": 0,
+            "serve_port": 9300,
+            "direct_interface": true,
+            "bandwidth_gbps": 853.9375299181753,
+            "dispatch_us": 197.1105625,
+            "block_host_us": 114.50233593749999,
+            "draft_steps_us": {
+              "gemma-3-1b": 4954.94346875,
+              "gemma-3-270m": 2748.9834531250003,
+              "granite-4.0-1b": 7960.35790625,
+              "granite-4.0-350m": 3202.6802031250004,
+              "llama-3.2-1b": 4585.70940625,
+              "llama-3.2-3b": 10296.3926875,
+              "ministral-3-3b": 10543.48553125,
+              "ministral-3-3b-8bit": 6012.438203125,
+              "qwen3-0.6b": 4152.890875,
+              "qwen3-1.7b": 7237.52421875
+            },
+            "compute_gflops": 14335.457311193659,
+            "reach": {
+              "mapping": "endpoint-independent",
+              "filtering": "port-restricted",
+              "reflexive": "217.164.125.5:60847",
+              "evidence": {
+                "mapped_primary": "217.164.125.5:60847",
+                "mapped_alt": "217.164.125.5:60847",
+                "alt_reply_heard": false,
+                "round_trip_ms": 293
+              }
+            },
+            "direct": {
+              "fingerprint": "8-t29ctLU7Usknb6ZO0DEYgT3t_E0k7ns0l10l5WWRk",
+              "local": "172.25.1.2:60847"
+            },
+            "identity": "nlxmSxkWmWahdcAm2EmQQ-OtnsIbH-nfngxSAp-kIBw"
+          },
+          "host": "",
+          "peer_id": "gothsta",
+          "links": {
+            "227433y": {
+              "direct": true,
+              "one_way_ms": 128.121364,
+              "bytes_per_s": 502105.22224942275
+            },
+            "4abek5y": {
+              "direct": false,
+              "one_way_ms": 298.7417345,
+              "bytes_per_s": 273912.0405414145
+            },
+            "73ldqda": {
+              "direct": false,
+              "one_way_ms": 161.736917,
+              "bytes_per_s": 222232.56797445973
+            },
+            "jmxigki": {
+              "direct": false,
+              "one_way_ms": 245.1544865,
+              "bytes_per_s": 293502.1497663173
+            },
+            "tq7uygy": {
+              "direct": false,
+              "one_way_ms": 312.168944,
+              "bytes_per_s": 260338.18009440418
+            },
+            "ujwdi3y": {
+              "direct": true,
+              "one_way_ms": 79.9740595,
+              "bytes_per_s": 814985.3060366604
+            }
+          }
+        },
+        {
+          "id": 1,
+          "capability": {
+            "name": "5090",
+            "working_set_bytes": 30386025922,
+            "gpu": true,
+            "upload_bps": 52651183.11129284,
+            "wire": [
+              "q8"
+            ],
+            "device": "NVIDIA GeForce RTX 5090",
+            "backend": "cuda",
+            "port": 0,
+            "serve_port": 9300,
+            "direct_interface": true,
+            "bandwidth_gbps": 1616.0053458390653,
+            "dispatch_us": 11.494723632812502,
+            "block_host_us": 112.410826171875,
+            "draft_steps_us": {
+              "gemma-3-1b": 3399.500328125,
+              "gemma-3-270m": 2082.8120703125,
+              "gemma-3-4b": 8560.23678125,
+              "granite-4.0-1b": 6083.686453124999,
+              "granite-4.0-350m": 3065.756546875,
+              "llama-3.2-1b": 3090.365125,
+              "llama-3.2-3b": 6637.86365625,
+              "ministral-3-3b": 7013.5984375,
+              "ministral-3-3b-8bit": 3627.66359375,
+              "qwen3-0.6b": 2914.6774375,
+              "qwen3-1.7b": 4498.35628125,
+              "qwen3-4b": 8995.37921875
+            },
+            "compute_gflops": 35535.04384123201,
+            "reach": {
+              "mapping": "port-dependent",
+              "filtering": "port-restricted",
+              "reflexive": "180.189.55.38:40869",
+              "evidence": {
+                "mapped_primary": "180.189.55.38:40869",
+                "mapped_alt": "180.189.55.38:50093",
+                "alt_reply_heard": false,
+                "round_trip_ms": 150
+              }
+            },
+            "direct": {
+              "fingerprint": "utGaMd-hfrQugSfFMxzinCJKttf_1JnQdN7OLz3mBNg",
+              "local": "172.17.0.2:40869"
+            },
+            "identity": "zbVjpU0YMiQgcC1KEP82OrQzQKkq6CeBrUlZYnQXqrk"
+          },
+          "host": "",
+          "peer_id": "ujwdi3y",
+          "links": {
+            "227433y": {
+              "direct": true,
+              "one_way_ms": 145.250669,
+              "bytes_per_s": 447322.6216256325
+            },
+            "4abek5y": {
+              "direct": false,
+              "one_way_ms": 227.3394025,
+              "bytes_per_s": 278717.3203598989
+            },
+            "73ldqda": {
+              "direct": false,
+              "one_way_ms": 87.9375205,
+              "bytes_per_s": 584084.4205547397
+            },
+            "gothsta": {
+              "direct": true,
+              "one_way_ms": 79.9740595,
+              "bytes_per_s": 814985.3060366604
+            },
+            "jmxigki": {
+              "direct": false,
+              "one_way_ms": 170.6422335,
+              "bytes_per_s": 451316.1285541102
+            },
+            "tq7uygy": {
+              "direct": false,
+              "one_way_ms": 238.8941585,
+              "bytes_per_s": 263436.70525104
+            }
+          }
+        },
+        {
+          "id": 3,
+          "capability": {
+            "name": "mac",
+            "working_set_bytes": 10189815808,
+            "gpu": true,
+            "upload_bps": 10154309.496151805,
+            "wire": [
+              "q8"
+            ],
+            "device": "Apple M3 Pro",
+            "backend": "metal",
+            "port": 0,
+            "serve_port": 9400,
+            "direct_interface": true,
+            "bandwidth_gbps": 140.16563938666837,
+            "dispatch_us": 142.477294921875,
+            "block_host_us": 141.84065625,
+            "draft_steps_us": {
+              "gemma-3-1b": 17334.8359375,
+              "gemma-3-270m": 7077.0299374999995,
+              "granite-4.0-1b": 29037.739625,
+              "granite-4.0-350m": 8435.078125,
+              "llama-3.2-1b": 23020.5703125,
+              "llama-3.2-3b": 53587.2915,
+              "ministral-3-3b": 56756.854250000004,
+              "ministral-3-3b-8bit": 30134.854124999998,
+              "qwen3-0.6b": 11845.05078125,
+              "qwen3-1.7b": 30704.515625
+            },
+            "drafting": [
+              {
+                "drafter": "gemma-3-1b",
+                "target": "qwen3-32b",
+                "agreed": 456,
+                "trials": 1288,
+                "tries": 1288,
+                "step_us": 978864,
+                "steps": 48
+              },
+              {
+                "drafter": "gemma-3-270m",
+                "target": "qwen3-32b",
+                "agreed": 456,
+                "trials": 1288,
+                "tries": 1288,
+                "step_us": 391332,
+                "steps": 48
+              },
+              {
+                "drafter": "granite-4.0-1b",
+                "target": "qwen3-32b",
+                "agreed": 230,
+                "trials": 332,
+                "tries": 332,
+                "step_us": 416148,
+                "steps": 12
+              },
+              {
+                "drafter": "granite-4.0-350m",
+                "target": "qwen3-32b",
+                "agreed": 577,
+                "trials": 1014,
+                "tries": 996,
+                "step_us": 597338,
+                "steps": 53
+              },
+              {
+                "drafter": "llama-3.2-1b",
+                "target": "qwen3-32b",
+                "agreed": 200,
+                "trials": 332,
+                "tries": 332,
+                "step_us": 316488,
+                "steps": 12
+              },
+              {
+                "drafter": "qwen3-0.6b",
+                "target": "qwen3-32b",
+                "agreed": 530,
+                "trials": 892,
+                "hits": 330,
+                "tries": 598,
+                "step_us": 8727219,
+                "steps": 565
+              },
+              {
+                "drafter": "gemma-3-270m",
+                "target": "qwen3-1.7b",
+                "agreed": 130,
+                "trials": 322,
+                "tries": 322,
+                "step_us": 87672,
+                "steps": 12
+              },
+              {
+                "drafter": "granite-4.0-350m",
+                "target": "qwen3-1.7b",
+                "agreed": 330,
+                "trials": 512,
+                "tries": 332,
+                "step_us": 3428560,
+                "steps": 238
+              },
+              {
+                "drafter": "qwen3-0.6b",
+                "target": "qwen3-1.7b",
+                "agreed": 2286,
+                "trials": 3249,
+                "hits": 421,
+                "tries": 654,
+                "step_us": 61256124,
+                "steps": 3851
+              }
+            ],
+            "compute_gflops": 2744.3354962911153,
+            "reach": {
+              "mapping": "port-dependent",
+              "filtering": "port-restricted",
+              "reflexive": "128.250.0.126:16384",
+              "evidence": {
+                "mapped_primary": "128.250.0.126:16384",
+                "mapped_alt": "128.250.0.126:28978",
+                "alt_reply_heard": false,
+                "round_trip_ms": 32
+              }
+            },
+            "direct": {
+              "fingerprint": "Fox1uadxfme2Nq659cTULhSlaShiBM-YqwOtP5JwPRA",
+              "local": "10.100.238.158:58008"
+            },
+            "identity": "REFUL7o5h3t3zFD6u2T7prg_bfUw0CgmWI2uZqNHD-g"
+          },
+          "host": "",
+          "peer_id": "73ldqda",
+          "links": {
+            "227433y": {
+              "direct": false,
+              "one_way_ms": 194.608007,
+              "bytes_per_s": 239002.95128310166
+            },
+            "4abek5y": {
+              "direct": false,
+              "one_way_ms": 170.270349,
+              "bytes_per_s": 277985.28501928493
+            },
+            "gothsta": {
+              "direct": false,
+              "one_way_ms": 161.736917,
+              "bytes_per_s": 222232.56797445973
+            },
+            "jmxigki": {
+              "direct": false,
+              "one_way_ms": 110.73175,
+              "bytes_per_s": 452781.59774155973
+            },
+            "tq7uygy": {
+              "direct": false,
+              "one_way_ms": 179.8569375,
+              "bytes_per_s": 255846.49834724402
+            },
+            "ujwdi3y": {
+              "direct": false,
+              "one_way_ms": 87.9375205,
+              "bytes_per_s": 584084.4205547397
+            }
+          }
+        }
+      ],
+      "Relayed": 5,
+      "AllDirect": false,
+      "Cost": 1316.1928065000002,
+      "Metric": false,
+      "step_cost_ms": 4113.7854185625,
+      "request_s": 387.58205099265854
+    },
+    "concurrency": 4,
+    "drafter": "llama-3.2-3b",
+    "drafting": [
+      {
+        "drafter": "llama-3.1-8b",
+        "refused": "session: these 7 machines can hold 91 of the model's 80 blocks at this context"
+      },
+      {
+        "rule": "measured",
+        "tokens_per_second": 2.6544938119304398,
+        "window_ms": 328.40151301508337
+      },
+      {
+        "drafter": "llama-3.2-1b",
+        "rule": "measured",
+        "tokens_per_second": 3.8746633976091003,
+        "depth": 2,
+        "step_ms": 10.647,
+        "window_ms": 328.40151301508337,
+        "accept": 0.6475903614457831,
+        "hit": 0.7530120481927711
+      },
+      {
+        "drafter": "llama-3.2-3b",
+        "rule": "measured",
+        "tokens_per_second": 6.432433991173926,
+        "depth": 7,
+        "step_ms": 14.704400070249385,
+        "window_ms": 328.40151301508337,
+        "accept": 0.9132250580046404,
+        "hit": 0.8371134020618557
+      }
+    ],
+    "alternates": [
+      "llama-3.2-1b"
+    ],
+    "room_for": "llama-3.2-3b",
+    "context": 4096,
+    "predicted_tokens_per_second": 6.432433991173926,
+    "memberships": [
+      {
+        "tokens_per_second": 6.432433991173926,
+        "chosen": true
+      },
+      {
+        "left_out": [
+          "mac"
+        ],
+        "tokens_per_second": 4.089830196990917
+      },
+      {
+        "left_out": [
+          "5080"
+        ],
+        "tokens_per_second": 2.7228886015660523
+      }
+    ],
+    "tier": "cost",
+    "work": {
+      "BlockBytes": 1711308800,
+      "HeadBytes": 2101346304
+    }
+  }
+}

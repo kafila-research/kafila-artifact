@@ -1,0 +1,27 @@
+Mon Nov 30 17:26:56 AEDT 2026
+System-wide memory free percentage: 41%
+vm.swapusage: total = 12288.00M  used = 10779.94M  free = 1508.06M  (encrypted)
+Processes: 593 total, 2 running, 591 sleeping, 3575 threads 
+2026/11/30 17:26:56
+Load Avg: 3.16, 3.28, 3.90 
+CPU usage: 4.41% user, 13.41% sys, 82.17% idle 
+SharedLibs: 522M resident, 101M data, 77M linkedit.
+MemRegions: 385272 total, 3419M resident, 162M private, 1288M shared.
+PhysMem: 17G used (2516M wired, 7874M compressor), 236M unused.
+VM: 296T vsize, 57G framework vsize, 38077857(0) swapins, 45963984(0) swapouts.
+Networks: packets: 23507918/7832M in, 49141539/18G out.
+Disks: 109917074/3493G read, 52269713/1481G written.
+
+PID    COMMAND          MEM  
+63191  python3.12       14G  
+6703   Claude Helper (R 1515M
+442    WindowServer     919M 
+75652  Safari           651M 
+75862  com.apple.WebKit 574M 
+6681   Claude           453M 
+64075  Dropbox          417M 
+6692   Claude Helper    413M 
+39965  claude           369M 
+43994  claude           363M 
+75846  com.apple.WebKit 270M 
+0      kernel_task      247M 

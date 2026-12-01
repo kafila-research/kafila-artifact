@@ -1,0 +1,9 @@
+{
+ "cell": "llama-3.3-70b_k7_bandwidth",
+ "model": "llama-3.3-70b",
+ "k": 7,
+ "allocation": "bandwidth",
+ "formed": false,
+ "unservable": true,
+ "why": "Error: session: 5090 was given 22 blocks and can hold 17 at this context"
+}

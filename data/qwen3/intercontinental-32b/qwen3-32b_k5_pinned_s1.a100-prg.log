@@ -1,0 +1,10 @@
+time=2026-09-07T17:48:40.562Z level=INFO source=sessionnode.go:467 msg="device measured" bandwidth_gbps=926.0060391900274 dispatch_us=23.60782177734375 compute_gflops=20793.37936301522
+time=2026-09-07T17:48:43.627Z level=INFO source=sessionnode.go:179 msg="network measured" class=restrictive mapping=port-dependent filtering=port-restricted udp_blocked=false
+
+  session code: tniluzp5
+  model qwen3-32b: 64 blocks, waiting for 4 more machine(s)
+
+  on each other machine, run:
+    ollama runner --session --rendezvous 34.185.157.10:443 --code tniluzp5
+
+Error: session: rtx5090-arad was given 26 blocks and can hold 25 at this context

@@ -1,0 +1,26 @@
+Dec 01 09:04:06.773 [INFO] Running Petals 2.3.0.dev2
+Dec 01 09:04:07.136 [INFO] Make sure you follow the Llama terms of use: https://llama.meta.com/llama3/license, https://llama.meta.com/llama2/license
+Dec 01 09:04:07.137 [INFO] Using DHT prefix: Llama-3-3-70B-Instruct-hf
+Dec 01 09:04:07.431 [INFO] Checking that identity from `/Users/user/kafila-tierb2-run/mac/petals-store/identity.key` is not used by other peers
+Dec 01 09:04:28.614 [INFO] This server is accessible directly
+Dec 01 09:04:28.835 [INFO] Checking that identity from `/Users/user/kafila-tierb2-run/mac/petals-store/identity.key` is not used by other peers
+Dec 01 09:04:39.610 [INFO] Connecting to a private swarm, initial peers: ['/ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv', '/ip4/127.0.0.1/tcp/31338/p2p/QmWcL6PmDXdchPnjAZLyTPNRA7vqQYeRNQTSe4yfFMUg5F', '/ip4/127.0.0.1/tcp/31339/p2p/QmWRNX853i8w9w228m6zKXGahF3cNNrSXvsi2pZA5qMwzU', '/ip4/127.0.0.1/tcp/31340/p2p/QmaZZQ9NwnSX2QaAPwWExYzd46G9rKpLDLQ8q4PkouUehB', '/ip4/127.0.0.1/tcp/31341/p2p/QmVPq1mEJva5bCFSZjjg26yiAgamwSVPu9VRvR14ZppePq', '/ip4/127.0.0.1/tcp/31342/p2p/QmeJ6zC5jKMzgbuQSDZrQZ3CfnqrvHQ6uYCNS6rCGDpbZr']
+Dec 01 09:04:39.610 [INFO] Running a server on ['/ip4/127.0.0.1/tcp/31343/p2p/QmWMBte1bxQ6yEUnE5CSTG4yZiLan7R8Ekuqri9T37aS3G']
+Dec 01 09:04:39.611 [INFO] Model weights are loaded in float16 format
+Dec 01 09:04:39.631 [INFO] Server will fill your GPU memory with 10 transformer blocks. If you want to leave some free GPU memory, please specify a lesser --num_blocks manually
+Dec 01 09:04:39.631 [INFO] Attention cache for all blocks will consume up to 0.62 GiB
+Dec 01 09:04:39.632 [INFO] Loading throughput info
+Dec 01 09:04:39.632 [INFO] Reporting throughput: 63.6 tokens/sec for 10 blocks
+Dec 01 09:04:46.150 [INFO] Announced that blocks [64, 65, 66, 67, 68, 69, 70, 71, 72, 73] are joining
+Dec 01 09:04:47.500 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 64
+Dec 01 09:04:50.116 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 65
+Dec 01 09:04:54.100 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 66
+Dec 01 09:04:58.962 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 67
+Dec 01 09:05:03.689 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 68
+Dec 01 09:05:08.239 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 69
+Dec 01 09:05:14.366 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 70
+Dec 01 09:05:19.777 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 71
+Dec 01 09:05:24.692 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 72
+Dec 01 09:05:31.798 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 73
+'NoneType' object has no attribute 'cadam32bit_grad_fp32'
+Dec 01 09:05:34.545 [INFO] Started

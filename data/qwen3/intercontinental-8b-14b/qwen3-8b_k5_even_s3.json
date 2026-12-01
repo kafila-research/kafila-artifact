@@ -1,0 +1,328 @@
+{
+ "cell": "qwen3-8b_k5_even_s3",
+ "model": "qwen3-8b",
+ "k": 5,
+ "allocation": "even",
+ "formed": true,
+ "ready_s": 40,
+ "context": null,
+ "concurrency": 4,
+ "runs": [
+  {
+   "tokens": 65,
+   "seconds": 30.21,
+   "ttft_s": 3.332,
+   "decode_tok_s": 2.38,
+   "tok_s": 2.15,
+   "text": " Paris. The capital of Italy is Rome. The capital of Germany is Berlin. The capital of Spain is Madrid. The capital of Portugal is Lisbon. The capital of Belgium is Brussels. The capital of the Netherlands is Amsterdam. The capital of Switzerland is Bern. The capital of Austria is Vienna. The capital of the Czech"
+  },
+  {
+   "tokens": 65,
+   "seconds": 28.886,
+   "ttft_s": 2.021,
+   "decode_tok_s": 2.38,
+   "tok_s": 2.25,
+   "text": " Paris. The capital of Italy is Rome. The capital of Germany is Berlin. The capital of Spain is Madrid. The capital of Portugal is Lisbon. The capital of Belgium is Brussels. The capital of the Netherlands is Amsterdam. The capital of Switzerland is Bern. The capital of Austria is Vienna. The capital of the Czech"
+  },
+  {
+   "tokens": 65,
+   "seconds": 28.942,
+   "ttft_s": 2.177,
+   "decode_tok_s": 2.39,
+   "tok_s": 2.25,
+   "text": " Paris. The capital of Italy is Rome. The capital of Germany is Berlin. The capital of Spain is Madrid. The capital of Portugal is Lisbon. The capital of Belgium is Brussels. The capital of the Netherlands is Amsterdam. The capital of Switzerland is Bern. The capital of Austria is Vienna. The capital of the Czech"
+  },
+  {
+   "tokens": 65,
+   "seconds": 28.82,
+   "ttft_s": 2.01,
+   "decode_tok_s": 2.39,
+   "tok_s": 2.26,
+   "text": " Paris. The capital of Italy is Rome. The capital of Germany is Berlin. The capital of Spain is Madrid. The capital of Portugal is Lisbon. The capital of Belgium is Brussels. The capital of the Netherlands is Amsterdam. The capital of Switzerland is Bern. The capital of Austria is Vienna. The capital of the Czech"
+  },
+  {
+   "tokens": 65,
+   "seconds": 28.846,
+   "ttft_s": 2.025,
+   "decode_tok_s": 2.39,
+   "tok_s": 2.25,
+   "text": " Paris. The capital of Italy is Rome. The capital of Germany is Berlin. The capital of Spain is Madrid. The capital of Portugal is Lisbon. The capital of Belgium is Brussels. The capital of the Netherlands is Amsterdam. The capital of Switzerland is Bern. The capital of Austria is Vienna. The capital of the Czech"
+  }
+ ],
+ "tok_s_median": 2.25,
+ "deterministic": true,
+ "text": " Paris. The capital of Italy is Rome. The capital of Germany is Berlin. The capital of Spain is Madrid. The capital of Portugal is Lisbon. The capital of Belgium is Brussels. The capital of the Netherlands is Amsterdam. The capital of Switzerland is Bern. The capital of Austria is Vienna. The capital of the Czech",
+ "loads": [
+  {
+   "concurrency": 1,
+   "clients_ok": 1,
+   "clients": 1,
+   "wall_s": 28.776,
+   "tokens_total": 65,
+   "aggregate_tok_s": 2.26,
+   "per_client_tok_s": 2.26,
+   "ttft_median_s": 2.011,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 28.774,
+     "ttft_s": 2.011,
+     "tok_s": 2.26
+    }
+   ]
+  },
+  {
+   "concurrency": 4,
+   "clients_ok": 4,
+   "clients": 4,
+   "wall_s": 29.413,
+   "tokens_total": 260,
+   "aggregate_tok_s": 8.84,
+   "per_client_tok_s": 2.21,
+   "ttft_median_s": 2.644,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 29.386,
+     "ttft_s": 2.644,
+     "tok_s": 2.21
+    },
+    {
+     "client": 1,
+     "tokens": 65,
+     "seconds": 29.065,
+     "ttft_s": 2.342,
+     "tok_s": 2.24
+    },
+    {
+     "client": 2,
+     "tokens": 65,
+     "seconds": 29.41,
+     "ttft_s": 2.67,
+     "tok_s": 2.21
+    },
+    {
+     "client": 3,
+     "tokens": 65,
+     "seconds": 29.039,
+     "ttft_s": 2.263,
+     "tok_s": 2.24
+    }
+   ]
+  }
+ ],
+ "circuit": {
+  "bottleneck_ms": 24.661208000000002,
+  "bottleneck_node": "[22,29)",
+  "ceiling_tok_s": 40.549514038403956,
+  "circuit_ms": 417.90972,
+  "compute_ms": 40.767488,
+  "hop_bytes": 5652480,
+  "hops": 650,
+  "in_flight_ms": 377.14223200000004,
+  "inconsistent": 0,
+  "per_user_tok_s": 2.392861309854195,
+  "prefill_chunks": 1,
+  "requests": 10,
+  "stages": [
+   {
+    "compute_ms": 3.857509,
+    "node": "[0,8)",
+    "p10_ms": 3.744386,
+    "p90_ms": 4.269856,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 5.151554,
+    "node": "[8,15)",
+    "p10_ms": 5.001786,
+    "p90_ms": 5.437293,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 2.58345,
+    "node": "[15,22)",
+    "p10_ms": 2.363607,
+    "p90_ms": 2.792541,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 24.661208000000002,
+    "node": "[22,29)",
+    "p10_ms": 22.898167,
+    "p90_ms": 26.522000000000002,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 4.5137670000000005,
+    "node": "[29,36)",
+    "p10_ms": 4.321811,
+    "p90_ms": 4.704536,
+    "tokens": 650
+   }
+  ],
+  "ttft_decode_ms": 422.236114,
+  "ttft_max_ms": 2875.888301,
+  "ttft_min_ms": 1583.8536159999999,
+  "ttft_ms": 1820.6924519999998,
+  "ttft_prefill_ms": 1307.9470079999999,
+  "ttft_requests": 10,
+  "ttft_series": [
+   {
+    "ms": 2875.888301,
+    "request": "1"
+   },
+   {
+    "ms": 1595.484804,
+    "request": "2"
+   },
+   {
+    "ms": 1749.219115,
+    "request": "3"
+   },
+   {
+    "ms": 1583.8536159999999,
+    "request": "4"
+   },
+   {
+    "ms": 1590.981732,
+    "request": "5"
+   },
+   {
+    "ms": 1585.8250360000002,
+    "request": "6"
+   },
+   {
+    "ms": 2212.652023,
+    "request": "7"
+   },
+   {
+    "ms": 1918.1454019999999,
+    "request": "8"
+   },
+   {
+    "ms": 1820.6924519999998,
+    "request": "9"
+   },
+   {
+    "ms": 2220.078457,
+    "request": "a"
+   }
+  ],
+  "ttft_unsound": 0
+ },
+ "stages": [
+  {
+   "member": "a100-prg",
+   "blocks": "[0,8)",
+   "held": 8,
+   "head": true,
+   "bandwidth_gbps": 948.5929746216593,
+   "predicted_ms": 4.5887768706818814
+  },
+  {
+   "member": "rtx3090-tep",
+   "blocks": "[8,15)",
+   "held": 7,
+   "head": false,
+   "bandwidth_gbps": 629.9758731337739,
+   "predicted_ms": 4.313901559370816
+  },
+  {
+   "member": "rtx5090-arad",
+   "blocks": "[15,22)",
+   "held": 7,
+   "head": false,
+   "bandwidth_gbps": 1391.8106335668676,
+   "predicted_ms": 1.9502373546409237
+  },
+  {
+   "member": "mac",
+   "blocks": "[22,29)",
+   "held": 7,
+   "head": false,
+   "bandwidth_gbps": 122.32576910492071,
+   "predicted_ms": 22.24070143313939
+  },
+  {
+   "member": "l40s",
+   "blocks": "[29,36)",
+   "held": 7,
+   "head": false,
+   "bandwidth_gbps": 525.9374449892948,
+   "predicted_ms": 5.16217261868927
+  }
+ ],
+ "ordering": {
+  "by": "latency",
+  "circuit_latency_ms": 1346,
+  "relayed_edges": 5,
+  "best_available": 5,
+  "checked_exhaustively": true,
+  "optimal": true
+ },
+ "edges": [
+  {
+   "observer": "a100-prg",
+   "peer": "crbubny",
+   "took": "20.191831302s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "a100-prg",
+   "peer": "uk46zjy",
+   "took": "21.088783091s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx3090-tep",
+   "peer": "iiiisvi",
+   "took": "20.392625935s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx3090-tep",
+   "peer": "uzn47vi",
+   "took": "20.763790444s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx5090-arad",
+   "peer": "crbubny",
+   "took": "20.212771775s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx5090-arad",
+   "peer": "v3tetya",
+   "took": "21.290563504s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "l40s",
+   "peer": "v3tetya",
+   "at": "10.100.236.254:62569",
+   "took": "2.128635872s"
+  },
+  {
+   "observer": "l40s",
+   "peer": "uzn47vi",
+   "took": "20.782503283s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "mac",
+   "peer": "uk46zjy",
+   "at": "172.26.147.110:45046",
+   "took": "2.336281166s"
+  },
+  {
+   "observer": "mac",
+   "peer": "iiiisvi",
+   "took": "20.797554s",
+   "reason": "no direct path; relaying"
+  }
+ ]
+}

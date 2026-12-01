@@ -1,0 +1,9 @@
+{
+ "cell": "llama-3.3-70b_k7_even",
+ "model": "llama-3.3-70b",
+ "k": 7,
+ "allocation": "even",
+ "formed": false,
+ "unservable": true,
+ "why": "Error: session: mac was given 12 blocks and can hold 5 at this context"
+}

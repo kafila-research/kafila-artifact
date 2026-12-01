@@ -1,0 +1,5 @@
+<bos>{{- range .Messages }}<|turn>{{ if eq .Role "assistant" }}model{{ else }}{{ .Role }}{{ end }}
+{{ .Content }}<turn|>
+{{ end }}<|turn>model
+<|channel>thought
+<channel|>
