@@ -1,0 +1,50 @@
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+/root/exo-env/lib/python3.12/site-packages/google/protobuf/runtime_version.py:112: UserWarning: Protobuf gencode version 5.27.2 is older than the runtime version 5.28.1 at node_service.proto. Please avoid checked-in Protobuf gencode that can be obsolete.
+  warnings.warn(
+Selected inference engine: tinygrad
+[93m
+  _____  _____  
+ / _ \ \/ / _ \ 
+|  __/>  < (_) |
+ \___/_/\_\___/ 
+    [0m
+Detected system: Linux
+Inference engine name after selection: tinygrad
+Using inference engine: TinygradDynamicShardInferenceEngine with shard downloader: SingletonShardDownloader
+Chat interface started:
+ - ]8;;http://127.0.0.1:52415\http://127.0.0.1:52415]8;;\
+ - ]8;;http://172.25.2.2:52415\http://172.25.2.2:52415]8;;\
+ChatGPT API endpoint served at:
+ - ]8;;http://127.0.0.1:52415/v1/chat/completions\http://127.0.0.1:52415/v1/chat/completions]8;;\
+ - ]8;;http://172.25.2.2:52415/v1/chat/completions\http://172.25.2.2:52415/v1/chat/completions]8;;\
+has_read=True, has_write=True
+  0%|                                                   | 0/724 [00:00<?, ?it/s]ram used:  0.00 GB, layers.0.attention.wq.weight                      :   0%| | ram used:  0.00 GB, layers.12.feed_forward.w3.weight                  :  16%|▏| ram used: 14.08 GB, freqs_cis                                         : 100%|█| 
+loaded weights in 19680.51 ms, 14.08 GB loaded at 0.72 GB/s
+/root/exo-env/lib/python3.12/site-packages/tinygrad/renderer/ptx.py:13: RuntimeWarning: overflow encountered in cast
+  if dtype == dtypes.half: return "0x%02X%02X" % tuple(__import__("numpy").float16(x).tobytes()[::-1])
+Error collecting topology from mac: 
+Traceback (most recent call last):
+  File "/root/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/ex-exo/exo/networking/grpc/grpc_peer_handle.py", line 180, in collect_topology
+    response = await self.stub.CollectTopology(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/exo-env/lib/python3.12/site-packages/grpc/aio/_call.py", line 308, in __await__
+    response = yield from self._call_response
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/ex-exo/exo/orchestration/node.py", line 563, in collect_topology
+    other_topology = await asyncio.wait_for(peer.collect_topology(visited, max_depth=max_depth - 1), timeout=5.0)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 519, in wait_for
+    async with timeouts.timeout(timeout):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/timeouts.py", line 115, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError

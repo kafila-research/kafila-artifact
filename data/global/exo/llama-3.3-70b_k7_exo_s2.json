@@ -1,0 +1,341 @@
+{
+ "cell": "llama-3.3-70b_k7_exo_s2",
+ "model": "llama-3.3-70b",
+ "k": 7,
+ "allocation": "exo",
+ "formed": true,
+ "ready_s": 22,
+ "temperature": 0.0,
+ "system": "exo (ex-exo e4238f9, tinygrad fp16)",
+ "requests_to": "a6000",
+ "runs": [
+  {
+   "client": 0,
+   "tokens": 5,
+   "counted_from": "stream_chunks",
+   "finish_reason": null,
+   "seconds": 600.014,
+   "ttft_s": 101.264,
+   "decode_tok_s": 0.01,
+   "tok_s": 0.01,
+   "text": "The Roman Empire was one",
+   "error": null,
+   "options": {
+    "temperature": 0.0,
+    "max_generate_tokens": 64
+   }
+  }
+ ],
+ "tok_s_median": 0.01,
+ "deterministic": true,
+ "text": "The Roman Empire was one",
+ "runs_ended_early": 1,
+ "loads": [
+  {
+   "concurrency": 1,
+   "clients_ok": 1,
+   "clients": 1,
+   "wall_s": 600.019,
+   "tokens_total": 4,
+   "aggregate_tok_s": 0.01,
+   "per_client_tok_s": 0.01,
+   "ttft_median_s": 105.971,
+   "options": {
+    "temperature": 0.0,
+    "max_generate_tokens": 64
+   },
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 4,
+     "counted_from": "stream_chunks",
+     "finish_reason": null,
+     "seconds": 600.014,
+     "ttft_s": 105.971,
+     "decode_tok_s": 0.01,
+     "tok_s": 0.01,
+     "error": null
+    }
+   ]
+  },
+  {
+   "concurrency": 4,
+   "clients_ok": 4,
+   "clients": 4,
+   "wall_s": 600.018,
+   "tokens_total": 5,
+   "aggregate_tok_s": 0.01,
+   "per_client_tok_s": 0.0,
+   "ttft_median_s": 302.794,
+   "options": {
+    "temperature": 0.0,
+    "max_generate_tokens": 64
+   },
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 2,
+     "counted_from": "stream_chunks",
+     "finish_reason": null,
+     "seconds": 600.014,
+     "ttft_s": 170.396,
+     "decode_tok_s": 0.0,
+     "tok_s": 0.0,
+     "error": null
+    },
+    {
+     "client": 1,
+     "tokens": 1,
+     "counted_from": "stream_chunks",
+     "finish_reason": null,
+     "seconds": 600.013,
+     "ttft_s": 237.315,
+     "decode_tok_s": null,
+     "tok_s": 0.0,
+     "error": null
+    },
+    {
+     "client": 2,
+     "tokens": 1,
+     "counted_from": "stream_chunks",
+     "finish_reason": null,
+     "seconds": 600.012,
+     "ttft_s": 302.794,
+     "decode_tok_s": null,
+     "tok_s": 0.0,
+     "error": null
+    },
+    {
+     "client": 3,
+     "tokens": 1,
+     "counted_from": "stream_chunks",
+     "finish_reason": null,
+     "seconds": 600.012,
+     "ttft_s": 369.087,
+     "decode_tok_s": null,
+     "tok_s": 0.0,
+     "error": null
+    }
+   ]
+  }
+ ],
+ "topology": {
+  "a6000": {
+   "model": "Linux Box (NVIDIA RTX A6000)",
+   "chip": "NVIDIA RTX A6000",
+   "memory": 49140,
+   "flops": {
+    "fp32": 38.71,
+    "fp16": 38.71,
+    "int8": 154.84
+   }
+  },
+  "5090a": {
+   "model": "Linux Box (NVIDIA GEFORCE RTX 5090)",
+   "chip": "NVIDIA GEFORCE RTX 5090",
+   "memory": 32607,
+   "flops": {
+    "fp32": 0.0,
+    "fp16": 0.0,
+    "int8": 0.0
+   }
+  },
+  "3090b": {
+   "model": "Linux Box (NVIDIA GEFORCE RTX 3090)",
+   "chip": "NVIDIA GEFORCE RTX 3090",
+   "memory": 24576,
+   "flops": {
+    "fp32": 35.6,
+    "fp16": 71.2,
+    "int8": 142.4
+   }
+  },
+  "4090": {
+   "model": "Linux Box (NVIDIA GEFORCE RTX 4090)",
+   "chip": "NVIDIA GEFORCE RTX 4090",
+   "memory": 24564,
+   "flops": {
+    "fp32": 82.58,
+    "fp16": 165.16,
+    "int8": 330.32
+   }
+  },
+  "3090": {
+   "model": "Linux Box (NVIDIA GEFORCE RTX 3090)",
+   "chip": "NVIDIA GEFORCE RTX 3090",
+   "memory": 24576,
+   "flops": {
+    "fp32": 35.6,
+    "fp16": 71.2,
+    "int8": 142.4
+   }
+  },
+  "5080": {
+   "model": "Linux Box (NVIDIA GEFORCE RTX 5080)",
+   "chip": "NVIDIA GEFORCE RTX 5080",
+   "memory": 16303,
+   "flops": {
+    "fp32": 0.0,
+    "fp16": 0.0,
+    "int8": 0.0
+   }
+  },
+  "mac": {
+   "model": "MacBook Pro",
+   "chip": "Apple M3 Pro",
+   "memory": 18432,
+   "flops": {
+    "fp32": 4.97,
+    "fp16": 9.94,
+    "int8": 19.88
+   }
+  }
+ },
+ "partition": [
+  {
+   "node": "a6000",
+   "memory_mb": 49140,
+   "chip": "NVIDIA RTX A6000",
+   "start": 0.0,
+   "end": 0.25836
+  },
+  {
+   "node": "5090a",
+   "memory_mb": 32607,
+   "chip": "NVIDIA GEFORCE RTX 5090",
+   "start": 0.25836,
+   "end": 0.4298
+  },
+  {
+   "node": "3090b",
+   "memory_mb": 24576,
+   "chip": "NVIDIA GEFORCE RTX 3090",
+   "start": 0.4298,
+   "end": 0.55901
+  },
+  {
+   "node": "3090",
+   "memory_mb": 24576,
+   "chip": "NVIDIA GEFORCE RTX 3090",
+   "start": 0.55901,
+   "end": 0.68822
+  },
+  {
+   "node": "4090",
+   "memory_mb": 24564,
+   "chip": "NVIDIA GEFORCE RTX 4090",
+   "start": 0.68822,
+   "end": 0.81737
+  },
+  {
+   "node": "mac",
+   "memory_mb": 18432,
+   "chip": "Apple M3 Pro",
+   "start": 0.81737,
+   "end": 0.91428
+  },
+  {
+   "node": "5080",
+   "memory_mb": 16303,
+   "chip": "NVIDIA GEFORCE RTX 5080",
+   "start": 0.91428,
+   "end": 1.0
+  }
+ ],
+ "stages": [
+  {
+   "node": "a6000",
+   "share": 0.25836
+  },
+  {
+   "node": "5090a",
+   "share": 0.17144
+  },
+  {
+   "node": "3090b",
+   "share": 0.12921
+  },
+  {
+   "node": "3090",
+   "share": 0.12921
+  },
+  {
+   "node": "4090",
+   "share": 0.12915
+  },
+  {
+   "node": "mac",
+   "share": 0.09691
+  },
+  {
+   "node": "5080",
+   "share": 0.08572
+  }
+ ],
+ "circuit": {
+  "source": "exo step timing (exo_timed.py)",
+  "hops": 44,
+  "requests": 1,
+  "circuit_ms": 100000.0,
+  "compute_ms": 49423.8629,
+  "in_flight_ms": 50576.1371,
+  "bottleneck_node": "mac [65,73)",
+  "bottleneck_ms": 48099.2809,
+  "per_user_tok_s": 0.01,
+  "ceiling_tok_s": 0.020790331607639483,
+  "stages": [
+   {
+    "node": "a6000 [0,20)",
+    "compute_ms": 518.0418,
+    "p10_ms": 234.8004,
+    "p90_ms": 992.1346,
+    "tokens": 50
+   },
+   {
+    "node": "5090a [20,34)",
+    "compute_ms": 123.6171,
+    "p10_ms": 72.838,
+    "p90_ms": 231.0396,
+    "tokens": 50
+   },
+   {
+    "node": "3090b [34,44)",
+    "compute_ms": 156.7903,
+    "p10_ms": 102.6995,
+    "p90_ms": 264.1782,
+    "tokens": 50
+   },
+   {
+    "node": "3090 [44,55)",
+    "compute_ms": 179.4768,
+    "p10_ms": 132.1295,
+    "p90_ms": 390.8993,
+    "tokens": 50
+   },
+   {
+    "node": "4090 [55,65)",
+    "compute_ms": 170.4598,
+    "p10_ms": 92.8076,
+    "p90_ms": 429.9258,
+    "tokens": 50
+   },
+   {
+    "node": "mac [65,73)",
+    "compute_ms": 48099.2809,
+    "p10_ms": 28081.2821,
+    "p90_ms": 67319.0554,
+    "tokens": 44
+   },
+   {
+    "node": "5080 [73,80)",
+    "compute_ms": 176.1962,
+    "p10_ms": 170.4164,
+    "p90_ms": 304.4457,
+    "tokens": 44,
+    "sample_ms": 4.2673
+   }
+  ],
+  "ttft_ms": 101264.0,
+  "ttft_unsound": 0
+ }
+}

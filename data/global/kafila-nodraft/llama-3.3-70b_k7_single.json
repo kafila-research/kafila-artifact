@@ -1,0 +1,9 @@
+{
+ "cell": "llama-3.3-70b_k7_single",
+ "model": "llama-3.3-70b",
+ "k": 7,
+ "allocation": "single",
+ "formed": false,
+ "unservable": true,
+ "why": "Error: session: no single member can hold this model at this context"
+}

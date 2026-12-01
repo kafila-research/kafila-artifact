@@ -1,0 +1,1069 @@
+
+[1m== fleet[0m
+   a6000   86cee111c03f             50 GB free
+   5090    cf1e00ba6a43             12 GB free
+   WARNING: 5090 has 12 GB free at /root/sweep, under MIN_FREE_GB=25
+   3090b   d17fafd97fe0             606 GB free
+   4090    6563242db76a             67 GB free
+   3090    cdbcc21c0ffa             130 GB free
+   5080    0ad9a4deac98             116 GB free
+   mac     UML-Q4H4RL262G           150 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: all planner pinned counted
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   provenance -> /Users/user/kafila-tierb2-results/kafila/provenance.json
+   host facts -> /Users/user/kafila-tierb2-results/kafila/hosts/
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   all  0/7 ready  a6000:12K 5090:4.0K 3090b:12K 4090:4.0K 3090:4.0K 5080:12K mac:4.0K
+   all  0/7 ready  a6000:5.5G 5090:4.0K 3090b:2.7G 4090:133M 3090:4.1G 5080:384M mac:202M
+   all  0/7 ready  a6000:15G 5090:4.0K 3090b:10G 4090:925M 3090:15G 5080:5.5G mac:639M
+   all  0/7 ready  a6000:23G 5090:4.0K 3090b:18G 4090:2.1G 3090:19G 5080:9.2G mac:1.3G
+   all  2/7 ready  a6000:31G 5090:4.0K 3090b:ready 4090:4.1G 3090:ready 5080:13G mac:2.0G
+   all  2/7 ready  a6000:38G 5090:4.0K 3090b:ready 4090:6.2G 3090:ready 5080:13G mac:3.8G
+   all  4/7 ready  a6000:ready 5090:4.0K 3090b:ready 4090:7.2G 3090:ready 5080:ready mac:4.8G
+   all  5/7 ready  a6000:ready 5090:4.0K 3090b:ready 4090:8.0G 3090:ready 5080:ready mac:ready
+   all  5/7 ready  a6000:ready 5090:4.0K 3090b:ready 4090:8.3G 3090:ready 5080:ready mac:ready
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             587 GB free
+   4090    6563242db76a             59 GB free
+   3090    cdbcc21c0ffa             110 GB free
+   5080    0ad9a4deac98             103 GB free
+   mac     UML-Q4H4RL262G           145 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: all planner pinned counted
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   all  0/7 ready  a6000:38G 5090:4.0K 3090b:20G 4090:8.0G 3090:20G 5080:13G mac:4.8G
+   all  2/7 ready  a6000:ready 5090:2.1G 3090b:23G 4090:8.2G 3090:26G 5080:15G mac:ready
+   all  2/7 ready  a6000:ready 5090:7.9G 3090b:30G 4090:8.9G 3090:34G 5080:19G mac:ready
+   all  2/7 ready  a6000:ready 5090:15G 3090b:37G 4090:10G 3090:38G 5080:23G mac:ready
+   all  4/7 ready  a6000:ready 5090:17G 3090b:ready 4090:12G 3090:ready 5080:26G mac:ready
+   all  4/7 ready  a6000:ready 5090:21G 3090b:ready 4090:15G 3090:ready 5080:26G mac:ready
+   all  5/7 ready  a6000:ready 5090:27G 3090b:ready 4090:16G 3090:ready 5080:ready mac:ready
+   all  5/7 ready  a6000:ready 5090:28G 3090b:ready 4090:16G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:17G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:22G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:23G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:23G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:23G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:23G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:24G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:25G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:25G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:25G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:26G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:27G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:28G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:28G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:28G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:28G 3090:ready 5080:ready mac:ready
+   all: 7/7 nodes hold their shards
+   planner  0/7 ready  a6000:38G 5090:28G 3090b:39G 4090:28G 3090:39G 5080:26G mac:4.8G
+   planner  5/7 ready  a6000:ready 5090:29G 3090b:ready 4090:29G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:34G 3090b:ready 4090:30G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:40G 3090b:ready 4090:32G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:42G 3090b:ready 4090:32G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:44G 3090b:ready 4090:35G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:48G 3090b:ready 4090:36G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:52G 3090b:ready 4090:36G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:56G 3090b:ready 4090:36G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:43G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:43G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:43G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:43G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:43G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:44G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:44G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:42G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:44G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:44G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:45G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:45G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:45G 3090:ready 5080:ready mac:ready
+   planner: 7/7 nodes hold their shards
+   pinned  0/7 ready  a6000:38G 5090:55G 3090b:39G 4090:45G 3090:39G 5080:26G mac:4.8G
+   pinned  1/7 ready  a6000:ready 5090:55G 3090b:42G 4090:46G 3090:45G 5080:28G mac:5.8G
+   pinned  1/7 ready  a6000:ready 5090:55G 3090b:48G 4090:47G 3090:53G 5080:31G mac:7.9G
+   pinned  2/7 ready  a6000:ready 5090:55G 3090b:54G 4090:49G 3090:56G 5080:32G mac:ready
+   pinned  5/7 ready  a6000:ready 5090:55G 3090b:ready 4090:52G 3090:ready 5080:ready mac:ready
+   pinned  5/7 ready  a6000:ready 5090:55G 3090b:ready 4090:52G 3090:ready 5080:ready mac:ready
+   pinned  5/7 ready  a6000:ready 5090:55G 3090b:ready 4090:51G 3090:ready 5080:ready mac:ready
+   pinned  5/7 ready  a6000:ready 5090:55G 3090b:ready 4090:51G 3090:ready 5080:ready mac:ready
+
+interrupted
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             548 GB free
+   4090    6563242db76a             67 GB free
+   3090    cdbcc21c0ffa             72 GB free
+   5080    0ad9a4deac98             84 GB free
+   mac     UML-Q4H4RL262G           140 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: all
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   provenance -> /Users/user/kafila-tierb2-results/kafila/provenance.json
+   host facts -> /Users/user/kafila-tierb2-results/kafila/hosts/
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   all  0/7 ready  a6000:38G 5090:64K 3090b:58G 4090:56K 3090:58G 5080:32G mac:9.6G
+   all  4/7 ready  a6000:ready 5090:2.1G 3090b:ready 4090:892M 3090:ready 5080:33G mac:ready
+   all  4/7 ready  a6000:ready 5090:7.2G 3090b:ready 4090:2.1G 3090:ready 5080:37G mac:ready
+   all  4/7 ready  a6000:ready 5090:14G 3090b:ready 4090:4.0G 3090:ready 5080:40G mac:ready
+mux_client_request_session: read from master failed: Broken pipe
+ssh: connect to host frp.gpu.ai port 10034: Connection refused
+mux_client_request_session: read from master failed: Broken pipe
+ssh: connect to host frp.gpu.ai port 10034: Connection refused
+ssh: connect to host frp.gpu.ai port 10034: Connection refused
+   all  4/7 ready  a6000:ready 5090:17G 3090b:ready 4090:4.2G 3090:ready 5080:43G mac:ready
+   all  4/7 ready  a6000:ready 5090:23G 3090b:ready 4090:6.1G 3090:ready 5080:35G mac:ready
+   all  4/7 ready  a6000:ready 5090:27G 3090b:ready 4090:7.0G 3090:ready 5080:35G mac:ready
+   all  4/7 ready  a6000:ready 5090:28G 3090b:ready 4090:7.2G 3090:ready 5080:35G mac:ready
+   all  5/7 ready  a6000:ready 5090:ready 3090b:ready 4090:7.5G 3090:ready 5080:35G mac:ready
+   all  5/7 ready  a6000:ready 5090:ready 3090b:ready 4090:7.9G 3090:ready 5080:35G mac:ready
+   all  5/7 ready  a6000:ready 5090:ready 3090b:ready 4090:8.3G 3090:ready 5080:35G mac:ready
+   all  5/7 ready  a6000:ready 5090:ready 3090b:ready 4090:13G 3090:ready 5080:35G mac:ready
+   all  5/7 ready  a6000:ready 5090:ready 3090b:ready 4090:15G 3090:ready 5080:35G mac:ready
+   all  5/7 ready  a6000:ready 5090:ready 3090b:ready 4090:15G 3090:ready 5080:35G mac:ready
+   all  5/7 ready  a6000:ready 5090:ready 3090b:ready 4090:15G 3090:ready 5080:35G mac:ready
+   all  5/7 ready  a6000:ready 5090:ready 3090b:ready 4090:17G 3090:ready 5080:35G mac:ready
+   all  5/7 ready  a6000:ready 5090:ready 3090b:ready 4090:17G 3090:ready 5080:35G mac:ready
+   all  5/7 ready  a6000:ready 5090:ready 3090b:ready 4090:17G 3090:ready 5080:35G mac:ready
+   all  5/7 ready  a6000:ready 5090:ready 3090b:ready 4090:17G 3090:ready 5080:35G mac:ready
+
+interrupted
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             51 GB free
+   3090b   d17fafd97fe0             548 GB free
+   4090    6563242db76a             53 GB free
+   3090    cdbcc21c0ffa             72 GB free
+   5080    0ad9a4deac98             81 GB free
+   mac     UML-Q4H4RL262G           140 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: all
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   provenance -> /Users/user/kafila-tierb2-results/kafila/provenance.json
+   host facts -> /Users/user/kafila-tierb2-results/kafila/hosts/
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   all  0/7 ready  a6000:38G 5090:28G 3090b:58G 4090:15G 3090:58G 5080:35G mac:9.6G
+   all  3/7 ready  a6000:ready 5090:30G 3090b:ready 4090:15G 3090:62G 5080:ready mac: 10G
+   all  3/7 ready  a6000:ready 5090:32G 3090b:ready 4090:15G 3090:71G 5080:ready mac: 12G
+   all  5/7 ready  a6000:ready 5090:ready 3090b:ready 4090:16G 3090:ready 5080:ready mac: 14G
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:16G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:18G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:19G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:20G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:21G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:22G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:23G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:27G 3090:ready 5080:ready mac:ready
+   all  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:29G 3090:ready 5080:ready mac:ready
+   all: attempt failed, which is not a verdict on the allocation — Error: align stages: agent: circuit 1 cannot return: agent: link next to zy67jei: the next node closed the link
+
+[1m== llama-3.3-70b_k7_all_s1[0m
+   session atxv4vry
+   formed in 1006s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.5 tok/s
+     run 1: 1.0 tok/s
+     run 2: 1.2 tok/s
+     run 3: 1.1 tok/s
+     run 4: 1.2 tok/s
+     run 5: 1.2 tok/s
+     load 1 : 1.29 aggregate tok/s from 1 client(s), ttft 4948ms
+     load 4 : 4.09 aggregate tok/s from 4 client(s), ttft 15800ms
+   head was a6000
+   ttft 22354ms median of 4 (4885-487967ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_all_s1.json
+
+[1m== llama-3.3-70b_k7_all_s2[0m
+   session f7suoluf
+   formed in 466s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.8 tok/s
+     run 1: 1.2 tok/s
+     run 2: 1.2 tok/s
+     run 3: 1.2 tok/s
+     run 4: 1.2 tok/s
+     run 5: 0.7 tok/s
+     load 1 : 0.8 aggregate tok/s from 1 client(s), ttft 5190ms
+     load 4 : 2.33 aggregate tok/s from 4 client(s), ttft 24208ms
+   head was a6000
+   ttft 538101ms median of 1 (538101-538101ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_all_s2.json
+
+[1m== llama-3.3-70b_k7_all_s3[0m
+   session cxvbqrwo
+   formed in 618s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.4 tok/s
+     run 1: 0.6 tok/s
+     run 2: 0.9 tok/s
+     run 3: 0.8 tok/s
+     run 4: 0.8 tok/s
+     run 5: 0.8 tok/s
+     load 1 : 0.85 aggregate tok/s from 1 client(s), ttft 7489ms
+     load 4 : 2.11 aggregate tok/s from 4 client(s), ttft 28866ms
+   head was a6000
+   ttft 136273ms median of 3 (132839-740004ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_all_s3.json
+
+[1m== llama-3.3-70b_k7_all_s4[0m
+   session d7bgh3kg
+   formed in 159s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.7 tok/s
+     run 1: 1.0 tok/s
+     run 2: 0.8 tok/s
+     run 3: 0.9 tok/s
+     run 4: 0.9 tok/s
+     run 5: 0.9 tok/s
+     load 1 : 0.72 aggregate tok/s from 1 client(s), ttft 8241ms
+     load 4 : 1.75 aggregate tok/s from 4 client(s), ttft 42184ms
+   head was a6000
+   ttft 169978ms median of 4 (151636-633971ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_all_s4.json
+
+[1m== llama-3.3-70b_k7_all_s5[0m
+   session pt75b7kz
+
+interrupted
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             525 GB free
+   4090    6563242db76a             67 GB free
+   3090    cdbcc21c0ffa             66 GB free
+   5080    0ad9a4deac98             62 GB free
+   mac     UML-Q4H4RL262G           129 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: all
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch all: skipped, its shards were placed by an earlier start
+   llama-3.3-70b_k7_all: 1 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   15 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             525 GB free
+   4090    6563242db76a             67 GB free
+   3090    cdbcc21c0ffa             66 GB free
+   5080    0ad9a4deac98             62 GB free
+   mac     UML-Q4H4RL262G           129 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: all
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch all: skipped, its shards were placed by an earlier start
+   llama-3.3-70b_k7_all: 1 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   15 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             524 GB free
+   4090    6563242db76a             67 GB free
+   3090    cdbcc21c0ffa             66 GB free
+   5080    0ad9a4deac98             62 GB free
+   mac     UML-Q4H4RL262G           129 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: all
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch all: skipped, its shards were placed by an earlier start
+   llama-3.3-70b_k7_all: 1 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   15 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             524 GB free
+   4090    6563242db76a             67 GB free
+   3090    cdbcc21c0ffa             66 GB free
+   5080    0ad9a4deac98             62 GB free
+   mac     UML-Q4H4RL262G           129 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: all
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch all: skipped, its shards were placed by an earlier start
+   llama-3.3-70b_k7_all: 1 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   15 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             524 GB free
+   4090    6563242db76a             67 GB free
+   3090    cdbcc21c0ffa             66 GB free
+   5080    0ad9a4deac98             61 GB free
+   mac     UML-Q4H4RL262G           129 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: all
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch all: skipped, its shards were placed by an earlier start
+
+[1m== llama-3.3-70b_k7_all_s5[0m
+   session uuntqo2r
+   formed in 1083s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.9 tok/s
+     run 1: 1.3 tok/s
+     run 2: 1.6 tok/s
+     run 3: 1.4 tok/s
+     run 4: 1.4 tok/s
+     run 5: 1.4 tok/s
+     load 1 : 1.4 aggregate tok/s from 1 client(s), ttft 3426ms
+     load 4 : 2.75 aggregate tok/s from 4 client(s), ttft 24997ms
+   head was a6000
+   ttft 101236ms median of 4 (92156-406479ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_all_s5.json
+   llama-3.3-70b_k7_all: 5/5 sessions, 1.17 tok/s (range 0.82-1.41, 50% of median)  [division differed between sessions]
+
+[1m== done[0m
+   18 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             51 GB free
+   3090b   d17fafd97fe0             520 GB free
+   4090    6563242db76a             48 GB free
+   3090    cdbcc21c0ffa             66 GB free
+   5080    0ad9a4deac98             56 GB free
+   mac     UML-Q4H4RL262G           128 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: planner
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   planner  0/7 ready  a6000:38G 5090:28G 3090b:87G 4090:20G 3090:90G 5080:57G mac: 21G
+   planner  5/7 ready  a6000:ready 5090:29G 3090b:ready 4090:21G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:34G 3090b:ready 4090:22G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:40G 3090b:ready 4090:24G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:42G 3090b:ready 4090:24G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:44G 3090b:ready 4090:26G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:48G 3090b:ready 4090:27G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:51G 3090b:ready 4090:31G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:56G 3090b:ready 4090:32G 3090:ready 5080:ready mac:ready
+   planner  5/7 ready  a6000:ready 5090:55G 3090b:ready 4090:32G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:32G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:31G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:31G 3090:ready 5080:ready mac:ready
+   planner  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:31G 3090:ready 5080:ready mac:ready
+   planner: 7/7 nodes hold their shards
+
+[1m== llama-3.3-70b_k7_planner_s1[0m
+   session cgyedwl4
+   formed in 570s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.8 tok/s
+     run 1: 1.3 tok/s
+     run 2: 1.4 tok/s
+     run 3: 1.4 tok/s
+     run 4: 0.8 tok/s
+     run 5: 0.5 tok/s
+     load 1 : 0.43 aggregate tok/s from 1 client(s), ttft 4362ms
+     load 4 : 1.98 aggregate tok/s from 4 client(s), ttft 53162ms
+   head was a6000
+   ttft 630964ms median of 1 (630964-630964ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_planner_s1.json
+   llama-3.3-70b_k7_planner: 4 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   20 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             520 GB free
+   4090    6563242db76a             67 GB free
+   3090    cdbcc21c0ffa             66 GB free
+   5080    0ad9a4deac98             49 GB free
+   mac     UML-Q4H4RL262G           128 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: planner
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch planner: skipped, its shards were placed by an earlier start
+
+[1m== llama-3.3-70b_k7_planner_s2[0m
+   session 6h6ix7vr
+   the ring never formed (1907s)
+     a6000   Error: align stages: agent: circuit 1 did not return within 30m0s
+     5090    
+     3090b   Error: agent: link next to jeflchy: rendezvous: no reply: read tcp 172.25.1.2:45016->34.129.114.53:19400: i/o 
+     4090    
+     3090    
+     5080    
+     mac     
+   not a verdict on the allocation (Error: align stages: agent: circuit 1 did not return within 30m0s); not recorded, so it is tried again
+   trying llama-3.3-70b_k7_planner_s2 again (1 of 1)
+
+[1m== llama-3.3-70b_k7_planner_s2[0m
+   session 7l3h3p3w
+   formed in 538s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.7 tok/s
+     run 1: 1.1 tok/s
+     run 2: 1.1 tok/s
+     run 3: 1.2 tok/s
+     run 4: 1.1 tok/s
+     run 5: 1.1 tok/s
+     load 1 : 1.23 aggregate tok/s from 1 client(s), ttft 5740ms
+     load 4 : 3.05 aggregate tok/s from 4 client(s), ttft 17724ms
+   head was a6000
+   ttft 501192ms median of 1 (501192-501192ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_planner_s2.json
+   llama-3.3-70b_k7_planner: 3 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   22 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             520 GB free
+   4090    6563242db76a             74 GB free
+   3090    cdbcc21c0ffa             65 GB free
+   5080    0ad9a4deac98             44 GB free
+   mac     UML-Q4H4RL262G           127 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: planner
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch planner: skipped, its shards were placed by an earlier start
+
+[1m== llama-3.3-70b_k7_planner_s3[0m
+   session thwi445a
+   the ring never formed (1877s)
+     a6000   Error: align stages: agent: circuit 1 did not return within 30m0s
+     5090    
+     3090b   Error: agent: link next to j6ugenq: rendezvous: no reply: read tcp 172.25.1.2:53390->34.129.114.53:19400: i/o 
+     4090    
+     3090    
+     5080    
+     mac     
+   not a verdict on the allocation (Error: align stages: agent: circuit 1 did not return within 30m0s); not recorded, so it is tried again
+   trying llama-3.3-70b_k7_planner_s3 again (1 of 1)
+
+[1m== llama-3.3-70b_k7_planner_s3[0m
+   session ohdqjli5
+   formed in 159s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.9 tok/s
+     run 1: 1.8 tok/s
+     run 2: 1.9 tok/s
+     run 3: 1.9 tok/s
+     run 4: 2.1 tok/s
+     run 5: 2.1 tok/s
+     load 1 : 2.14 aggregate tok/s from 1 client(s), ttft 3079ms
+     load 4 : 4.32 aggregate tok/s from 4 client(s), ttft 15647ms
+   head was a6000
+   ttft 299163ms median of 1 (299163-299163ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_planner_s3.json
+   llama-3.3-70b_k7_planner: 2 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   24 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             51 GB free
+   3090b   d17fafd97fe0             512 GB free
+   4090    6563242db76a             77 GB free
+   3090    cdbcc21c0ffa             52 GB free
+   5080    0ad9a4deac98             46 GB free
+   mac     UML-Q4H4RL262G           127 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: planner
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch planner: skipped, its shards were placed by an earlier start
+
+[1m== llama-3.3-70b_k7_planner_s4[0m
+   session i5d4aioo
+   formed in 160s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.8 tok/s
+     run 1: 0.4 tok/s
+     run 2: 0.6 tok/s
+     run 3: 0.7 tok/s
+     run 4: 1.1 tok/s
+     run 5: 0.6 tok/s
+     load 1 : 1.14 aggregate tok/s from 1 client(s), ttft 6629ms
+     load 4 : 2.91 aggregate tok/s from 4 client(s), ttft 22643ms
+   head was a6000
+   ttft 706310ms median of 2 (97505-706310ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_planner_s4.json
+   llama-3.3-70b_k7_planner: 1 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   26 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             51 GB free
+   3090b   d17fafd97fe0             512 GB free
+   4090    6563242db76a             77 GB free
+   3090    cdbcc21c0ffa             52 GB free
+   5080    0ad9a4deac98             46 GB free
+   mac     UML-Q4H4RL262G           127 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: planner
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch planner: skipped, its shards were placed by an earlier start
+
+[1m== llama-3.3-70b_k7_planner_s5[0m
+   session tbdvahi7
+   formed in 508s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.7 tok/s
+     run 1: 1.3 tok/s
+     run 2: 1.3 tok/s
+     run 3: 1.3 tok/s
+     run 4: 1.4 tok/s
+     run 5: 1.4 tok/s
+     load 1 : 1.39 aggregate tok/s from 1 client(s), ttft 4554ms
+     load 4 : 2.71 aggregate tok/s from 4 client(s), ttft 33516ms
+   head was a6000
+   ttft 451221ms median of 1 (451221-451221ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_planner_s5.json
+   llama-3.3-70b_k7_planner: 5/5 sessions, 1.33 tok/s (range 0.64-1.94, 98% of median)  [division differed between sessions]
+
+[1m== done[0m
+   29 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             512 GB free
+   4090    6563242db76a             77 GB free
+   3090    cdbcc21c0ffa             52 GB free
+   5080    0ad9a4deac98             45 GB free
+   mac     UML-Q4H4RL262G           127 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: pinned
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   pinned  0/7 ready  a6000:38G 5090:1.8M 3090b:95G 4090:47G 3090:104G 5080:82G mac: 22G
+   pinned  5/7 ready  a6000:ready 5090:2.1G 3090b:ready 4090:47G 3090:ready 5080:ready mac:ready
+   pinned  5/7 ready  a6000:ready 5090:7.0G 3090b:ready 4090:47G 3090:ready 5080:ready mac:ready
+   pinned  6/7 ready  a6000:ready 5090:13G 3090b:ready 4090:ready 3090:ready 5080:ready mac:ready
+   pinned  6/7 ready  a6000:ready 5090:15G 3090b:ready 4090:ready 3090:ready 5080:ready mac:ready
+   pinned  6/7 ready  a6000:ready 5090:17G 3090b:ready 4090:ready 3090:ready 5080:ready mac:ready
+   pinned  6/7 ready  a6000:ready 5090:20G 3090b:ready 4090:ready 3090:ready 5080:ready mac:ready
+   pinned  6/7 ready  a6000:ready 5090:23G 3090b:ready 4090:ready 3090:ready 5080:ready mac:ready
+   pinned  6/7 ready  a6000:ready 5090:28G 3090b:ready 4090:ready 3090:ready 5080:ready mac:ready
+   pinned  6/7 ready  a6000:ready 5090:28G 3090b:ready 4090:ready 3090:ready 5080:ready mac:ready
+   pinned: 7/7 nodes hold their shards
+
+[1m== llama-3.3-70b_k7_pinned_s1[0m
+   session hunhrax6
+   formed in 159s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.7 tok/s
+     run 1: 0.7 tok/s
+     run 2: 0.7 tok/s
+     run 3: 0.6 tok/s
+     run 4: 0.7 tok/s
+     run 5: 0.7 tok/s
+     load 1 : 0.81 aggregate tok/s from 1 client(s), ttft 5755ms
+     load 4 : 1.0 aggregate tok/s from 4 client(s), ttft 57481ms
+   head was a6000
+   ttft 226032ms median of 4 (212286-767701ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_pinned_s1.json
+   llama-3.3-70b_k7_pinned: 4 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   31 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             51 GB free
+   3090b   d17fafd97fe0             512 GB free
+   4090    6563242db76a             77 GB free
+   3090    cdbcc21c0ffa             52 GB free
+   5080    0ad9a4deac98             44 GB free
+   mac     UML-Q4H4RL262G           127 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: pinned
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch pinned: skipped, its shards were placed by an earlier start
+
+[1m== llama-3.3-70b_k7_pinned_s2[0m
+   session wnwxnlwu
+   formed in 227s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.8 tok/s
+     run 1: 1.3 tok/s
+     run 2: 1.3 tok/s
+     run 3: 1.2 tok/s
+     run 4: 0.7 tok/s
+     run 5: 0.8 tok/s
+     load 1 : 0.82 aggregate tok/s from 1 client(s), ttft 4813ms
+     load 4 : 2.69 aggregate tok/s from 4 client(s), ttft 25768ms
+   head was a6000
+   ttft 563429ms median of 1 (563429-563429ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_pinned_s2.json
+   llama-3.3-70b_k7_pinned: 3 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   33 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             46 GB free
+   3090b   d17fafd97fe0             512 GB free
+   4090    6563242db76a             77 GB free
+   3090    cdbcc21c0ffa             52 GB free
+   5080    0ad9a4deac98             44 GB free
+   mac     UML-Q4H4RL262G           127 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: pinned
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch pinned: skipped, its shards were placed by an earlier start
+
+[1m== llama-3.3-70b_k7_pinned_s3[0m
+   session zn5tyvet
+   formed in 504s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.7 tok/s
+     run 1: 1.1 tok/s
+     run 2: 1.2 tok/s
+     run 3: 1.1 tok/s
+     run 4: 1.1 tok/s
+     run 5: 1.3 tok/s
+     load 1 : 1.38 aggregate tok/s from 1 client(s), ttft 3944ms
+     load 4 : 5.13 aggregate tok/s from 4 client(s), ttft 12449ms
+   head was a6000
+   ttft 440381ms median of 1 (440381-440381ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_pinned_s3.json
+   llama-3.3-70b_k7_pinned: 2 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   35 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             512 GB free
+   4090    6563242db76a             77 GB free
+   3090    cdbcc21c0ffa             52 GB free
+   5080    0ad9a4deac98             44 GB free
+   mac     UML-Q4H4RL262G           122 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: pinned
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch pinned: skipped, its shards were placed by an earlier start
+
+[1m== llama-3.3-70b_k7_pinned_s4[0m
+   session hbyfvfbb
+   formed in 493s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.8 tok/s
+     run 1: 1.3 tok/s
+     run 2: 1.4 tok/s
+     run 3: 1.1 tok/s
+     run 4: 1.5 tok/s
+     run 5: 1.3 tok/s
+     load 1 : 1.2 aggregate tok/s from 1 client(s), ttft 6319ms
+     load 4 : 3.08 aggregate tok/s from 4 client(s), ttft 28681ms
+   head was a6000
+   ttft 425798ms median of 1 (425798-425798ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_pinned_s4.json
+   llama-3.3-70b_k7_pinned: 1 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   37 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             51 GB free
+   3090b   d17fafd97fe0             512 GB free
+   4090    6563242db76a             77 GB free
+   3090    cdbcc21c0ffa             52 GB free
+   5080    0ad9a4deac98             44 GB free
+   mac     UML-Q4H4RL262G           122 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: pinned
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch pinned: skipped, its shards were placed by an earlier start
+
+[1m== llama-3.3-70b_k7_pinned_s5[0m
+   session ndsvbk7j
+   the ring never formed (668s)
+     a6000   Error: align stages: agent: circuit 1 cannot return: agent: link next to rlshkmq: the next node closed the lin
+     5090    
+     3090b   
+     4090    
+     3090    Error: agent: link next to 2vhn6ny: rendezvous: no reply: read tcp 172.17.0.5:44698->34.129.114.53:19400: i/o 
+     5080    
+     mac     
+   not a verdict on the allocation (Error: align stages: agent: circuit 1 cannot return: agent: link next to rlshkmq: the next node closed the link); not recorded, so it is tried again
+   trying llama-3.3-70b_k7_pinned_s5 again (1 of 1)
+
+[1m== llama-3.3-70b_k7_pinned_s5[0m
+   session uaaek3ti
+   formed in 496s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.3 tok/s
+     run 1: 0.7 tok/s
+     run 2: 0.9 tok/s
+     run 3: 0.9 tok/s
+     run 4: 0.9 tok/s
+     run 5: 1.1 tok/s
+     load 1 : 1.19 aggregate tok/s from 1 client(s), ttft 5414ms
+     load 4 : 1.18 aggregate tok/s (2/4 clients succeeded), ttft 20174ms
+   head was a6000
+   ttft 628179ms median of 1 (628179-628179ms), 112 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_pinned_s5.json
+   llama-3.3-70b_k7_pinned: 5/5 sessions, 1.08 tok/s (range 0.72-1.34, 57% of median)  [division differed between sessions]
+
+[1m== done[0m
+   40 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             504 GB free
+   4090    6563242db76a             64 GB free
+   3090    cdbcc21c0ffa             52 GB free
+   5080    0ad9a4deac98             56 GB free
+   mac     UML-Q4H4RL262G           117 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: counted
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   counted  0/7 ready  a6000:38G 5090:2.6M 3090b:103G 4090:60G 3090:104G 5080:82G mac: 32G
+   counted  0/7 ready  a6000:43G 5090:3.6G 3090b:107G 4090:61G 3090:110G 5080:85G mac: 33G
+   counted  1/7 ready  a6000:51G 5090:7.9G 3090b:113G 4090:64G 3090:119G 5080:88G mac:ready
+   counted  2/7 ready  a6000:59G 5090:15G 3090b:119G 4090:65G 3090:123G 5080:ready mac:ready
+   counted  4/7 ready  a6000:66G 5090:17G 3090b:ready 4090:67G 3090:ready 5080:ready mac:ready
+   counted  4/7 ready  a6000:72G 5090:20G 3090b:ready 4090:68G 3090:ready 5080:ready mac:ready
+   counted  5/7 ready  a6000:ready 5090:23G 3090b:ready 4090:69G 3090:ready 5080:ready mac:ready
+   counted  5/7 ready  a6000:ready 5090:27G 3090b:ready 4090:73G 3090:ready 5080:ready mac:ready
+   counted  5/7 ready  a6000:ready 5090:28G 3090b:ready 4090:74G 3090:ready 5080:ready mac:ready
+   counted  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:75G 3090:ready 5080:ready mac:ready
+   counted  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:75G 3090:ready 5080:ready mac:ready
+   counted  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:76G 3090:ready 5080:ready mac:ready
+   counted  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:77G 3090:ready 5080:ready mac:ready
+   counted  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:77G 3090:ready 5080:ready mac:ready
+   counted  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:77G 3090:ready 5080:ready mac:ready
+   counted  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:78G 3090:ready 5080:ready mac:ready
+   counted  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:78G 3090:ready 5080:ready mac:ready
+   counted  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:80G 3090:ready 5080:ready mac:ready
+   counted  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:79G 3090:ready 5080:ready mac:ready
+   counted  6/7 ready  a6000:ready 5090:ready 3090b:ready 4090:79G 3090:ready 5080:ready mac:ready
+   counted: 7/7 nodes hold their shards
+
+[1m== llama-3.3-70b_k7_counted_s1[0m
+   session bgl3fxgr
+   the ring never formed (64s)
+     a6000   Error: mlxrunner: fetching blocks [59,80) of llama-3.3-70b: catalogue: mlx-community/Llama-3.3-70B-Instruct-bf
+     5090    
+     3090b   
+     4090    
+     3090    
+     5080    
+     mac     
+   not a verdict on the allocation (Error: mlxrunner: fetching blocks [59,80) of llama-3.3-70b: catalogue: mlx-community/Llama-3.3-70B-Instruct-bf16@7ced2d99aa416177f4a9b582bb1d7f6f45457e44 needs 35.9 GB more and the store at /root/sweep/blobs has 14.7 GB free (keeping 1 GB spare)); not recorded, so it is tried again
+   trying llama-3.3-70b_k7_counted_s1 again (1 of 1)
+
+[1m== llama-3.3-70b_k7_counted_s1[0m
+   session fmowzrjg
+   formed in 181s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.5 tok/s
+     run 1: 0.5 tok/s
+     run 2: 0.8 tok/s
+     run 3: 0.8 tok/s
+     run 4: 0.7 tok/s
+     run 5: 0.7 tok/s
+     load 1 : 0.72 aggregate tok/s from 1 client(s), ttft 4382ms
+     load 4 : 1.23 aggregate tok/s from 4 client(s), ttft 43302ms
+   head was a6000
+   ttft 158402ms median of 4 (152262-803096ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_counted_s1.json
+   llama-3.3-70b_k7_counted: 4 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   43 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             86 GB free
+   5090    cf1e00ba6a43             45 GB free
+   3090b   d17fafd97fe0             486 GB free
+   4090    6563242db76a             45 GB free
+   3090    cdbcc21c0ffa             54 GB free
+   5080    0ad9a4deac98             49 GB free
+   mac     UML-Q4H4RL262G           115 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: counted
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch counted: skipped, its shards were placed by an earlier start
+
+[1m== llama-3.3-70b_k7_counted_s2[0m
+   session sl4etddy
+   formed in 493s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.4 tok/s
+     run 1: 0.7 tok/s
+     run 2: 0.6 tok/s
+     run 3: 0.7 tok/s
+     run 4: 0.6 tok/s
+     run 5: 0.6 tok/s
+     load 1 : 0.57 aggregate tok/s from 1 client(s), ttft 7682ms
+     load 4 : 1.27 aggregate tok/s from 4 client(s), ttft 50978ms
+   head was a6000
+   ttft 958908ms median of 1 (958908-958908ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_counted_s2.json
+   llama-3.3-70b_k7_counted: 3 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   45 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             50 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             486 GB free
+   4090    6563242db76a             45 GB free
+   3090    cdbcc21c0ffa             54 GB free
+   5080    0ad9a4deac98             49 GB free
+   mac     UML-Q4H4RL262G           115 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: counted
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch counted: skipped, its shards were placed by an earlier start
+
+[1m== llama-3.3-70b_k7_counted_s3[0m
+   session kwhmdwwc
+   formed in 510s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.4 tok/s
+     run 1: 0.8 tok/s
+     run 2: 0.8 tok/s
+     run 3: 0.8 tok/s
+     run 4: 0.9 tok/s
+     run 5: 0.7 tok/s
+     load 1 : 0.83 aggregate tok/s from 1 client(s), ttft 7669ms
+     load 4 : 3.05 aggregate tok/s from 4 client(s), ttft 22216ms
+   head was a6000
+   ttft 684777ms median of 1 (684777-684777ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_counted_s3.json
+   llama-3.3-70b_k7_counted: 2 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   47 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             51 GB free
+   3090b   d17fafd97fe0             486 GB free
+   4090    6563242db76a             45 GB free
+   3090    cdbcc21c0ffa             54 GB free
+   5080    0ad9a4deac98             49 GB free
+   mac     UML-Q4H4RL262G           115 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: counted
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch counted: skipped, its shards were placed by an earlier start
+
+[1m== llama-3.3-70b_k7_counted_s4[0m
+   session sq4257ky
+   formed in 495s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.6 tok/s
+     run 1: 0.7 tok/s
+     run 2: 0.8 tok/s
+     run 3: 0.5 tok/s
+     run 4: 0.4 tok/s
+     run 5: 0.8 tok/s
+     load 1 : 0.87 aggregate tok/s from 1 client(s), ttft 7476ms
+     load 4 : 1.89 aggregate tok/s from 4 client(s), ttft 50610ms
+   head was a6000
+   ttft 762861ms median of 1 (762861-762861ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_counted_s4.json
+   llama-3.3-70b_k7_counted: 1 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+   49 cells in /Users/user/kafila-tierb2-results/kafila
+
+[1m== fleet[0m
+   a6000   86cee111c03f             48 GB free
+   5090    cf1e00ba6a43             78 GB free
+   3090b   d17fafd97fe0             486 GB free
+   4090    6563242db76a             45 GB free
+   3090    cdbcc21c0ffa             54 GB free
+   5080    0ad9a4deac98             49 GB free
+   mac     UML-Q4H4RL262G           115 GB free
+   models:      llama-3.3-70b
+   members:     7 (the whole testbed)
+   allocations: counted
+   sessions:    5 per cell, 5 prompts each
+   temperature: 0
+   drafter:     auto
+   llama-3.3-70b: the prompt through unsloth/Llama-3.3-70B-Instruct's chat template
+
+[1m== prefetch llama-3.3-70b[0m
+   prefetch counted: skipped, its shards were placed by an earlier start
+
+[1m== llama-3.3-70b_k7_counted_s5[0m
+   session xtejjopp
+   formed in 508s
+   requests go to a6000, the ring's head, on port 9300
+     warm: 64 tokens, 0.4 tok/s
+     run 1: 0.4 tok/s
+     run 2: 0.4 tok/s
+     run 3: 0.6 tok/s
+     run 4: 0.4 tok/s
+     run 5: 0.3 tok/s
+     load 1 : 0.41 aggregate tok/s from 1 client(s), ttft 6151ms
+     load 4 : 0.69 aggregate tok/s from 4 client(s), ttft 145216ms
+   head was a6000
+   ttft 388970ms median of 4 (371465-1315647ms), 113 prefill chunk(s)
+   wrote /Users/user/kafila-tierb2-results/kafila/llama-3.3-70b_k7_counted_s5.json
+   llama-3.3-70b_k7_counted: 5/5 sessions, 0.73 tok/s (range 0.37-0.81, 60% of median)  [division differed between sessions]
+
+[1m== done[0m
+   52 cells in /Users/user/kafila-tierb2-results/kafila
+
+interrupted

@@ -1,0 +1,5 @@
+time=2026-09-07T17:48:54.022Z level=INFO source=sessionnode.go:467 msg="device measured" bandwidth_gbps=640.4773264080728 dispatch_us=25.861422851562498 compute_gflops=11546.090642962277
+time=2026-09-07T17:48:57.106Z level=INFO source=sessionnode.go:179 msg="network measured" class=restrictive mapping=port-dependent filtering=port-restricted udp_blocked=false
+
+  joined session for qwen3-32b, waiting for the host to assign blocks
+

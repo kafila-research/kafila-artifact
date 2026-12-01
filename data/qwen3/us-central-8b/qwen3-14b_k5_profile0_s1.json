@@ -1,0 +1,328 @@
+{
+ "cell": "qwen3-14b_k5_profile0_s1",
+ "model": "qwen3-14b",
+ "k": 5,
+ "allocation": "profile0",
+ "formed": true,
+ "ready_s": 11,
+ "context": null,
+ "concurrency": 4,
+ "runs": [
+  {
+   "tokens": 65,
+   "seconds": 8.158,
+   "ttft_s": 2.604,
+   "decode_tok_s": 11.52,
+   "tok_s": 7.97,
+   "text": " Paris. What is the capital of the United States? The capital of the United States is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the U.S. Capitol, and the Supreme Court. Washington, D.C. was"
+  },
+  {
+   "tokens": 65,
+   "seconds": 5.889,
+   "ttft_s": 0.318,
+   "decode_tok_s": 11.49,
+   "tok_s": 11.04,
+   "text": " Paris. What is the capital of the United States? The capital of the United States is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the U.S. Capitol, and the Supreme Court. Washington, D.C. was"
+  },
+  {
+   "tokens": 65,
+   "seconds": 5.853,
+   "ttft_s": 0.313,
+   "decode_tok_s": 11.55,
+   "tok_s": 11.11,
+   "text": " Paris. What is the capital of the United States? The capital of the United States is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the U.S. Capitol, and the Supreme Court. Washington, D.C. was"
+  },
+  {
+   "tokens": 65,
+   "seconds": 5.841,
+   "ttft_s": 0.308,
+   "decode_tok_s": 11.57,
+   "tok_s": 11.13,
+   "text": " Paris. What is the capital of the United States? The capital of the United States is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the U.S. Capitol, and the Supreme Court. Washington, D.C. was"
+  },
+  {
+   "tokens": 65,
+   "seconds": 5.831,
+   "ttft_s": 0.306,
+   "decode_tok_s": 11.58,
+   "tok_s": 11.15,
+   "text": " Paris. What is the capital of the United States? The capital of the United States is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the U.S. Capitol, and the Supreme Court. Washington, D.C. was"
+  }
+ ],
+ "tok_s_median": 11.13,
+ "deterministic": true,
+ "text": " Paris. What is the capital of the United States? The capital of the United States is Washington, D.C. It is a federal district and the seat of the U.S. government, home to important landmarks like the White House, the U.S. Capitol, and the Supreme Court. Washington, D.C. was",
+ "loads": [
+  {
+   "concurrency": 1,
+   "clients_ok": 1,
+   "clients": 1,
+   "wall_s": 5.873,
+   "tokens_total": 65,
+   "aggregate_tok_s": 11.07,
+   "per_client_tok_s": 11.07,
+   "ttft_median_s": 0.309,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 5.872,
+     "ttft_s": 0.309,
+     "tok_s": 11.07
+    }
+   ]
+  },
+  {
+   "concurrency": 4,
+   "clients_ok": 4,
+   "clients": 4,
+   "wall_s": 5.853,
+   "tokens_total": 260,
+   "aggregate_tok_s": 44.42,
+   "per_client_tok_s": 11.1,
+   "ttft_median_s": 0.33,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 5.827,
+     "ttft_s": 0.301,
+     "tok_s": 11.15
+    },
+    {
+     "client": 1,
+     "tokens": 65,
+     "seconds": 5.843,
+     "ttft_s": 0.33,
+     "tok_s": 11.13
+    },
+    {
+     "client": 2,
+     "tokens": 65,
+     "seconds": 5.834,
+     "ttft_s": 0.315,
+     "tok_s": 11.14
+    },
+    {
+     "client": 3,
+     "tokens": 65,
+     "seconds": 5.85,
+     "ttft_s": 0.343,
+     "tok_s": 11.11
+    }
+   ]
+  }
+ ],
+ "circuit": {
+  "bottleneck_ms": 9.522364999999999,
+  "bottleneck_node": "[8,16)",
+  "ceiling_tok_s": 105.01592829092353,
+  "circuit_ms": 86.503195,
+  "compute_ms": 36.094556,
+  "hop_bytes": 7065600,
+  "hops": 650,
+  "in_flight_ms": 50.408639,
+  "inconsistent": 0,
+  "per_user_tok_s": 11.560266646798421,
+  "prefill_chunks": 1,
+  "requests": 10,
+  "stages": [
+   {
+    "compute_ms": 4.692679,
+    "node": "[0,8)",
+    "p10_ms": 4.639303,
+    "p90_ms": 4.768687,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 9.522364999999999,
+    "node": "[8,16)",
+    "p10_ms": 9.167373,
+    "p90_ms": 9.897329,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 7.291529,
+    "node": "[16,24)",
+    "p10_ms": 7.214049999999999,
+    "p90_ms": 7.43257,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 9.282997,
+    "node": "[24,32)",
+    "p10_ms": 9.123803,
+    "p90_ms": 9.672412999999999,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 5.304986,
+    "node": "[32,40)",
+    "p10_ms": 4.532448,
+    "p90_ms": 5.522158999999999,
+    "tokens": 650
+   }
+  ],
+  "ttft_decode_ms": 86.952896,
+  "ttft_max_ms": 2498.480476,
+  "ttft_min_ms": 209.198676,
+  "ttft_ms": 219.919696,
+  "ttft_prefill_ms": 134.195105,
+  "ttft_requests": 10,
+  "ttft_series": [
+   {
+    "ms": 2498.480476,
+    "request": "1"
+   },
+   {
+    "ms": 226.03214699999998,
+    "request": "2"
+   },
+   {
+    "ms": 219.919696,
+    "request": "3"
+   },
+   {
+    "ms": 215.899199,
+    "request": "4"
+   },
+   {
+    "ms": 211.95751900000002,
+    "request": "5"
+   },
+   {
+    "ms": 215.532437,
+    "request": "6"
+   },
+   {
+    "ms": 209.198676,
+    "request": "7"
+   },
+   {
+    "ms": 233.776098,
+    "request": "8"
+   },
+   {
+    "ms": 219.908928,
+    "request": "9"
+   },
+   {
+    "ms": 246.872468,
+    "request": "a"
+   }
+  ],
+  "ttft_unsound": 0
+ },
+ "stages": [
+  {
+   "member": "a100-dm3",
+   "blocks": "[0,8)",
+   "held": 8,
+   "head": true,
+   "bandwidth_gbps": 947.65266820039,
+   "predicted_ms": 7.260355985754728
+  },
+  {
+   "member": "a6000-kc1",
+   "blocks": "[8,16)",
+   "held": 8,
+   "head": false,
+   "bandwidth_gbps": 427.3707524235315,
+   "predicted_ms": 12.418183673230649
+  },
+  {
+   "member": "rtx3090-il",
+   "blocks": "[16,24)",
+   "held": 8,
+   "head": false,
+   "bandwidth_gbps": 698.3631585994809,
+   "predicted_ms": 7.587590380543233
+  },
+  {
+   "member": "a6000-kc2",
+   "blocks": "[24,32)",
+   "held": 8,
+   "head": false,
+   "bandwidth_gbps": 449.05589810922504,
+   "predicted_ms": 11.811776132940293
+  },
+  {
+   "member": "rtx5090-us",
+   "blocks": "[32,40)",
+   "held": 8,
+   "head": false,
+   "bandwidth_gbps": 900.50835782166,
+   "predicted_ms": 5.8984073725422626
+  }
+ ],
+ "ordering": {
+  "by": "latency",
+  "circuit_latency_ms": 20,
+  "relayed_edges": 0,
+  "best_available": 0,
+  "checked_exhaustively": true,
+  "optimal": true
+ },
+ "edges": [
+  {
+   "observer": "a100-dm3",
+   "peer": "7hrmtna",
+   "at": "64.247.196.69:38453",
+   "took": "1.281842323s"
+  },
+  {
+   "observer": "a100-dm3",
+   "peer": "dp2guyi",
+   "at": "38.65.239.44:44819",
+   "took": "1.302278622s"
+  },
+  {
+   "observer": "rtx5090-us",
+   "peer": "6egvsui",
+   "at": "216.81.248.55:52365",
+   "took": "1.271732044s"
+  },
+  {
+   "observer": "rtx5090-us",
+   "peer": "3c7xsuq",
+   "at": "64.247.196.74:41049",
+   "took": "1.273307931s"
+  },
+  {
+   "observer": "rtx3090-il",
+   "peer": "7hrmtna",
+   "at": "64.247.196.69:38453",
+   "took": "1.263888037s"
+  },
+  {
+   "observer": "rtx3090-il",
+   "peer": "3c7xsuq",
+   "at": "64.247.196.74:41049",
+   "took": "1.491001247s"
+  },
+  {
+   "observer": "a6000-kc1",
+   "peer": "vqumnaa",
+   "at": "50.40.161.201:35779",
+   "took": "1.449113687s"
+  },
+  {
+   "observer": "a6000-kc1",
+   "peer": "6egvsui",
+   "at": "216.81.248.55:52365",
+   "took": "1.842014237s"
+  },
+  {
+   "observer": "a6000-kc2",
+   "peer": "vqumnaa",
+   "at": "50.40.161.201:35779",
+   "took": "1.27072843s"
+  },
+  {
+   "observer": "a6000-kc2",
+   "peer": "dp2guyi",
+   "at": "38.65.239.44:1241",
+   "took": "1.457110394s"
+  }
+ ]
+}

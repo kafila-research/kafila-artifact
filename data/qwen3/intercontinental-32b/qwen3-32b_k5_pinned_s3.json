@@ -1,0 +1,9 @@
+{
+ "cell": "qwen3-32b_k5_pinned_s3",
+ "model": "qwen3-32b",
+ "k": 5,
+ "allocation": "pinned",
+ "formed": false,
+ "ready_s": 15,
+ "why": "Error: session: rtx5090-arad was given 26 blocks and can hold 25 at this context"
+}

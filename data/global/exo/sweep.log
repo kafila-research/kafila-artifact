@@ -1,0 +1,434 @@
+
+[1m== exo fleet[0m
+   a6000      86cee111c03f at 100.72.69.50
+   5090a      cf1e00ba6a43 at 100.109.171.116
+   3090b      45d6e2691cf0 at 100.89.202.76
+   4090       6563242db76a at 100.124.103.30
+   3090       cdbcc21c0ffa at 100.79.26.114
+   5080       0ad9a4deac98 at 100.79.129.66
+   mac        UML-Q4H4RL262G at 100.110.119.77
+   models: llama-3.3-70b   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_exo_s1[0m
+   topology formed in 22s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+   the warm-up produced nothing; not recorded, so it is tried again
+   trying llama-3.3-70b_k7_exo_s1 again (1 of 3)
+
+[1m== llama-3.3-70b_k7_exo_s1[0m
+   topology formed in 32s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+   the warm-up produced nothing; not recorded, so it is tried again
+   trying llama-3.3-70b_k7_exo_s1 again (2 of 3)
+
+[1m== llama-3.3-70b_k7_exo_s1[0m
+   topology formed in 122s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+
+interrupted
+
+[1m== exo fleet[0m
+   a6000      86cee111c03f at 100.72.69.50
+   5090a      cf1e00ba6a43 at 100.109.171.116
+   3090b      45d6e2691cf0 at 100.89.202.76
+   4090       6563242db76a at 100.124.103.30
+   3090       cdbcc21c0ffa at 100.79.26.114
+   5080       0ad9a4deac98 at 100.79.129.66
+   mac        UML-Q4H4RL262G at 100.110.119.77
+   models: llama-3.3-70b   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_exo_s1[0m
+   topology formed in 17s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+   3090 failed during the warm-up: KeyError: dtypes.bfloat16
+   trying llama-3.3-70b_k7_exo_s1 again (1 of 3)
+
+[1m== llama-3.3-70b_k7_exo_s1[0m
+   topology formed in 48s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+ssh: connect to host frp.gpu.ai port 10025: Connection refused
+ssh: connect to host frp.gpu.ai port 10025: Connection refused
+   the warm-up produced nothing; not recorded, so it is tried again
+   trying llama-3.3-70b_k7_exo_s1 again (2 of 3)
+
+[1m== llama-3.3-70b_k7_exo_s1[0m
+
+[1m== exo fleet[0m
+   a6000      86cee111c03f at 100.72.69.50
+   5090a      cf1e00ba6a43 at 100.109.171.116
+   3090b      45d6e2691cf0 at 100.89.202.76
+   4090       6563242db76a at 100.124.103.30
+   3090       cdbcc21c0ffa at 100.79.26.114
+   5080       0ad9a4deac98 at 100.79.129.66
+   mac        UML-Q4H4RL262G at 100.110.119.77
+   models: llama-3.3-70b   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_exo_s1[0m
+   topology formed in 22s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+
+interrupted
+
+[1m== exo fleet[0m
+   a6000      86cee111c03f at 100.72.69.50
+   5090a      cf1e00ba6a43 at 100.109.171.116
+   3090b      45d6e2691cf0 at 100.89.202.76
+   4090       6563242db76a at 100.124.103.30
+   3090       cdbcc21c0ffa at 100.79.26.114
+   5080       0ad9a4deac98 at 100.79.129.66
+   mac        UML-Q4H4RL262G at 100.110.119.77
+   models: llama-3.3-70b   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_exo_s1[0m
+   topology formed in 22s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+   warm-up 1 of 4: exo lost a tensor on a hop; asking again of the loaded nodes
+   a6000(6) 5090a(6) mac(6)  no longer saw every machine; not recorded, so it is tried again
+   trying llama-3.3-70b_k7_exo_s1 again (1 of 3)
+
+[1m== llama-3.3-70b_k7_exo_s1[0m
+   topology formed in 28s, on every node
+
+interrupted
+
+[1m== exo fleet[0m
+   a6000      86cee111c03f at 100.72.69.50
+   5090a      cf1e00ba6a43 at 100.109.171.116
+   3090b      45d6e2691cf0 at 100.89.202.76
+   4090       6563242db76a at 100.124.103.30
+   3090       cdbcc21c0ffa at 100.79.26.114
+   5080       0ad9a4deac98 at 100.79.129.66
+   mac        UML-Q4H4RL262G at 100.110.119.77
+   models: llama-3.3-70b   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_exo_s1[0m
+   topology formed in 20s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+   warm-up 1 of 4: exo lost a tensor on a hop; asking again of the loaded nodes
+   5080 failed during the warm-up: TimeoutError
+   trying llama-3.3-70b_k7_exo_s1 again (1 of 3)
+
+[1m== llama-3.3-70b_k7_exo_s1[0m
+   topology formed in 32s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+   after seeding, a6000(6) 5090a(6) 4090(6) 3090(6) 5080(6) mac(6)  no longer saw every machine; not recorded, so it is tried again
+   trying llama-3.3-70b_k7_exo_s1 again (2 of 3)
+
+[1m== llama-3.3-70b_k7_exo_s1[0m
+   topology formed in 16s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+
+interrupted
+
+[1m== exo fleet[0m
+   a6000      86cee111c03f at 100.72.69.50
+   5090a      cf1e00ba6a43 at 100.109.171.116
+   3090b      d17fafd97fe0 at 100.109.233.106
+   4090       6563242db76a at 100.124.103.30
+   3090       cdbcc21c0ffa at 100.79.26.114
+   5080       0ad9a4deac98 at 100.79.129.66
+   mac        UML-Q4H4RL262G at 100.110.119.77
+   models: llama-3.3-70b   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_exo_s1[0m
+   topology formed in 16s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+   warm: 12 tokens, None
+
+[1m== exo fleet[0m
+   a6000      f9f66240b393 at 100.118.4.64
+   5090a      51d681002baa at 100.125.249.46
+   3090b      335e3b3820e3 at 100.72.100.108
+   4090       d63e0b77027c at 100.124.139.4
+   3090       a9f5b32c5af4 at 100.79.101.10
+   5080       8853d5fdf0c9 at 100.110.62.17
+   mac        UML-Q4H4RL262G at 100.110.119.77
+   models: llama-3.3-70b   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   llama-3.3-70b_k7_exo: 4 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+
+[1m== exo fleet[0m
+   a6000      f9f66240b393 at 100.118.4.64
+   5090a      51d681002baa at 100.125.249.46
+   3090b      335e3b3820e3 at 100.72.100.108
+   4090       d63e0b77027c at 100.124.139.4
+   3090       a9f5b32c5af4 at 100.79.101.10
+   5080       8853d5fdf0c9 at 100.110.62.17
+   mac        UML-Q4H4RL262G at 100.110.119.77
+   models: llama-3.3-70b   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_exo_s2[0m
+   topology formed in 34s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+   warm: 12 tokens, None
+   run 1 reached the 600s cap at 2 tokens; measured over that
+     run 1: 0.0 tok/s, 2 tokens, None
+   load 1 try 1: a client stopped short of 64 tokens (exo lost a tensor); not measured, asked again
+   load 1 try 2: a client stopped short of 64 tokens (exo lost a tensor); not measured, asked again
+   load 1 try 3: a client stopped short of 64 tokens (exo lost a tensor); not measured, asked again
+   load 1 did not complete in 3 tries; not recorded, so the session is tried again
+   trying llama-3.3-70b_k7_exo_s2 again (1 of 3)
+
+[1m== llama-3.3-70b_k7_exo_s2[0m
+   topology formed in 16s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+
+interrupted
+
+[1m== exo fleet[0m
+   a6000      f9f66240b393 at 100.118.4.64
+   5090a      51d681002baa at 100.125.249.46
+   3090b      335e3b3820e3 at 100.72.100.108
+   4090       d63e0b77027c at 100.124.139.4
+   3090       a9f5b32c5af4 at 100.79.101.10
+   5080       8853d5fdf0c9 at 100.110.62.17
+   mac        UML-Q4H4RL262G at 100.110.119.77
+   models: llama-3.3-70b   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+   llama-3.3-70b_k7_exo: 4 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+
+[1m== exo fleet[0m
+   a6000      f9f66240b393 at 100.118.4.64
+   5090a      51d681002baa at 100.125.249.46
+   3090b      335e3b3820e3 at 100.72.100.108
+   4090       d63e0b77027c at 100.124.139.4
+   3090       a9f5b32c5af4 at 100.79.101.10
+   5080       8853d5fdf0c9 at 100.110.62.17
+   mac        UML-Q4H4RL262G at 100.110.119.77
+   models: llama-3.3-70b   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_exo_s2[0m
+   topology formed in 22s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+   warm: 16 tokens, None
+   run 1 reached the 600s cap at 5 tokens; measured over that
+     run 1: 0.0 tok/s, 5 tokens, None
+   load 1 reached the 600s cap; measured over what each client produced
+   load 1: 0.01 aggregate tok/s from 1 client(s), ttft 105971ms
+   load 4 reached the 600s cap; measured over what each client produced
+   load 4: 0.01 aggregate tok/s from 4 client(s), ttft 302794ms
+   WARNING: 1 run(s) ended before 64 tokens
+   wrote /Users/user/kafila-tierb2-results/exo/llama-3.3-70b_k7_exo_s2.json
+   pipeline util 15%, bottleneck 48099.3ms (mac [65,73)), compute 49423.9ms of a 100000.0ms token over 7 stages
+   llama-3.3-70b_k7_exo: 3 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+
+[1m== exo fleet[0m
+   a6000      f9f66240b393 at 100.118.4.64
+   5090a      51d681002baa at 100.125.249.46
+   3090b      335e3b3820e3 at 100.72.100.108
+   4090       d63e0b77027c at 100.124.139.4
+   3090       a9f5b32c5af4 at 100.79.101.10
+   5080       8853d5fdf0c9 at 100.110.62.17
+   mac        UML-Q4H4RL262G at 100.110.119.77
+   models: llama-3.3-70b   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_exo_s3[0m
+   topology formed in 20s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+   warm: 11 tokens, None
+   run 1 reached the 600s cap at 8 tokens; measured over that
+     run 1: 0.0 tok/s, 8 tokens, None
+   load 1 reached the 600s cap; measured over what each client produced
+   load 1: 0.01 aggregate tok/s from 1 client(s), ttft 145782ms
+   load 4 try 1: a client stopped short of 64 tokens (exo lost a tensor); not measured, asked again
+   load 4 did not complete in 3 tries; not recorded, so the session is tried again
+   trying llama-3.3-70b_k7_exo_s3 again (1 of 3)
+
+[1m== llama-3.3-70b_k7_exo_s3[0m
+   topology formed in 28s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+   warm: 15 tokens, None
+   run 1 reached the 600s cap at 6 tokens; measured over that
+     run 1: 0.0 tok/s, 6 tokens, None
+   load 1 reached the 600s cap; measured over what each client produced
+   load 1: 0.01 aggregate tok/s from 1 client(s), ttft 157983ms
+   load 4 reached the 600s cap; measured over what each client produced
+   load 4: 0.01 aggregate tok/s from 4 client(s), ttft 187458ms
+   WARNING: 1 run(s) ended before 64 tokens
+   wrote /Users/user/kafila-tierb2-results/exo/llama-3.3-70b_k7_exo_s3.json
+   pipeline util 15%, bottleneck 51444.3ms (mac [65,73)), compute 52312.8ms of a 100000.0ms token over 7 stages
+   llama-3.3-70b_k7_exo: 2 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+
+[1m== exo fleet[0m
+   a6000      f9f66240b393 at 100.118.4.64
+   5090a      51d681002baa at 100.125.249.46
+   3090b      335e3b3820e3 at 100.72.100.108
+   4090       d63e0b77027c at 100.124.139.4
+   3090       a9f5b32c5af4 at 100.79.101.10
+   5080       8853d5fdf0c9 at 100.110.62.17
+   mac        UML-Q4H4RL262G at 100.110.119.77
+   models: llama-3.3-70b   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_exo_s4[0m
+   topology formed in 16s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+   warm: 20 tokens, None
+   run 1 reached the 600s cap at 9 tokens; measured over that
+     run 1: 0.0 tok/s, 9 tokens, None
+   load 1 reached the 600s cap; measured over what each client produced
+   load 1: 0.01 aggregate tok/s from 1 client(s), ttft 112567ms
+   load 4 reached the 600s cap; measured over what each client produced
+   load 4: 0.01 aggregate tok/s from 4 client(s), ttft 225869ms
+   WARNING: 1 run(s) ended before 64 tokens
+   wrote /Users/user/kafila-tierb2-results/exo/llama-3.3-70b_k7_exo_s4.json
+   pipeline util 15%, bottleneck 26411.3ms (mac [65,73)), compute 28266.4ms of a 100000.0ms token over 7 stages
+   llama-3.3-70b_k7_exo: 1 of 5 sessions have no result; left unmerged for the next run
+
+[1m== done[0m
+
+[1m== exo fleet[0m
+   a6000      f9f66240b393 at 100.118.4.64
+   5090a      51d681002baa at 100.125.249.46
+   3090b      335e3b3820e3 at 100.72.100.108
+   4090       d63e0b77027c at 100.124.139.4
+   3090       a9f5b32c5af4 at 100.79.101.10
+   5080       8853d5fdf0c9 at 100.110.62.17
+   mac        UML-Q4H4RL262G at 100.110.119.77
+   models: llama-3.3-70b   sessions: 5   loads: 1 4   tokens: 64   temperature: 0
+
+[1m== llama-3.3-70b_k7_exo_s5[0m
+   topology formed in 16s, on every node
+   requests go to a6000, which exo makes the head of the ring
+   a6000: layers 0-19 of 80, cast to fp16
+   5090a: layers 20-33 of 80, cast to fp16
+   3090b: layers 34-43 of 80, cast to fp16
+   3090: layers 44-54 of 80, cast to fp16
+   4090: layers 55-64 of 80, cast to fp16
+   mac: layers 65-72 of 80
+   5080: layers 73-79 of 80, cast to fp16
+   warm: 20 tokens, None
+   run 1 reached the 600s cap at 13 tokens; measured over that
+     run 1: 0.0 tok/s, 13 tokens, None
+   load 1 reached the 600s cap; measured over what each client produced
+   load 1: 0.02 aggregate tok/s from 1 client(s), ttft 126301ms
+   load 4 reached the 600s cap; measured over what each client produced
+   load 4: 0.01 aggregate tok/s from 4 client(s), ttft 228308ms
+   WARNING: 1 run(s) ended before 64 tokens
+   wrote /Users/user/kafila-tierb2-results/exo/llama-3.3-70b_k7_exo_s5.json
+   pipeline util 15%, bottleneck 22220.0ms (mac [65,73)), compute 24053.8ms of a 50000.0ms token over 7 stages
+   llama-3.3-70b_k7_exo: 5/5 sessions, 0.01 tok/s
+
+[1m== done[0m

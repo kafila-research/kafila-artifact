@@ -1,0 +1,9 @@
+{
+ "cell": "qwen3-32b_k5_even",
+ "model": "qwen3-32b",
+ "k": 5,
+ "allocation": "even",
+ "formed": false,
+ "unservable": true,
+ "why": "a100-prg stopped: Error: session: mac was given 13 blocks and can hold 11 at this context"
+}

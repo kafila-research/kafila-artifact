@@ -1,0 +1,10 @@
+# uname
+Linux 0ad9a4deac98 7.0.0-38-generic #38~24.04.4-Ubuntu SMP PREEMPT_DYNAMIC Mon Sep 14 16:37:11 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+# gpu
+NVIDIA GeForce RTX 5080, 16303 MiB, 595.99.02, 12.0
+# exo
+ex-exo e4238f9
+tinygrad patched: PTX version by arch number (8.7 for sm_120+); fp16 constants beyond range render as +-inf
+tinygrad CUDA PTX=1
+Python 3.12.16
+tinygrad 0.10.0

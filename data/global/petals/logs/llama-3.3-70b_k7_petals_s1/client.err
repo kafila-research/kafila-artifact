@@ -1,0 +1,20 @@
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  9.21it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00,  4.58it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00,  4.58it/s]
+Nov 30 04:46:14.097 [INFO] Make sure you follow the Llama terms of use: https://llama.meta.com/llama3/license, https://llama.meta.com/llama2/license
+Nov 30 04:46:14.098 [INFO] Using DHT prefix: Llama-3-3-70B-Instruct-hf
+Downloading shards:   0%|          | 0/3 [00:00<?, ?it/s]Downloading shards:  33%|███▎      | 1/3 [00:16<00:33, 16.66s/it]Downloading shards:  67%|██████▋   | 2/3 [00:46<00:24, 24.28s/it]Downloading shards: 100%|██████████| 3/3 [00:53<00:00, 16.44s/it]Downloading shards: 100%|██████████| 3/3 [00:53<00:00, 17.80s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.03it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  2.10it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.37it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.41it/s]
+/root/petals-env/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:567: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/root/petals-env/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.9` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+Nov 30 04:47:18.061 [INFO] Route found: 0:25 via …1CoiZv => 25:43 via …FMUg5F => 43:56 via …5qMwzU => 56:69 via …ouUehB => 69:80 via …zhg9VJ
+Nov 30 04:52:21.122 [INFO] Route found: 0:25 via …1CoiZv => 25:43 via …FMUg5F => 43:56 via …5qMwzU => 56:69 via …ouUehB => 69:80 via …zhg9VJ
+Nov 30 04:56:51.787 [INFO] Route found: 0:25 via …1CoiZv => 25:43 via …FMUg5F => 43:56 via …5qMwzU => 56:69 via …ouUehB => 69:80 via …zhg9VJ
+Nov 30 05:01:15.449 [INFO] Route found: 0:25 via …1CoiZv => 25:43 via …FMUg5F => 43:56 via …5qMwzU => 56:69 via …ouUehB => 69:80 via …zhg9VJ
+Nov 30 05:05:47.504 [INFO] Route found: 0:25 via …1CoiZv => 25:43 via …FMUg5F => 43:56 via …5qMwzU => 56:69 via …ouUehB => 69:80 via …zhg9VJ
+Nov 30 05:10:31.396 [INFO] Route found: 0:25 via …1CoiZv => 25:43 via …FMUg5F => 43:56 via …5qMwzU => 56:69 via …ouUehB => 69:80 via …zhg9VJ
+Nov 30 05:15:29.202 [INFO] Route found: 0:25 via …1CoiZv => 25:43 via …FMUg5F => 43:56 via …5qMwzU => 56:69 via …ouUehB => 69:80 via …zhg9VJ
+Nov 30 05:20:10.526 [INFO] Route found: 0:25 via …1CoiZv => 25:43 via …FMUg5F => 43:56 via …5qMwzU => 56:69 via …ouUehB => 69:80 via …zhg9VJ
+Nov 30 05:20:10.529 [INFO] Route found: 0:25 via …1CoiZv => 25:43 via …FMUg5F => 43:56 via …5qMwzU => 56:69 via …ouUehB => 69:80 via …zhg9VJ
+Nov 30 05:20:10.533 [INFO] Route found: 0:25 via …1CoiZv => 25:43 via …FMUg5F => 43:56 via …5qMwzU => 56:69 via …ouUehB => 69:80 via …zhg9VJ
+Nov 30 05:20:10.535 [INFO] Route found: 0:25 via …1CoiZv => 25:43 via …FMUg5F => 43:56 via …5qMwzU => 56:69 via …ouUehB => 69:80 via …zhg9VJ

@@ -1,0 +1,328 @@
+{
+ "cell": "qwen3-8b_k5_memory_s4",
+ "model": "qwen3-8b",
+ "k": 5,
+ "allocation": "memory",
+ "formed": true,
+ "ready_s": 40,
+ "context": null,
+ "concurrency": 4,
+ "runs": [
+  {
+   "tokens": 65,
+   "seconds": 29.314,
+   "ttft_s": 3.107,
+   "decode_tok_s": 2.44,
+   "tok_s": 2.22,
+   "text": " Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris"
+  },
+  {
+   "tokens": 65,
+   "seconds": 27.922,
+   "ttft_s": 1.968,
+   "decode_tok_s": 2.47,
+   "tok_s": 2.33,
+   "text": " Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris"
+  },
+  {
+   "tokens": 65,
+   "seconds": 28.544,
+   "ttft_s": 1.968,
+   "decode_tok_s": 2.41,
+   "tok_s": 2.28,
+   "text": " Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris"
+  },
+  {
+   "tokens": 65,
+   "seconds": 27.924,
+   "ttft_s": 1.959,
+   "decode_tok_s": 2.46,
+   "tok_s": 2.33,
+   "text": " Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris"
+  },
+  {
+   "tokens": 65,
+   "seconds": 28.261,
+   "ttft_s": 1.954,
+   "decode_tok_s": 2.43,
+   "tok_s": 2.3,
+   "text": " Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris"
+  }
+ ],
+ "tok_s_median": 2.33,
+ "deterministic": true,
+ "text": " Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris",
+ "loads": [
+  {
+   "concurrency": 1,
+   "clients_ok": 1,
+   "clients": 1,
+   "wall_s": 27.844,
+   "tokens_total": 65,
+   "aggregate_tok_s": 2.33,
+   "per_client_tok_s": 2.33,
+   "ttft_median_s": 1.964,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 27.842,
+     "ttft_s": 1.964,
+     "tok_s": 2.33
+    }
+   ]
+  },
+  {
+   "concurrency": 4,
+   "clients_ok": 4,
+   "clients": 4,
+   "wall_s": 29.235,
+   "tokens_total": 260,
+   "aggregate_tok_s": 8.89,
+   "per_client_tok_s": 2.22,
+   "ttft_median_s": 2.601,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 29.189,
+     "ttft_s": 2.308,
+     "tok_s": 2.23
+    },
+    {
+     "client": 1,
+     "tokens": 65,
+     "seconds": 28.874,
+     "ttft_s": 2.227,
+     "tok_s": 2.25
+    },
+    {
+     "client": 2,
+     "tokens": 65,
+     "seconds": 29.21,
+     "ttft_s": 2.601,
+     "tok_s": 2.23
+    },
+    {
+     "client": 3,
+     "tokens": 65,
+     "seconds": 29.232,
+     "ttft_s": 2.618,
+     "tok_s": 2.22
+    }
+   ]
+  }
+ ],
+ "circuit": {
+  "bottleneck_ms": 15.496167,
+  "bottleneck_node": "[26,30)",
+  "ceiling_tok_s": 64.5320871929168,
+  "circuit_ms": 403.616512,
+  "compute_ms": 32.16413,
+  "hop_bytes": 5652480,
+  "hops": 650,
+  "in_flight_ms": 371.452382,
+  "inconsistent": 0,
+  "per_user_tok_s": 2.4775993307231197,
+  "prefill_chunks": 1,
+  "requests": 10,
+  "stages": [
+   {
+    "compute_ms": 4.829693000000001,
+    "node": "[0,11)",
+    "p10_ms": 4.6961010000000005,
+    "p90_ms": 5.21449,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 4.617739,
+    "node": "[11,17)",
+    "p10_ms": 4.493371000000001,
+    "p90_ms": 4.907537,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 2.918824,
+    "node": "[17,26)",
+    "p10_ms": 2.7793319999999997,
+    "p90_ms": 3.170575,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 15.496167,
+    "node": "[26,30)",
+    "p10_ms": 13.870125,
+    "p90_ms": 17.481958,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 4.301707,
+    "node": "[30,36)",
+    "p10_ms": 3.863327,
+    "p90_ms": 5.027235,
+    "tokens": 650
+   }
+  ],
+  "ttft_decode_ms": 407.566822,
+  "ttft_max_ms": 2674.5568190000004,
+  "ttft_min_ms": 1536.0176119999999,
+  "ttft_ms": 1791.571006,
+  "ttft_prefill_ms": 1180.0075279999999,
+  "ttft_requests": 10,
+  "ttft_series": [
+   {
+    "ms": 2674.5568190000004,
+    "request": "1"
+   },
+   {
+    "ms": 1552.769945,
+    "request": "2"
+   },
+   {
+    "ms": 1555.478602,
+    "request": "3"
+   },
+   {
+    "ms": 1540.9820490000002,
+    "request": "4"
+   },
+   {
+    "ms": 1536.0176119999999,
+    "request": "5"
+   },
+   {
+    "ms": 1549.878672,
+    "request": "6"
+   },
+   {
+    "ms": 1891.961554,
+    "request": "7"
+   },
+   {
+    "ms": 1791.571006,
+    "request": "8"
+   },
+   {
+    "ms": 2168.170744,
+    "request": "9"
+   },
+   {
+    "ms": 2182.755296,
+    "request": "a"
+   }
+  ],
+  "ttft_unsound": 0
+ },
+ "stages": [
+  {
+   "member": "a100-prg",
+   "blocks": "[0,11)",
+   "held": 11,
+   "head": true,
+   "bandwidth_gbps": 872.7999322076193,
+   "predicted_ms": 6.31376208167565
+  },
+  {
+   "member": "rtx3090-tep",
+   "blocks": "[11,17)",
+   "held": 6,
+   "head": false,
+   "bandwidth_gbps": 624.5538862325354,
+   "predicted_ms": 3.7326304326936603
+  },
+  {
+   "member": "rtx5090-arad",
+   "blocks": "[17,26)",
+   "held": 9,
+   "head": false,
+   "bandwidth_gbps": 1384.3314711059297,
+   "predicted_ms": 2.520200215908647
+  },
+  {
+   "member": "mac",
+   "blocks": "[26,30)",
+   "held": 4,
+   "head": false,
+   "bandwidth_gbps": 122.72949725628905,
+   "predicted_ms": 12.71413112172866
+  },
+  {
+   "member": "l40s",
+   "blocks": "[30,36)",
+   "held": 6,
+   "head": false,
+   "bandwidth_gbps": 509.5093068900537,
+   "predicted_ms": 4.5723260802109245
+  }
+ ],
+ "ordering": {
+  "by": "latency",
+  "circuit_latency_ms": 1348,
+  "relayed_edges": 5,
+  "best_available": 5,
+  "checked_exhaustively": true,
+  "optimal": true
+ },
+ "edges": [
+  {
+   "observer": "a100-prg",
+   "peer": "ypecorq",
+   "took": "20.1956233s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "a100-prg",
+   "peer": "53nhzky",
+   "took": "21.117758615s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx3090-tep",
+   "peer": "kcu4o5y",
+   "took": "20.392118616s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx3090-tep",
+   "peer": "3od57va",
+   "took": "20.752414308s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx5090-arad",
+   "peer": "ypecorq",
+   "took": "20.218559948s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx5090-arad",
+   "peer": "dedibma",
+   "took": "21.264277793s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "l40s",
+   "peer": "dedibma",
+   "at": "10.100.236.254:61685",
+   "took": "2.126270755s"
+  },
+  {
+   "observer": "l40s",
+   "peer": "3od57va",
+   "took": "20.784989599s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "mac",
+   "peer": "53nhzky",
+   "at": "172.26.147.110:43968",
+   "took": "2.373210208s"
+  },
+  {
+   "observer": "mac",
+   "peer": "kcu4o5y",
+   "took": "20.794855541s",
+   "reason": "no direct path; relaying"
+  }
+ ]
+}

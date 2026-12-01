@@ -1,0 +1,328 @@
+{
+ "cell": "qwen3-32b_k5_planner_s3",
+ "model": "qwen3-32b",
+ "k": 5,
+ "allocation": "planner",
+ "formed": true,
+ "ready_s": 474,
+ "context": 16384,
+ "concurrency": 4,
+ "runs": [
+  {
+   "tokens": 65,
+   "seconds": 54.786,
+   "ttft_s": 5.497,
+   "decode_tok_s": 1.3,
+   "tok_s": 1.19,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+  },
+  {
+   "tokens": 65,
+   "seconds": 53.129,
+   "ttft_s": 3.854,
+   "decode_tok_s": 1.3,
+   "tok_s": 1.22,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+  },
+  {
+   "tokens": 65,
+   "seconds": 53.28,
+   "ttft_s": 3.873,
+   "decode_tok_s": 1.3,
+   "tok_s": 1.22,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+  },
+  {
+   "tokens": 65,
+   "seconds": 53.107,
+   "ttft_s": 3.868,
+   "decode_tok_s": 1.3,
+   "tok_s": 1.22,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+  },
+  {
+   "tokens": 65,
+   "seconds": 53.144,
+   "ttft_s": 3.853,
+   "decode_tok_s": 1.3,
+   "tok_s": 1.22,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+  }
+ ],
+ "tok_s_median": 1.22,
+ "deterministic": true,
+ "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government",
+ "loads": [
+  {
+   "concurrency": 1,
+   "clients_ok": 1,
+   "clients": 1,
+   "wall_s": 56.397,
+   "tokens_total": 65,
+   "aggregate_tok_s": 1.15,
+   "per_client_tok_s": 1.15,
+   "ttft_median_s": 3.876,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 56.396,
+     "ttft_s": 3.876,
+     "tok_s": 1.15
+    }
+   ]
+  },
+  {
+   "concurrency": 4,
+   "clients_ok": 4,
+   "clients": 4,
+   "wall_s": 53.361,
+   "tokens_total": 260,
+   "aggregate_tok_s": 4.87,
+   "per_client_tok_s": 1.22,
+   "ttft_median_s": 4.142,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 53.075,
+     "ttft_s": 3.893,
+     "tok_s": 1.22
+    },
+    {
+     "client": 1,
+     "tokens": 65,
+     "seconds": 53.339,
+     "ttft_s": 4.142,
+     "tok_s": 1.22
+    },
+    {
+     "client": 2,
+     "tokens": 65,
+     "seconds": 53.359,
+     "ttft_s": 4.185,
+     "tok_s": 1.22
+    },
+    {
+     "client": 3,
+     "tokens": 65,
+     "seconds": 53.138,
+     "ttft_s": 3.908,
+     "tok_s": 1.22
+    }
+   ]
+  }
+ ],
+ "circuit": {
+  "bottleneck_ms": 18.063125,
+  "bottleneck_node": "[27,29)",
+  "ceiling_tok_s": 55.361406179716965,
+  "circuit_ms": 769.221651,
+  "compute_ms": 77.266451,
+  "hop_bytes": 7065600,
+  "hops": 650,
+  "in_flight_ms": 691.9552,
+  "inconsistent": 0,
+  "per_user_tok_s": 1.3000154099926655,
+  "prefill_chunks": 1,
+  "requests": 10,
+  "stages": [
+   {
+    "compute_ms": 12.361649,
+    "node": "[0,15)",
+    "p10_ms": 12.222451000000001,
+    "p90_ms": 12.914821,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 16.107651,
+    "node": "[15,27)",
+    "p10_ms": 15.853201,
+    "p90_ms": 16.529867,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 18.063125,
+    "node": "[27,29)",
+    "p10_ms": 16.466667,
+    "p90_ms": 20.003667,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 14.216614,
+    "node": "[29,39)",
+    "p10_ms": 13.954148,
+    "p90_ms": 14.608844,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 16.517412,
+    "node": "[39,64)",
+    "p10_ms": 16.106011,
+    "p90_ms": 17.088091,
+    "tokens": 650
+   }
+  ],
+  "ttft_decode_ms": 804.956856,
+  "ttft_max_ms": 4691.997451,
+  "ttft_min_ms": 3069.536483,
+  "ttft_ms": 3111.816798,
+  "ttft_prefill_ms": 2293.2964340000003,
+  "ttft_requests": 10,
+  "ttft_series": [
+   {
+    "ms": 4691.997451,
+    "request": "1"
+   },
+   {
+    "ms": 3069.536483,
+    "request": "2"
+   },
+   {
+    "ms": 3086.708375,
+    "request": "3"
+   },
+   {
+    "ms": 3092.5630499999997,
+    "request": "4"
+   },
+   {
+    "ms": 3071.4752070000004,
+    "request": "5"
+   },
+   {
+    "ms": 3089.6318640000004,
+    "request": "6"
+   },
+   {
+    "ms": 3111.816798,
+    "request": "7"
+   },
+   {
+    "ms": 3390.555539,
+    "request": "8"
+   },
+   {
+    "ms": 3350.095692,
+    "request": "9"
+   },
+   {
+    "ms": 3114.565281,
+    "request": "a"
+   }
+  ],
+  "ttft_unsound": 0
+ },
+ "stages": [
+  {
+   "member": "a100-prg",
+   "blocks": "[0,15)",
+   "held": 15,
+   "head": true,
+   "bandwidth_gbps": 842.5856415496171,
+   "predicted_ms": 19.233750903421054
+  },
+  {
+   "member": "rtx3090-tep",
+   "blocks": "[15,27)",
+   "held": 12,
+   "head": false,
+   "bandwidth_gbps": 647.5866821540826,
+   "predicted_ms": 18.09684980037535
+  },
+  {
+   "member": "mac",
+   "blocks": "[27,29)",
+   "held": 2,
+   "head": false,
+   "bandwidth_gbps": 121.07885936023811,
+   "predicted_ms": 16.22280905488372
+  },
+  {
+   "member": "l40s",
+   "blocks": "[29,39)",
+   "held": 10,
+   "head": false,
+   "bandwidth_gbps": 528.0038464051547,
+   "predicted_ms": 18.494753253525374
+  },
+  {
+   "member": "rtx5090-arad",
+   "blocks": "[39,64)",
+   "held": 25,
+   "head": false,
+   "bandwidth_gbps": 1383.0237798380044,
+   "predicted_ms": 17.636997128969494
+  }
+ ],
+ "ordering": {
+  "by": "latency",
+  "circuit_latency_ms": 1392,
+  "relayed_edges": 5,
+  "best_available": 5,
+  "checked_exhaustively": true,
+  "optimal": true
+ },
+ "edges": [
+  {
+   "observer": "a100-prg",
+   "peer": "toqu2ii",
+   "took": "20.202188331s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "a100-prg",
+   "peer": "3rf2ofi",
+   "took": "37.424112059s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx3090-tep",
+   "peer": "gfg5g5i",
+   "took": "20.932398061s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx3090-tep",
+   "peer": "3qlmohq",
+   "took": "0s",
+   "reason": "no coordination stream: rendezvous: no reply: read tcp 172.17.0.2:60738->34.185.157.10:443: i/o timeout"
+  },
+  {
+   "observer": "rtx5090-arad",
+   "peer": "gfg5g5i",
+   "took": "20.222071934s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "rtx5090-arad",
+   "peer": "xc43kja",
+   "took": "0s",
+   "reason": "no coordination stream: session: the peer did not open a punch stream within the window"
+  },
+  {
+   "observer": "l40s",
+   "peer": "3qlmohq",
+   "took": "777.449264ms",
+   "reason": "direct: exchange candidates: read theirs: EOF"
+  },
+  {
+   "observer": "l40s",
+   "peer": "3rf2ofi",
+   "took": "0s",
+   "reason": "no coordination stream: rendezvous: no reply: read tcp 172.26.147.110:59842->34.185.157.10:443: i/o timeout"
+  },
+  {
+   "observer": "mac",
+   "peer": "toqu2ii",
+   "took": "781.398917ms",
+   "reason": "direct: exchange candidates: read theirs: EOF"
+  },
+  {
+   "observer": "mac",
+   "peer": "xc43kja",
+   "took": "0s",
+   "reason": "no coordination stream: rendezvous: no reply: read tcp 10.100.236.254:61048->34.185.157.10:443: i/o timeout"
+  }
+ ]
+}

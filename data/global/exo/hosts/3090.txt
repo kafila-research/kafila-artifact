@@ -1,0 +1,10 @@
+# uname
+Linux cdbcc21c0ffa 6.8.0-149-generic #149~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 28 20:58:45 UTC  x86_64 x86_64 x86_64 GNU/Linux
+# gpu
+NVIDIA GeForce RTX 3090, 24576 MiB, 595.99.02, 8.6
+# exo
+ex-exo e4238f9
+tinygrad patched: PTX version by arch number (8.7 for sm_120+); fp16 constants beyond range render as +-inf
+tinygrad CUDA PTX=1
+Python 3.12.16
+tinygrad 0.10.0

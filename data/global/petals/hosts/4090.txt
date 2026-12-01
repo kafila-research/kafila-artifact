@@ -1,0 +1,6 @@
+# uname
+Linux 6563242db76a 6.8.0-138-generic #138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC  x86_64 x86_64 x86_64 GNU/Linux
+# gpu
+NVIDIA GeForce RTX 4090, 24564 MiB, 595.84, 8.9
+# petals
+petals 2.3.0.dev2 torch 2.7.1+cu128 transformers 4.43.1 hivemind 1.2.0.dev0

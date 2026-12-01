@@ -1,0 +1,2113 @@
+{
+ "cell": "qwen3-32b_k5_memory",
+ "model": "qwen3-32b",
+ "k": 5,
+ "allocation": "memory",
+ "formed": true,
+ "ready_s": 29,
+ "context": 16384,
+ "concurrency": 4,
+ "runs": [
+  {
+   "tokens": 65,
+   "seconds": 9.717,
+   "ttft_s": 2.796,
+   "decode_tok_s": 9.25,
+   "tok_s": 6.69,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+  },
+  {
+   "tokens": 65,
+   "seconds": 7.317,
+   "ttft_s": 0.383,
+   "decode_tok_s": 9.23,
+   "tok_s": 8.88,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+  },
+  {
+   "tokens": 65,
+   "seconds": 7.274,
+   "ttft_s": 0.376,
+   "decode_tok_s": 9.28,
+   "tok_s": 8.94,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+  },
+  {
+   "tokens": 65,
+   "seconds": 7.319,
+   "ttft_s": 0.371,
+   "decode_tok_s": 9.21,
+   "tok_s": 8.88,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+  },
+  {
+   "tokens": 65,
+   "seconds": 7.3,
+   "ttft_s": 0.367,
+   "decode_tok_s": 9.23,
+   "tok_s": 8.9,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+  }
+ ],
+ "tok_s_median": 8.9,
+ "deterministic": true,
+ "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government",
+ "loads": [
+  {
+   "concurrency": 1,
+   "clients_ok": 1,
+   "clients": 1,
+   "wall_s": 7.3,
+   "tokens_total": 65,
+   "aggregate_tok_s": 8.9,
+   "per_client_tok_s": 8.9,
+   "ttft_median_s": 0.369,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 7.299,
+     "ttft_s": 0.369,
+     "tok_s": 8.91
+    }
+   ]
+  },
+  {
+   "concurrency": 4,
+   "clients_ok": 4,
+   "clients": 4,
+   "wall_s": 7.24,
+   "tokens_total": 260,
+   "aggregate_tok_s": 35.86,
+   "per_client_tok_s": 8.98,
+   "ttft_median_s": 0.417,
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 65,
+     "seconds": 7.203,
+     "ttft_s": 0.373,
+     "tok_s": 9.02
+    },
+    {
+     "client": 1,
+     "tokens": 65,
+     "seconds": 7.238,
+     "ttft_s": 0.44,
+     "tok_s": 8.98
+    },
+    {
+     "client": 2,
+     "tokens": 65,
+     "seconds": 7.201,
+     "ttft_s": 0.393,
+     "tok_s": 9.03
+    },
+    {
+     "client": 3,
+     "tokens": 65,
+     "seconds": 7.214,
+     "ttft_s": 0.417,
+     "tok_s": 9.01
+    }
+   ]
+  }
+ ],
+ "circuit": {
+  "bottleneck_ms": 21.232002,
+  "bottleneck_node": "[42,55)",
+  "ceiling_tok_s": 47.09871447826729,
+  "circuit_ms": 108.209627,
+  "compute_ms": 73.096174,
+  "hop_bytes": 7065600,
+  "hops": 650,
+  "in_flight_ms": 35.248003,
+  "inconsistent": 0,
+  "per_user_tok_s": 9.241321938943566,
+  "prefill_chunks": 1,
+  "requests": 10,
+  "stages": [
+   {
+    "compute_ms": 14.827735,
+    "node": "[0,22)",
+    "p10_ms": 14.126926,
+    "p90_ms": 15.172903999999999,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 8.965306,
+    "node": "[22,29)",
+    "p10_ms": 8.925356,
+    "p90_ms": 9.050786,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 20.428528,
+    "node": "[29,42)",
+    "p10_ms": 20.280817,
+    "p90_ms": 21.061682,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 21.232002,
+    "node": "[42,55)",
+    "p10_ms": 20.431876000000003,
+    "p90_ms": 21.831466000000002,
+    "tokens": 650
+   },
+   {
+    "compute_ms": 7.508052999999999,
+    "node": "[55,64)",
+    "p10_ms": 7.3050500000000005,
+    "p90_ms": 7.628644,
+    "tokens": 650
+   }
+  ],
+  "ttft_decode_ms": 109.275497,
+  "ttft_max_ms": 2662.531449,
+  "ttft_min_ms": 252.968095,
+  "ttft_ms": 261.355152,
+  "ttft_prefill_ms": 154.29200400000002,
+  "ttft_requests": 10,
+  "ttft_series": [
+   {
+    "ms": 2662.531449,
+    "request": "1"
+   },
+   {
+    "ms": 265.48319,
+    "request": "2"
+   },
+   {
+    "ms": 259.70092,
+    "request": "3"
+   },
+   {
+    "ms": 255.935973,
+    "request": "4"
+   },
+   {
+    "ms": 252.968095,
+    "request": "5"
+   },
+   {
+    "ms": 253.308917,
+    "request": "6"
+   },
+   {
+    "ms": 256.80890899999997,
+    "request": "7"
+   },
+   {
+    "ms": 308.125476,
+    "request": "8"
+   },
+   {
+    "ms": 260.628593,
+    "request": "9"
+   },
+   {
+    "ms": 283.329572,
+    "request": "a"
+   }
+  ],
+  "ttft_unsound": 0
+ },
+ "stages": [
+  {
+   "member": "a100-dm3",
+   "blocks": "[0,22)",
+   "held": 22,
+   "head": true,
+   "bandwidth_gbps": 921.2837572361277,
+   "predicted_ms": 25.01744850666535
+  },
+  {
+   "member": "rtx3090-il",
+   "blocks": "[22,29)",
+   "held": 7,
+   "head": false,
+   "bandwidth_gbps": 701.4141721363507,
+   "predicted_ms": 9.752892440612673
+  },
+  {
+   "member": "a6000-kc2",
+   "blocks": "[29,42)",
+   "held": 13,
+   "head": false,
+   "bandwidth_gbps": 427.5626393120062,
+   "predicted_ms": 29.69151752934888
+  },
+  {
+   "member": "a6000-kc1",
+   "blocks": "[42,55)",
+   "held": 13,
+   "head": false,
+   "bandwidth_gbps": 423.3738597944401,
+   "predicted_ms": 29.98031346727542
+  },
+  {
+   "member": "rtx5090-us",
+   "blocks": "[55,64)",
+   "held": 9,
+   "head": false,
+   "bandwidth_gbps": 936.8937247806555,
+   "predicted_ms": 9.391797227124938
+  }
+ ],
+ "ordering": {
+  "by": "latency",
+  "circuit_latency_ms": 14,
+  "relayed_edges": 0,
+  "best_available": 0,
+  "checked_exhaustively": true,
+  "optimal": true
+ },
+ "edges": [
+  {
+   "observer": "a100-dm3",
+   "peer": "jtt2c2q",
+   "at": "50.40.161.201:60218",
+   "took": "1.265800064s"
+  },
+  {
+   "observer": "a100-dm3",
+   "peer": "knto2uy",
+   "at": "38.65.239.44:20586",
+   "took": "1.300645764s"
+  },
+  {
+   "observer": "rtx5090-us",
+   "peer": "pocus5a",
+   "at": "216.81.248.55:47884",
+   "took": "1.272751769s"
+  },
+  {
+   "observer": "rtx5090-us",
+   "peer": "5jrxyoy",
+   "at": "64.247.196.69:33589",
+   "took": "1.274308946s"
+  },
+  {
+   "observer": "rtx3090-il",
+   "peer": "jxyspca",
+   "at": "64.247.196.74:37713",
+   "took": "1.479122496s"
+  },
+  {
+   "observer": "rtx3090-il",
+   "peer": "pocus5a",
+   "at": "216.81.248.55:47884",
+   "took": "1.852431522s"
+  },
+  {
+   "observer": "a6000-kc1",
+   "peer": "jxyspca",
+   "at": "64.247.196.74:37713",
+   "took": "1.303670453s"
+  },
+  {
+   "observer": "a6000-kc1",
+   "peer": "knto2uy",
+   "at": "38.65.239.44:38997",
+   "took": "1.467147316s"
+  },
+  {
+   "observer": "a6000-kc2",
+   "peer": "jtt2c2q",
+   "at": "50.40.161.201:60218",
+   "took": "1.280294963s"
+  },
+  {
+   "observer": "a6000-kc2",
+   "peer": "5jrxyoy",
+   "at": "64.247.196.69:33589",
+   "took": "1.521000805s"
+  }
+ ],
+ "sessions_formed": 5,
+ "sessions_attempted": 5,
+ "representative_session": 4,
+ "stable_across_sessions": {
+  "division": false,
+  "relayed_edges": true,
+  "divisions_seen": 2
+ },
+ "spread": {
+  "tok_s_median": {
+   "n": 5,
+   "min": 6.36,
+   "max": 9.01,
+   "median": 8.9,
+   "rel_range": 0.297752808988764,
+   "stdev": 1.1197901589137136
+  },
+  "ready_s": {
+   "n": 5,
+   "min": 20,
+   "max": 97,
+   "median": 29,
+   "rel_range": 2.6551724137931036,
+   "stdev": 32.660373543485385
+  },
+  "circuit.bottleneck_ms": {
+   "n": 5,
+   "min": 20.864036,
+   "max": 21.309531,
+   "median": 21.232002,
+   "rel_range": 0.020982241806495733,
+   "stdev": 0.1933511190769285
+  },
+  "circuit.compute_ms": {
+   "n": 5,
+   "min": 72.961624,
+   "max": 73.73848,
+   "median": 73.096174,
+   "rel_range": 0.010627861315969767,
+   "stdev": 0.31256946115063494
+  },
+  "circuit.in_flight_ms": {
+   "n": 5,
+   "min": 33.930769,
+   "max": 77.460831,
+   "median": 35.248003,
+   "rel_range": 1.2349653397385378,
+   "stdev": 18.53089081085971
+  },
+  "circuit.circuit_ms": {
+   "n": 5,
+   "min": 107.026943,
+   "max": 151.199311,
+   "median": 108.209627,
+   "rel_range": 0.4082110734934886,
+   "stdev": 18.830779650321073
+  },
+  "circuit.per_user_tok_s": {
+   "n": 5,
+   "min": 6.61378675197799,
+   "max": 9.343441678979843,
+   "median": 9.241321938943566,
+   "rel_range": 0.29537494148958277,
+   "stdev": 1.155836630207682
+  },
+  "circuit.ceiling_tok_s": {
+   "n": 5,
+   "min": 46.927358466969544,
+   "max": 47.92936515255246,
+   "median": 47.09871447826729,
+   "rel_range": 0.021274607952309774,
+   "stdev": 0.4347281629629819
+  },
+  "circuit.ttft_ms": {
+   "n": 5,
+   "min": 257.801255,
+   "max": 410.76791299999996,
+   "median": 261.355152,
+   "rel_range": 0.58528273435375,
+   "stdev": 65.72943491766665
+  },
+  "circuit.ttft_prefill_ms": {
+   "n": 5,
+   "min": 149.153973,
+   "max": 259.417505,
+   "median": 154.29200400000002,
+   "rel_range": 0.7146419071723249,
+   "stdev": 46.89561666877585
+  },
+  "circuit.ttft_decode_ms": {
+   "n": 5,
+   "min": 108.438148,
+   "max": 153.18722000000002,
+   "median": 109.275497,
+   "rel_range": 0.4095069180971103,
+   "stdev": 19.234502921315013
+  },
+  "circuit.hops": {
+   "n": 5,
+   "min": 650,
+   "max": 650,
+   "median": 650,
+   "rel_range": 0.0,
+   "stdev": 0.0
+  },
+  "circuit.hop_bytes": {
+   "n": 5,
+   "min": 7065600,
+   "max": 7065600,
+   "median": 7065600,
+   "rel_range": 0.0,
+   "stdev": 0.0
+  },
+  "circuit.requests": {
+   "n": 5,
+   "min": 10,
+   "max": 10,
+   "median": 10,
+   "rel_range": 0.0,
+   "stdev": 0.0
+  },
+  "aggregate_tok_s@1": {
+   "n": 5,
+   "min": 6.35,
+   "max": 8.98,
+   "median": 8.9,
+   "rel_range": 0.29550561797752817,
+   "stdev": 1.1162213042224203
+  },
+  "aggregate_tok_s@4": {
+   "n": 5,
+   "min": 25.41,
+   "max": 36.06,
+   "median": 35.86,
+   "rel_range": 0.29698828778583386,
+   "stdev": 4.561695956549493
+  }
+ },
+ "sessions": [
+  {
+   "cell": "qwen3-32b_k5_memory_s1",
+   "model": "qwen3-32b",
+   "k": 5,
+   "allocation": "memory",
+   "formed": true,
+   "ready_s": 97,
+   "context": 16384,
+   "concurrency": 4,
+   "runs": [
+    {
+     "tokens": 65,
+     "seconds": 12.702,
+     "ttft_s": 2.967,
+     "decode_tok_s": 6.57,
+     "tok_s": 5.12,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is the capital and largest city of France. It is located in the northern part of the country, along the Seine River. As the capital, Paris serves"
+    },
+    {
+     "tokens": 65,
+     "seconds": 10.227,
+     "ttft_s": 0.576,
+     "decode_tok_s": 6.63,
+     "tok_s": 6.36,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is the capital and largest city of France. It is located in the northern part of the country, along the Seine River. As the capital, Paris serves"
+    },
+    {
+     "tokens": 65,
+     "seconds": 10.264,
+     "ttft_s": 0.568,
+     "decode_tok_s": 6.6,
+     "tok_s": 6.33,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is the capital and largest city of France. It is located in the northern part of the country, along the Seine River. As the capital, Paris serves"
+    },
+    {
+     "tokens": 65,
+     "seconds": 10.225,
+     "ttft_s": 0.567,
+     "decode_tok_s": 6.63,
+     "tok_s": 6.36,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is the capital and largest city of France. It is located in the northern part of the country, along the Seine River. As the capital, Paris serves"
+    },
+    {
+     "tokens": 65,
+     "seconds": 10.222,
+     "ttft_s": 0.563,
+     "decode_tok_s": 6.63,
+     "tok_s": 6.36,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is the capital and largest city of France. It is located in the northern part of the country, along the Seine River. As the capital, Paris serves"
+    }
+   ],
+   "tok_s_median": 6.36,
+   "deterministic": true,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is the capital and largest city of France. It is located in the northern part of the country, along the Seine River. As the capital, Paris serves",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 10.241,
+     "tokens_total": 65,
+     "aggregate_tok_s": 6.35,
+     "per_client_tok_s": 6.35,
+     "ttft_median_s": 0.563,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 10.239,
+       "ttft_s": 0.563,
+       "tok_s": 6.35
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 10.231,
+     "tokens_total": 260,
+     "aggregate_tok_s": 25.41,
+     "per_client_tok_s": 6.35,
+     "ttft_median_s": 0.611,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 10.172,
+       "ttft_s": 0.562,
+       "tok_s": 6.39
+      },
+      {
+       "client": 1,
+       "tokens": 65,
+       "seconds": 10.188,
+       "ttft_s": 0.585,
+       "tok_s": 6.38
+      },
+      {
+       "client": 2,
+       "tokens": 65,
+       "seconds": 10.21,
+       "ttft_s": 0.611,
+       "tok_s": 6.37
+      },
+      {
+       "client": 3,
+       "tokens": 65,
+       "seconds": 10.229,
+       "ttft_s": 0.638,
+       "tok_s": 6.35
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 21.277223000000003,
+    "bottleneck_node": "[22,35)",
+    "ceiling_tok_s": 46.99861443384788,
+    "circuit_ms": 151.199311,
+    "compute_ms": 73.73848,
+    "hop_bytes": 7065600,
+    "hops": 650,
+    "in_flight_ms": 77.460831,
+    "inconsistent": 0,
+    "per_user_tok_s": 6.61378675197799,
+    "prefill_chunks": 1,
+    "requests": 10,
+    "stages": [
+     {
+      "compute_ms": 14.840295999999999,
+      "node": "[0,22)",
+      "p10_ms": 14.092634,
+      "p90_ms": 15.169159,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 21.277223000000003,
+      "node": "[22,35)",
+      "p10_ms": 20.679333,
+      "p90_ms": 22.003144,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 9.014764999999999,
+      "node": "[35,42)",
+      "p10_ms": 8.733025,
+      "p90_ms": 9.387616,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 20.980512,
+      "node": "[42,55)",
+      "p10_ms": 20.450214000000003,
+      "p90_ms": 21.519534999999998,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 7.625684,
+      "node": "[55,64)",
+      "p10_ms": 6.891956,
+      "p90_ms": 7.8605670000000005,
+      "tokens": 650
+     }
+    ],
+    "ttft_decode_ms": 153.18722000000002,
+    "ttft_max_ms": 2793.7352,
+    "ttft_min_ms": 402.496638,
+    "ttft_ms": 410.76791299999996,
+    "ttft_prefill_ms": 259.417505,
+    "ttft_requests": 10,
+    "ttft_series": [
+     {
+      "ms": 2793.7352,
+      "request": "1"
+     },
+     {
+      "ms": 416.69329,
+      "request": "2"
+     },
+     {
+      "ms": 408.786602,
+      "request": "3"
+     },
+     {
+      "ms": 403.39617300000003,
+      "request": "4"
+     },
+     {
+      "ms": 404.37624999999997,
+      "request": "5"
+     },
+     {
+      "ms": 404.697442,
+      "request": "6"
+     },
+     {
+      "ms": 402.496638,
+      "request": "7"
+     },
+     {
+      "ms": 410.76791299999996,
+      "request": "8"
+     },
+     {
+      "ms": 464.781438,
+      "request": "9"
+     },
+     {
+      "ms": 437.90616900000003,
+      "request": "a"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a100-dm3",
+     "blocks": "[0,22)",
+     "held": 22,
+     "head": true,
+     "bandwidth_gbps": 905.6104833171362,
+     "predicted_ms": 25.449296256795645
+    },
+    {
+     "member": "a6000-kc1",
+     "blocks": "[22,35)",
+     "held": 13,
+     "head": false,
+     "bandwidth_gbps": 418.92533723136825,
+     "predicted_ms": 30.301109596671044
+    },
+    {
+     "member": "rtx3090-il",
+     "blocks": "[35,42)",
+     "held": 7,
+     "head": false,
+     "bandwidth_gbps": 684.8420336439382,
+     "predicted_ms": 9.986646263778749
+    },
+    {
+     "member": "a6000-kc2",
+     "blocks": "[42,55)",
+     "held": 13,
+     "head": false,
+     "bandwidth_gbps": 408.17262821030334,
+     "predicted_ms": 31.112263151396576
+    },
+    {
+     "member": "rtx5090-us",
+     "blocks": "[55,64)",
+     "held": 9,
+     "head": false,
+     "bandwidth_gbps": 924.3964740839466,
+     "predicted_ms": 9.51732391468732
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 4,
+    "relayed_edges": 0,
+    "best_available": 0,
+    "checked_exhaustively": true,
+    "optimal": true
+   },
+   "edges": [
+    {
+     "observer": "a100-dm3",
+     "peer": "xvrn2oi",
+     "at": "38.65.239.44:11474",
+     "took": "1.306944621s"
+    },
+    {
+     "observer": "a100-dm3",
+     "peer": "mkhsmla",
+     "took": "0s",
+     "reason": "no coordination stream: rendezvous: no reply: read tcp 216.81.248.55:35406->34.123.90.129:443: i/o timeout"
+    },
+    {
+     "observer": "rtx5090-us",
+     "peer": "5tkuhmq",
+     "at": "216.81.248.55:59485",
+     "took": "1.278714096s"
+    },
+    {
+     "observer": "rtx5090-us",
+     "peer": "hcqg77q",
+     "at": "64.247.196.74:57969",
+     "took": "42.637807788s"
+    },
+    {
+     "observer": "rtx3090-il",
+     "peer": "hcqg77q",
+     "at": "64.247.196.74:57969",
+     "took": "13.325836028s"
+    },
+    {
+     "observer": "rtx3090-il",
+     "peer": "mkhsmla",
+     "at": "64.247.196.69:39350",
+     "took": "34.322964507s"
+    },
+    {
+     "observer": "a6000-kc1",
+     "peer": "5tkuhmq",
+     "took": "223.680569ms",
+     "reason": "direct: exchange candidates: read theirs: EOF"
+    },
+    {
+     "observer": "a6000-kc1",
+     "peer": "djzuhuy",
+     "at": "50.40.161.201:56691",
+     "took": "1.270520354s"
+    },
+    {
+     "observer": "a6000-kc2",
+     "peer": "djzuhuy",
+     "at": "50.40.161.201:56691",
+     "took": "1.277727926s"
+    },
+    {
+     "observer": "a6000-kc2",
+     "peer": "xvrn2oi",
+     "at": "38.65.239.44:18326",
+     "took": "1.296523377s"
+    }
+   ],
+   "_session": 1
+  },
+  {
+   "cell": "qwen3-32b_k5_memory_s2",
+   "model": "qwen3-32b",
+   "k": 5,
+   "allocation": "memory",
+   "formed": true,
+   "ready_s": 30,
+   "context": 16384,
+   "concurrency": 4,
+   "runs": [
+    {
+     "tokens": 65,
+     "seconds": 9.594,
+     "ttft_s": 2.654,
+     "decode_tok_s": 9.22,
+     "tok_s": 6.78,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.337,
+     "ttft_s": 0.386,
+     "decode_tok_s": 9.21,
+     "tok_s": 8.86,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.293,
+     "ttft_s": 0.374,
+     "decode_tok_s": 9.25,
+     "tok_s": 8.91,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.288,
+     "ttft_s": 0.374,
+     "decode_tok_s": 9.26,
+     "tok_s": 8.92,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.257,
+     "ttft_s": 0.371,
+     "decode_tok_s": 9.29,
+     "tok_s": 8.96,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    }
+   ],
+   "tok_s_median": 8.92,
+   "deterministic": true,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 7.301,
+     "tokens_total": 65,
+     "aggregate_tok_s": 8.9,
+     "per_client_tok_s": 8.9,
+     "ttft_median_s": 0.37,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 7.3,
+       "ttft_s": 0.37,
+       "tok_s": 8.9
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 7.249,
+     "tokens_total": 260,
+     "aggregate_tok_s": 35.86,
+     "per_client_tok_s": 8.97,
+     "ttft_median_s": 0.41,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 7.212,
+       "ttft_s": 0.366,
+       "tok_s": 9.01
+      },
+      {
+       "client": 1,
+       "tokens": 65,
+       "seconds": 7.211,
+       "ttft_s": 0.386,
+       "tok_s": 9.01
+      },
+      {
+       "client": 2,
+       "tokens": 65,
+       "seconds": 7.247,
+       "ttft_s": 0.432,
+       "tok_s": 8.97
+      },
+      {
+       "client": 3,
+       "tokens": 65,
+       "seconds": 7.224,
+       "ttft_s": 0.41,
+       "tok_s": 9.0
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 20.864036,
+    "bottleneck_node": "[42,55)",
+    "ceiling_tok_s": 47.92936515255246,
+    "circuit_ms": 108.02635,
+    "compute_ms": 73.055087,
+    "hop_bytes": 7065600,
+    "hops": 650,
+    "in_flight_ms": 34.971263,
+    "inconsistent": 0,
+    "per_user_tok_s": 9.257000722508906,
+    "prefill_chunks": 1,
+    "requests": 10,
+    "stages": [
+     {
+      "compute_ms": 14.820722,
+      "node": "[0,22)",
+      "p10_ms": 14.131015,
+      "p90_ms": 15.211260000000001,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 9.001636,
+      "node": "[22,29)",
+      "p10_ms": 8.970996,
+      "p90_ms": 9.059826,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 20.776359000000003,
+      "node": "[29,42)",
+      "p10_ms": 20.384768,
+      "p90_ms": 21.538966,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 20.864036,
+      "node": "[42,55)",
+      "p10_ms": 20.423897,
+      "p90_ms": 21.443231,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 7.592334,
+      "node": "[55,64)",
+      "p10_ms": 6.868746,
+      "p90_ms": 7.854747000000001,
+      "tokens": 650
+     }
+    ],
+    "ttft_decode_ms": 108.686251,
+    "ttft_max_ms": 2523.818863,
+    "ttft_min_ms": 252.318039,
+    "ttft_ms": 257.801255,
+    "ttft_prefill_ms": 149.153973,
+    "ttft_requests": 10,
+    "ttft_series": [
+     {
+      "ms": 2523.818863,
+      "request": "1"
+     },
+     {
+      "ms": 268.17472,
+      "request": "2"
+     },
+     {
+      "ms": 257.801255,
+      "request": "3"
+     },
+     {
+      "ms": 254.71708399999997,
+      "request": "4"
+     },
+     {
+      "ms": 255.456189,
+      "request": "5"
+     },
+     {
+      "ms": 253.41746700000002,
+      "request": "6"
+     },
+     {
+      "ms": 252.318039,
+      "request": "7"
+     },
+     {
+      "ms": 255.232008,
+      "request": "8"
+     },
+     {
+      "ms": 284.059867,
+      "request": "9"
+     },
+     {
+      "ms": 261.19012299999997,
+      "request": "a"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a100-dm3",
+     "blocks": "[0,22)",
+     "held": 22,
+     "head": true,
+     "bandwidth_gbps": 939.6298116946735,
+     "predicted_ms": 24.531512988225643
+    },
+    {
+     "member": "rtx3090-il",
+     "blocks": "[22,29)",
+     "held": 7,
+     "head": false,
+     "bandwidth_gbps": 702.2501252093303,
+     "predicted_ms": 9.749734132208362
+    },
+    {
+     "member": "a6000-kc2",
+     "blocks": "[29,42)",
+     "held": 13,
+     "head": false,
+     "bandwidth_gbps": 414.1239815166237,
+     "predicted_ms": 30.666466770688565
+    },
+    {
+     "member": "a6000-kc1",
+     "blocks": "[42,55)",
+     "held": 13,
+     "head": false,
+     "bandwidth_gbps": 406.2686448458541,
+     "predicted_ms": 31.24332982157016
+    },
+    {
+     "member": "rtx5090-us",
+     "blocks": "[55,64)",
+     "held": 9,
+     "head": false,
+     "bandwidth_gbps": 920.2876908722609,
+     "predicted_ms": 9.56227912768296
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 30,
+    "relayed_edges": 0,
+    "best_available": 0,
+    "checked_exhaustively": true,
+    "optimal": true
+   },
+   "edges": [
+    {
+     "observer": "a100-dm3",
+     "peer": "2lxw4ua",
+     "at": "50.40.161.201:36981",
+     "took": "1.266893071s"
+    },
+    {
+     "observer": "a100-dm3",
+     "peer": "t6soeei",
+     "at": "38.65.239.44:23318",
+     "took": "1.306632164s"
+    },
+    {
+     "observer": "rtx5090-us",
+     "peer": "v2jtyey",
+     "at": "216.81.248.55:48200",
+     "took": "1.272459926s"
+    },
+    {
+     "observer": "rtx5090-us",
+     "peer": "fgspvmq",
+     "at": "64.247.196.69:43282",
+     "took": "1.27457835s"
+    },
+    {
+     "observer": "rtx3090-il",
+     "peer": "dycox4a",
+     "at": "64.247.196.74:53899",
+     "took": "1.475614576s"
+    },
+    {
+     "observer": "rtx3090-il",
+     "peer": "v2jtyey",
+     "at": "216.81.248.55:48200",
+     "took": "1.862113078s"
+    },
+    {
+     "observer": "a6000-kc1",
+     "peer": "dycox4a",
+     "at": "64.247.196.74:53899",
+     "took": "1.44553811s"
+    },
+    {
+     "observer": "a6000-kc1",
+     "peer": "t6soeei",
+     "at": "38.65.239.44:16105",
+     "took": "1.455061353s"
+    },
+    {
+     "observer": "a6000-kc2",
+     "peer": "2lxw4ua",
+     "at": "50.40.161.201:36981",
+     "took": "1.270184915s"
+    },
+    {
+     "observer": "a6000-kc2",
+     "peer": "fgspvmq",
+     "at": "64.247.196.69:43282",
+     "took": "1.539189412s"
+    }
+   ],
+   "_session": 2
+  },
+  {
+   "cell": "qwen3-32b_k5_memory_s3",
+   "model": "qwen3-32b",
+   "k": 5,
+   "allocation": "memory",
+   "formed": true,
+   "ready_s": 20,
+   "context": 16384,
+   "concurrency": 4,
+   "runs": [
+    {
+     "tokens": 65,
+     "seconds": 9.495,
+     "ttft_s": 2.641,
+     "decode_tok_s": 9.34,
+     "tok_s": 6.85,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.232,
+     "ttft_s": 0.378,
+     "decode_tok_s": 9.34,
+     "tok_s": 8.99,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.247,
+     "ttft_s": 0.369,
+     "decode_tok_s": 9.31,
+     "tok_s": 8.97,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.214,
+     "ttft_s": 0.368,
+     "decode_tok_s": 9.35,
+     "tok_s": 9.01,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.166,
+     "ttft_s": 0.363,
+     "decode_tok_s": 9.41,
+     "tok_s": 9.07,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    }
+   ],
+   "tok_s_median": 9.01,
+   "deterministic": true,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 7.236,
+     "tokens_total": 65,
+     "aggregate_tok_s": 8.98,
+     "per_client_tok_s": 8.98,
+     "ttft_median_s": 0.371,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 7.235,
+       "ttft_s": 0.371,
+       "tok_s": 8.98
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 7.21,
+     "tokens_total": 260,
+     "aggregate_tok_s": 36.06,
+     "per_client_tok_s": 9.01,
+     "ttft_median_s": 0.421,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 7.174,
+       "ttft_s": 0.371,
+       "tok_s": 9.06
+      },
+      {
+       "client": 1,
+       "tokens": 65,
+       "seconds": 7.208,
+       "ttft_s": 0.446,
+       "tok_s": 9.02
+      },
+      {
+       "client": 2,
+       "tokens": 65,
+       "seconds": 7.184,
+       "ttft_s": 0.421,
+       "tok_s": 9.05
+      },
+      {
+       "client": 3,
+       "tokens": 65,
+       "seconds": 7.172,
+       "ttft_s": 0.392,
+       "tok_s": 9.06
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 21.008229999999998,
+    "bottleneck_node": "[42,55)",
+    "ceiling_tok_s": 47.60039279844137,
+    "circuit_ms": 107.026943,
+    "compute_ms": 73.096174,
+    "hop_bytes": 7065600,
+    "hops": 650,
+    "in_flight_ms": 33.930769,
+    "inconsistent": 0,
+    "per_user_tok_s": 9.343441678979843,
+    "prefill_chunks": 1,
+    "requests": 10,
+    "stages": [
+     {
+      "compute_ms": 14.837263,
+      "node": "[0,22)",
+      "p10_ms": 14.107705999999999,
+      "p90_ms": 15.128829999999999,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 9.014486,
+      "node": "[22,29)",
+      "p10_ms": 8.732046,
+      "p90_ms": 9.095816,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 20.748932,
+      "node": "[29,42)",
+      "p10_ms": 20.336157,
+      "p90_ms": 21.54776,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 21.008229999999998,
+      "node": "[42,55)",
+      "p10_ms": 20.357971,
+      "p90_ms": 21.794331,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 7.4872630000000004,
+      "node": "[55,64)",
+      "p10_ms": 6.803305,
+      "p90_ms": 7.718125000000001,
+      "tokens": 650
+     }
+    ],
+    "ttft_decode_ms": 108.438148,
+    "ttft_max_ms": 2508.244137,
+    "ttft_min_ms": 250.26881600000002,
+    "ttft_ms": 261.355152,
+    "ttft_prefill_ms": 154.29200400000002,
+    "ttft_requests": 10,
+    "ttft_series": [
+     {
+      "ms": 2508.244137,
+      "request": "1"
+     },
+     {
+      "ms": 264.18684399999995,
+      "request": "2"
+     },
+     {
+      "ms": 254.465185,
+      "request": "3"
+     },
+     {
+      "ms": 253.741685,
+      "request": "4"
+     },
+     {
+      "ms": 250.26881600000002,
+      "request": "5"
+     },
+     {
+      "ms": 253.68254899999997,
+      "request": "6"
+     },
+     {
+      "ms": 254.939734,
+      "request": "7"
+     },
+     {
+      "ms": 313.10184499999997,
+      "request": "8"
+     },
+     {
+      "ms": 288.122459,
+      "request": "9"
+     },
+     {
+      "ms": 261.355152,
+      "request": "a"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a100-dm3",
+     "blocks": "[0,22)",
+     "held": 22,
+     "head": true,
+     "bandwidth_gbps": 907.1906380592816,
+     "predicted_ms": 25.402417701841536
+    },
+    {
+     "member": "rtx3090-il",
+     "blocks": "[22,29)",
+     "held": 7,
+     "head": false,
+     "bandwidth_gbps": 706.7247670700938,
+     "predicted_ms": 9.680227013714283
+    },
+    {
+     "member": "a6000-kc2",
+     "blocks": "[29,42)",
+     "held": 13,
+     "head": false,
+     "bandwidth_gbps": 408.75849995147445,
+     "predicted_ms": 31.05936860584375
+    },
+    {
+     "member": "a6000-kc1",
+     "blocks": "[42,55)",
+     "held": 13,
+     "head": false,
+     "bandwidth_gbps": 446.58587977496836,
+     "predicted_ms": 28.43202710217278
+    },
+    {
+     "member": "rtx5090-us",
+     "blocks": "[55,64)",
+     "held": 9,
+     "head": false,
+     "bandwidth_gbps": 962.7671586917851,
+     "predicted_ms": 9.137498215289407
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 32,
+    "relayed_edges": 0,
+    "best_available": 0,
+    "checked_exhaustively": true,
+    "optimal": true
+   },
+   "edges": [
+    {
+     "observer": "a100-dm3",
+     "peer": "di3grmq",
+     "at": "50.40.161.201:55613",
+     "took": "1.266905232s"
+    },
+    {
+     "observer": "a100-dm3",
+     "peer": "vyubveq",
+     "at": "38.65.239.44:62283",
+     "took": "1.303172715s"
+    },
+    {
+     "observer": "rtx5090-us",
+     "peer": "kbws2fa",
+     "at": "216.81.248.55:51758",
+     "took": "1.273204604s"
+    },
+    {
+     "observer": "rtx5090-us",
+     "peer": "roqwiwa",
+     "at": "64.247.196.69:53857",
+     "took": "1.284465708s"
+    },
+    {
+     "observer": "rtx3090-il",
+     "peer": "to6sfia",
+     "at": "64.247.196.74:58868",
+     "took": "1.477625737s"
+    },
+    {
+     "observer": "rtx3090-il",
+     "peer": "kbws2fa",
+     "at": "216.81.248.55:51758",
+     "took": "1.838884354s"
+    },
+    {
+     "observer": "a6000-kc1",
+     "peer": "to6sfia",
+     "at": "64.247.196.74:58868",
+     "took": "1.287165056s"
+    },
+    {
+     "observer": "a6000-kc1",
+     "peer": "vyubveq",
+     "at": "38.65.239.44:26951",
+     "took": "1.472882542s"
+    },
+    {
+     "observer": "a6000-kc2",
+     "peer": "di3grmq",
+     "at": "50.40.161.201:55613",
+     "took": "1.277109645s"
+    },
+    {
+     "observer": "a6000-kc2",
+     "peer": "roqwiwa",
+     "at": "64.247.196.69:53857",
+     "took": "1.493589138s"
+    }
+   ],
+   "_session": 3
+  },
+  {
+   "cell": "qwen3-32b_k5_memory_s4",
+   "model": "qwen3-32b",
+   "k": 5,
+   "allocation": "memory",
+   "formed": true,
+   "ready_s": 20,
+   "context": 16384,
+   "concurrency": 4,
+   "runs": [
+    {
+     "tokens": 65,
+     "seconds": 9.717,
+     "ttft_s": 2.796,
+     "decode_tok_s": 9.25,
+     "tok_s": 6.69,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.317,
+     "ttft_s": 0.383,
+     "decode_tok_s": 9.23,
+     "tok_s": 8.88,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.274,
+     "ttft_s": 0.376,
+     "decode_tok_s": 9.28,
+     "tok_s": 8.94,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.319,
+     "ttft_s": 0.371,
+     "decode_tok_s": 9.21,
+     "tok_s": 8.88,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.3,
+     "ttft_s": 0.367,
+     "decode_tok_s": 9.23,
+     "tok_s": 8.9,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    }
+   ],
+   "tok_s_median": 8.9,
+   "deterministic": true,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 7.3,
+     "tokens_total": 65,
+     "aggregate_tok_s": 8.9,
+     "per_client_tok_s": 8.9,
+     "ttft_median_s": 0.369,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 7.299,
+       "ttft_s": 0.369,
+       "tok_s": 8.91
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 7.24,
+     "tokens_total": 260,
+     "aggregate_tok_s": 35.91,
+     "per_client_tok_s": 8.98,
+     "ttft_median_s": 0.417,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 7.203,
+       "ttft_s": 0.373,
+       "tok_s": 9.02
+      },
+      {
+       "client": 1,
+       "tokens": 65,
+       "seconds": 7.238,
+       "ttft_s": 0.44,
+       "tok_s": 8.98
+      },
+      {
+       "client": 2,
+       "tokens": 65,
+       "seconds": 7.201,
+       "ttft_s": 0.393,
+       "tok_s": 9.03
+      },
+      {
+       "client": 3,
+       "tokens": 65,
+       "seconds": 7.214,
+       "ttft_s": 0.417,
+       "tok_s": 9.01
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 21.232002,
+    "bottleneck_node": "[42,55)",
+    "ceiling_tok_s": 47.09871447826729,
+    "circuit_ms": 108.209627,
+    "compute_ms": 72.961624,
+    "hop_bytes": 7065600,
+    "hops": 650,
+    "in_flight_ms": 35.248003,
+    "inconsistent": 0,
+    "per_user_tok_s": 9.241321938943566,
+    "prefill_chunks": 1,
+    "requests": 10,
+    "stages": [
+     {
+      "compute_ms": 14.827735,
+      "node": "[0,22)",
+      "p10_ms": 14.126926,
+      "p90_ms": 15.172903999999999,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 8.965306,
+      "node": "[22,29)",
+      "p10_ms": 8.925356,
+      "p90_ms": 9.050786,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 20.428528,
+      "node": "[29,42)",
+      "p10_ms": 20.280817,
+      "p90_ms": 21.061682,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 21.232002,
+      "node": "[42,55)",
+      "p10_ms": 20.431876000000003,
+      "p90_ms": 21.831466000000002,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 7.508052999999999,
+      "node": "[55,64)",
+      "p10_ms": 7.3050500000000005,
+      "p90_ms": 7.628644,
+      "tokens": 650
+     }
+    ],
+    "ttft_decode_ms": 109.275497,
+    "ttft_max_ms": 2662.531449,
+    "ttft_min_ms": 252.968095,
+    "ttft_ms": 260.628593,
+    "ttft_prefill_ms": 152.932706,
+    "ttft_requests": 10,
+    "ttft_series": [
+     {
+      "ms": 2662.531449,
+      "request": "1"
+     },
+     {
+      "ms": 265.48319,
+      "request": "2"
+     },
+     {
+      "ms": 259.70092,
+      "request": "3"
+     },
+     {
+      "ms": 255.935973,
+      "request": "4"
+     },
+     {
+      "ms": 252.968095,
+      "request": "5"
+     },
+     {
+      "ms": 253.308917,
+      "request": "6"
+     },
+     {
+      "ms": 256.80890899999997,
+      "request": "7"
+     },
+     {
+      "ms": 308.125476,
+      "request": "8"
+     },
+     {
+      "ms": 260.628593,
+      "request": "9"
+     },
+     {
+      "ms": 283.329572,
+      "request": "a"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a100-dm3",
+     "blocks": "[0,22)",
+     "held": 22,
+     "head": true,
+     "bandwidth_gbps": 921.2837572361277,
+     "predicted_ms": 25.01744850666535
+    },
+    {
+     "member": "rtx3090-il",
+     "blocks": "[22,29)",
+     "held": 7,
+     "head": false,
+     "bandwidth_gbps": 701.4141721363507,
+     "predicted_ms": 9.752892440612673
+    },
+    {
+     "member": "a6000-kc2",
+     "blocks": "[29,42)",
+     "held": 13,
+     "head": false,
+     "bandwidth_gbps": 427.5626393120062,
+     "predicted_ms": 29.69151752934888
+    },
+    {
+     "member": "a6000-kc1",
+     "blocks": "[42,55)",
+     "held": 13,
+     "head": false,
+     "bandwidth_gbps": 423.3738597944401,
+     "predicted_ms": 29.98031346727542
+    },
+    {
+     "member": "rtx5090-us",
+     "blocks": "[55,64)",
+     "held": 9,
+     "head": false,
+     "bandwidth_gbps": 936.8937247806555,
+     "predicted_ms": 9.391797227124938
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 14,
+    "relayed_edges": 0,
+    "best_available": 0,
+    "checked_exhaustively": true,
+    "optimal": true
+   },
+   "edges": [
+    {
+     "observer": "a100-dm3",
+     "peer": "jtt2c2q",
+     "at": "50.40.161.201:60218",
+     "took": "1.265800064s"
+    },
+    {
+     "observer": "a100-dm3",
+     "peer": "knto2uy",
+     "at": "38.65.239.44:20586",
+     "took": "1.300645764s"
+    },
+    {
+     "observer": "rtx5090-us",
+     "peer": "pocus5a",
+     "at": "216.81.248.55:47884",
+     "took": "1.272751769s"
+    },
+    {
+     "observer": "rtx5090-us",
+     "peer": "5jrxyoy",
+     "at": "64.247.196.69:33589",
+     "took": "1.274308946s"
+    },
+    {
+     "observer": "rtx3090-il",
+     "peer": "jxyspca",
+     "at": "64.247.196.74:37713",
+     "took": "1.479122496s"
+    },
+    {
+     "observer": "rtx3090-il",
+     "peer": "pocus5a",
+     "at": "216.81.248.55:47884",
+     "took": "1.852431522s"
+    },
+    {
+     "observer": "a6000-kc1",
+     "peer": "jxyspca",
+     "at": "64.247.196.74:37713",
+     "took": "1.303670453s"
+    },
+    {
+     "observer": "a6000-kc1",
+     "peer": "knto2uy",
+     "at": "38.65.239.44:38997",
+     "took": "1.467147316s"
+    },
+    {
+     "observer": "a6000-kc2",
+     "peer": "jtt2c2q",
+     "at": "50.40.161.201:60218",
+     "took": "1.280294963s"
+    },
+    {
+     "observer": "a6000-kc2",
+     "peer": "5jrxyoy",
+     "at": "64.247.196.69:33589",
+     "took": "1.521000805s"
+    }
+   ],
+   "_session": 4
+  },
+  {
+   "cell": "qwen3-32b_k5_memory_s5",
+   "model": "qwen3-32b",
+   "k": 5,
+   "allocation": "memory",
+   "formed": true,
+   "ready_s": 29,
+   "context": 16384,
+   "concurrency": 4,
+   "runs": [
+    {
+     "tokens": 65,
+     "seconds": 10.334,
+     "ttft_s": 2.764,
+     "decode_tok_s": 8.46,
+     "tok_s": 6.29,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.984,
+     "ttft_s": 0.419,
+     "decode_tok_s": 8.46,
+     "tok_s": 8.14,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.931,
+     "ttft_s": 0.407,
+     "decode_tok_s": 8.51,
+     "tok_s": 8.2,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.898,
+     "ttft_s": 0.399,
+     "decode_tok_s": 8.53,
+     "tok_s": 8.23,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    },
+    {
+     "tokens": 65,
+     "seconds": 7.889,
+     "ttft_s": 0.402,
+     "decode_tok_s": 8.55,
+     "tok_s": 8.24,
+     "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government"
+    }
+   ],
+   "tok_s_median": 8.23,
+   "deterministic": true,
+   "text": " Paris.  True or False?  Explain your answer. The statement \"The capital of France is Paris\" is **True**.\n\n**Explanation:**  \nParis is widely recognized as the capital of France. It is the largest city in the country and serves as the political, economic, and cultural center. The French government",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 7.861,
+     "tokens_total": 65,
+     "aggregate_tok_s": 8.27,
+     "per_client_tok_s": 8.27,
+     "ttft_median_s": 0.401,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 7.86,
+       "ttft_s": 0.401,
+       "tok_s": 8.27
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 7.815,
+     "tokens_total": 260,
+     "aggregate_tok_s": 33.27,
+     "per_client_tok_s": 8.32,
+     "ttft_median_s": 0.453,
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 65,
+       "seconds": 7.768,
+       "ttft_s": 0.398,
+       "tok_s": 8.37
+      },
+      {
+       "client": 1,
+       "tokens": 65,
+       "seconds": 7.768,
+       "ttft_s": 0.424,
+       "tok_s": 8.37
+      },
+      {
+       "client": 2,
+       "tokens": 65,
+       "seconds": 7.77,
+       "ttft_s": 0.453,
+       "tok_s": 8.37
+      },
+      {
+       "client": 3,
+       "tokens": 65,
+       "seconds": 7.812,
+       "ttft_s": 0.48,
+       "tok_s": 8.32
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 21.309531,
+    "bottleneck_node": "[42,55)",
+    "ceiling_tok_s": 46.927358466969544,
+    "circuit_ms": 117.041802,
+    "compute_ms": 73.3398,
+    "hop_bytes": 7065600,
+    "hops": 650,
+    "in_flight_ms": 43.702002,
+    "inconsistent": 0,
+    "per_user_tok_s": 8.543955944902489,
+    "prefill_chunks": 1,
+    "requests": 10,
+    "stages": [
+     {
+      "compute_ms": 14.830296,
+      "node": "[0,22)",
+      "p10_ms": 14.090781,
+      "p90_ms": 15.131713,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 9.013696,
+      "node": "[22,29)",
+      "p10_ms": 8.910794999999998,
+      "p90_ms": 9.082737,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 20.662893,
+      "node": "[29,42)",
+      "p10_ms": 20.33954,
+      "p90_ms": 21.702947,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 21.309531,
+      "node": "[42,55)",
+      "p10_ms": 20.404144,
+      "p90_ms": 22.206219,
+      "tokens": 650
+     },
+     {
+      "compute_ms": 7.523384,
+      "node": "[55,64)",
+      "p10_ms": 7.248201,
+      "p90_ms": 7.727395,
+      "tokens": 650
+     }
+    ],
+    "ttft_decode_ms": 118.387162,
+    "ttft_max_ms": 2618.1377340000004,
+    "ttft_min_ms": 273.960812,
+    "ttft_ms": 281.43831600000004,
+    "ttft_prefill_ms": 165.299115,
+    "ttft_requests": 10,
+    "ttft_series": [
+     {
+      "ms": 2618.1377340000004,
+      "request": "1"
+     },
+     {
+      "ms": 293.143031,
+      "request": "2"
+     },
+     {
+      "ms": 281.018595,
+      "request": "3"
+     },
+     {
+      "ms": 273.960812,
+      "request": "4"
+     },
+     {
+      "ms": 275.784567,
+      "request": "5"
+     },
+     {
+      "ms": 275.53386800000004,
+      "request": "6"
+     },
+     {
+      "ms": 274.703763,
+      "request": "7"
+     },
+     {
+      "ms": 281.43831600000004,
+      "request": "8"
+     },
+     {
+      "ms": 311.014161,
+      "request": "9"
+     },
+     {
+      "ms": 339.450958,
+      "request": "a"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a100-dm3",
+     "blocks": "[0,22)",
+     "held": 22,
+     "head": true,
+     "bandwidth_gbps": 916.3532433704598,
+     "predicted_ms": 25.147572134894443
+    },
+    {
+     "member": "rtx3090-il",
+     "blocks": "[22,29)",
+     "held": 7,
+     "head": false,
+     "bandwidth_gbps": 695.6659331681444,
+     "predicted_ms": 9.836613220803098
+    },
+    {
+     "member": "a6000-kc2",
+     "blocks": "[29,42)",
+     "held": 13,
+     "head": false,
+     "bandwidth_gbps": 433.6941955017441,
+     "predicted_ms": 29.275124832677836
+    },
+    {
+     "member": "a6000-kc1",
+     "blocks": "[42,55)",
+     "held": 13,
+     "head": false,
+     "bandwidth_gbps": 407.58044630493606,
+     "predicted_ms": 31.151278367540808
+    },
+    {
+     "member": "rtx5090-us",
+     "blocks": "[55,64)",
+     "held": 9,
+     "head": false,
+     "bandwidth_gbps": 883.2344014501606,
+     "predicted_ms": 9.967858860644311
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 34,
+    "relayed_edges": 0,
+    "best_available": 0,
+    "checked_exhaustively": true,
+    "optimal": true
+   },
+   "edges": [
+    {
+     "observer": "a100-dm3",
+     "peer": "rewbhyq",
+     "at": "50.40.161.201:60210",
+     "took": "1.265698681s"
+    },
+    {
+     "observer": "a100-dm3",
+     "peer": "gvzrzki",
+     "at": "38.65.239.44:1366",
+     "took": "1.305613788s"
+    },
+    {
+     "observer": "rtx5090-us",
+     "peer": "bslcada",
+     "at": "216.81.248.55:33638",
+     "took": "1.273155823s"
+    },
+    {
+     "observer": "rtx5090-us",
+     "peer": "6im3y3i",
+     "at": "64.247.196.69:32929",
+     "took": "1.275200855s"
+    },
+    {
+     "observer": "rtx3090-il",
+     "peer": "rkymflq",
+     "at": "64.247.196.74:42562",
+     "took": "1.476478154s"
+    },
+    {
+     "observer": "rtx3090-il",
+     "peer": "bslcada",
+     "at": "216.81.248.55:33638",
+     "took": "1.838298515s"
+    },
+    {
+     "observer": "a6000-kc1",
+     "peer": "rkymflq",
+     "at": "64.247.196.74:42562",
+     "took": "1.297198207s"
+    },
+    {
+     "observer": "a6000-kc1",
+     "peer": "gvzrzki",
+     "at": "38.65.239.44:58356",
+     "took": "1.474742946s"
+    },
+    {
+     "observer": "a6000-kc2",
+     "peer": "rewbhyq",
+     "at": "50.40.161.201:60210",
+     "took": "1.270666908s"
+    },
+    {
+     "observer": "a6000-kc2",
+     "peer": "6im3y3i",
+     "at": "64.247.196.69:32929",
+     "took": "1.498610962s"
+    }
+   ],
+   "_session": 5
+  }
+ ]
+}

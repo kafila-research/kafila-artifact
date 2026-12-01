@@ -1,0 +1,27 @@
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+/Users/user/kafila-tierb2-run/mac/exo-env/lib/python3.12/site-packages/google/protobuf/runtime_version.py:112: UserWarning: Protobuf gencode version 5.27.2 is older than the runtime version 5.28.1 at node_service.proto. Please avoid checked-in Protobuf gencode that can be obsolete.
+  warnings.warn(
+Selected inference engine: tinygrad
+[93m
+  _____  _____  
+ / _ \ \/ / _ \ 
+|  __/>  < (_) |
+ \___/_/\_\___/ 
+    [0m
+Detected system: Apple Silicon Mac
+Inference engine name after selection: tinygrad
+Using inference engine: TinygradDynamicShardInferenceEngine with shard downloader: SingletonShardDownloader
+Chat interface started:
+ - ]8;;http://10.12.247.40:52415\http://10.12.247.40:52415]8;;\
+ - ]8;;http://10.100.238.158:52415\http://10.100.238.158:52415]8;;\
+ - ]8;;http://127.0.0.1:52415\http://127.0.0.1:52415]8;;\
+ - ]8;;http://169.254.41.216:52415\http://169.254.41.216:52415]8;;\
+ChatGPT API endpoint served at:
+ - ]8;;http://10.12.247.40:52415/v1/chat/completions\http://10.12.247.40:52415/v1/chat/completions]8;;\
+ - ]8;;http://10.100.238.158:52415/v1/chat/completions\http://10.100.238.158:52415/v1/chat/completions]8;;\
+ - ]8;;http://127.0.0.1:52415/v1/chat/completions\http://127.0.0.1:52415/v1/chat/completions]8;;\
+ - ]8;;http://169.254.41.216:52415/v1/chat/completions\http://169.254.41.216:52415/v1/chat/completions]8;;\
+has_read=True, has_write=True
+  0%|                                                   | 0/724 [00:00<?, ?it/s]ram used:  0.00 GB, layers.0.attention.wq.weight                      :   0%| | ram used:  0.00 GB, layers.3.ffn_norm.weight                          :   5%| | ram used: 13.69 GB, freqs_cis                                         : 100%|█| 
+loaded weights in 9406.08 ms, 13.69 GB loaded at 1.46 GB/s

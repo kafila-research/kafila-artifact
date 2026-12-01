@@ -1,0 +1,30 @@
+Nov 30 15:39:51.623 [INFO] Running Petals 2.3.0.dev2
+Nov 30 15:39:52.219 [INFO] Make sure you follow the Llama terms of use: https://llama.meta.com/llama3/license, https://llama.meta.com/llama2/license
+Nov 30 15:39:52.220 [INFO] Using DHT prefix: Llama-3-3-70B-Instruct-hf
+Nov 30 15:39:52.483 [INFO] Checking that identity from `/Users/user/kafila-tierb2-run/mac/petals-store/identity.key` is not used by other peers
+Nov 30 15:40:13.311 [INFO] This server is accessible directly
+Nov 30 15:40:13.734 [INFO] Checking that identity from `/Users/user/kafila-tierb2-run/mac/petals-store/identity.key` is not used by other peers
+Nov 30 15:40:24.215 [INFO] Connecting to a private swarm, initial peers: ['/ip4/127.0.0.1/tcp/31337/p2p/Qme9WM6pHK4BHrZXdwKJMydQxBYbm8U17znusHJP1CoiZv', '/ip4/127.0.0.1/tcp/31338/p2p/QmWcL6PmDXdchPnjAZLyTPNRA7vqQYeRNQTSe4yfFMUg5F', '/ip4/127.0.0.1/tcp/31339/p2p/QmWRNX853i8w9w228m6zKXGahF3cNNrSXvsi2pZA5qMwzU', '/ip4/127.0.0.1/tcp/31340/p2p/QmaZZQ9NwnSX2QaAPwWExYzd46G9rKpLDLQ8q4PkouUehB', '/ip4/127.0.0.1/tcp/31341/p2p/QmVJUmGPry7BoU3qiL61mvVJVF8azNRnCBqZo9xDzhg9VJ', '/ip4/127.0.0.1/tcp/31342/p2p/QmeJ6zC5jKMzgbuQSDZrQZ3CfnqrvHQ6uYCNS6rCGDpbZr']
+Nov 30 15:40:24.215 [INFO] Running a server on ['/ip4/127.0.0.1/tcp/31343/p2p/QmWMBte1bxQ6yEUnE5CSTG4yZiLan7R8Ekuqri9T37aS3G']
+Nov 30 15:40:24.215 [INFO] Model weights are loaded in float16 format
+Nov 30 15:40:24.240 [INFO] Server will fill your GPU memory with 10 transformer blocks. If you want to leave some free GPU memory, please specify a lesser --num_blocks manually
+Nov 30 15:40:24.240 [INFO] Attention cache for all blocks will consume up to 0.62 GiB
+Nov 30 15:40:24.241 [INFO] Loading throughput info
+Nov 30 15:40:24.241 [INFO] Measuring network and compute throughput. This takes about a minute and will be cached for future runs
+Nov 30 15:40:37.425 [INFO] Inference throughput: 17.3 tokens/sec per block (1 tokens/batch, MPS, float16)
+Nov 30 15:40:50.102 [INFO] Forward pass throughput: 2294.0 tokens/sec per block (1024 tokens/batch, MPS, float16)
+Nov 30 15:41:21.660 [INFO] Network throughput: 63.6 tokens/sec (8.34 Mbit/s on download, 57.76 Mbit/s on upload)
+Nov 30 15:41:21.664 [INFO] Reporting throughput: 63.6 tokens/sec for 10 blocks
+Nov 30 15:41:25.958 [INFO] Announced that blocks [57, 58, 59, 60, 61, 62, 63, 64, 65, 66] are joining
+Nov 30 15:41:53.417 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 57
+Nov 30 15:42:18.842 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 58
+Nov 30 15:42:44.340 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 59
+Nov 30 15:43:14.721 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 60
+Nov 30 15:43:41.116 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 61
+Nov 30 15:44:05.711 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 62
+Nov 30 15:44:35.910 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 63
+Nov 30 15:45:02.709 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 64
+Nov 30 15:45:29.709 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 65
+Nov 30 15:45:56.129 [INFO] Loaded unsloth/Llama-3.3-70B-Instruct block 66
+'NoneType' object has no attribute 'cadam32bit_grad_fp32'
+Nov 30 15:45:59.464 [INFO] Started

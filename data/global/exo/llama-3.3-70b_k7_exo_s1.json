@@ -1,0 +1,50 @@
+{
+ "cell": "llama-3.3-70b_k7_exo_s1",
+ "model": "llama-3.3-70b",
+ "k": 7,
+ "allocation": "exo",
+ "formed": true,
+ "temperature": 0.0,
+ "system": "exo (ex-exo e4238f9, tinygrad fp16), with the two disclosed modifications (one load per node; liveness 60 s)",
+ "protocol": "one measured run, capped at 600 s (user, 2026-11-30), after a warm-up on the same loaded nodes",
+ "warm": {
+  "tokens": 12,
+  "seconds": 900,
+  "finish_reason": "client limit (900 s)"
+ },
+ "runs": [
+  {
+   "client": 0,
+   "tokens": 1,
+   "counted_from": "stream_chunks",
+   "finish_reason": null,
+   "seconds": 600.013,
+   "ttft_s": 116.903,
+   "decode_tok_s": null,
+   "tok_s": 0.0,
+   "error": null,
+   "options": {
+    "temperature": 0.0,
+    "max_generate_tokens": 64
+   }
+  }
+ ],
+ "loads": [],
+ "tok_s_median": 0.0017,
+ "ttft_s": 116.903,
+ "caveats": [
+  "The ring also carried two abandoned requests during the measured run: the warm-up (its client stopped at 900 s) and a measured run the harness had started and was stopped. exo has no cancellation and kept generating both.",
+  "The 18 GB MacBook was swapping (about 8 GB of swap): exo's memory-weighted split gave it 8 layers (about 14 GB). Its steps took 33-82 s against 0.1-3 s on the GPU boxes.",
+  "The 4090 stopped computing about 30 s into the run (tensors received, none computed); nothing advanced for the last ~8 minutes."
+ ],
+ "partition": {
+  "a6000": "0-19",
+  "5090a": "20-33",
+  "3090b": "34-43",
+  "3090": "44-54",
+  "4090": "55-64",
+  "mac": "65-72",
+  "5080": "73-79"
+ },
+ "logs": "logs/llama-3.3-70b_k7_exo_s1/"
+}

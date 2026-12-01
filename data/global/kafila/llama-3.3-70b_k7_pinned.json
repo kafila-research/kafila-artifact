@@ -1,0 +1,2894 @@
+{
+ "cell": "llama-3.3-70b_k7_pinned",
+ "model": "llama-3.3-70b",
+ "k": 7,
+ "allocation": "pinned",
+ "formed": true,
+ "ready_s": 493,
+ "context": 4096,
+ "concurrency": 4,
+ "temperature": 0.0,
+ "host_flags": [
+  "--drafter",
+  "auto",
+  "--pin-head"
+ ],
+ "warm": {
+  "tokens": 64,
+  "counted_from": "eval_count",
+  "prompt_tokens": 51,
+  "done_reason": 1,
+  "seconds": 91.495,
+  "ttft_s": 14.52,
+  "decode_tok_s": 0.82,
+  "tok_s": 0.7,
+  "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+  "error": null,
+  "curl_exit": 0,
+  "options": {
+   "num_predict": 64,
+   "temperature": 0.0,
+   "seed": 7
+  }
+ },
+ "runs": [
+  {
+   "tokens": 64,
+   "counted_from": "eval_count",
+   "prompt_tokens": 51,
+   "done_reason": 1,
+   "seconds": 60.974,
+   "ttft_s": 3.542,
+   "decode_tok_s": 1.1,
+   "tok_s": 1.05,
+   "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. Its history can be divided into several distinct periods, from its founding to its eventual fall.\n\n**The Founding of Rome (753 BCE - 509 BCE)**\n\nAccording to legend, the city of Rome was",
+   "error": null,
+   "curl_exit": 0,
+   "options": {
+    "num_predict": 64,
+    "temperature": 0.0,
+    "seed": 7
+   }
+  },
+  {
+   "tokens": 64,
+   "counted_from": "eval_count",
+   "prompt_tokens": 51,
+   "done_reason": 1,
+   "seconds": 53.186,
+   "ttft_s": 3.667,
+   "decode_tok_s": 1.27,
+   "tok_s": 1.2,
+   "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. From its humble beginnings as a small city-state in central Italy to its rise as a vast and complex empire, Rome's history is a rich and fascinating tale of politics, war, culture, and decline.\n\n**",
+   "error": null,
+   "curl_exit": 0,
+   "options": {
+    "num_predict": 64,
+    "temperature": 0.0,
+    "seed": 7
+   }
+  },
+  {
+   "tokens": 64,
+   "counted_from": "eval_count",
+   "prompt_tokens": 51,
+   "done_reason": 1,
+   "seconds": 59.19,
+   "ttft_s": 4.02,
+   "decode_tok_s": 1.14,
+   "tok_s": 1.08,
+   "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+   "error": null,
+   "curl_exit": 0,
+   "options": {
+    "num_predict": 64,
+    "temperature": 0.0,
+    "seed": 7
+   }
+  },
+  {
+   "tokens": 64,
+   "counted_from": "eval_count",
+   "prompt_tokens": 51,
+   "done_reason": 1,
+   "seconds": 59.19,
+   "ttft_s": 4.65,
+   "decode_tok_s": 1.16,
+   "tok_s": 1.08,
+   "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+   "error": null,
+   "curl_exit": 0,
+   "options": {
+    "num_predict": 64,
+    "temperature": 0.0,
+    "seed": 7
+   }
+  },
+  {
+   "tokens": 64,
+   "counted_from": "eval_count",
+   "prompt_tokens": 51,
+   "done_reason": 1,
+   "seconds": 48.881,
+   "ttft_s": 3.993,
+   "decode_tok_s": 1.4,
+   "tok_s": 1.31,
+   "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+   "error": null,
+   "curl_exit": 0,
+   "options": {
+    "num_predict": 64,
+    "temperature": 0.0,
+    "seed": 7
+   }
+  }
+ ],
+ "tok_s_median": 1.08,
+ "deterministic": false,
+ "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. From its humble beginnings as a small city-state in central Italy to its rise as a vast and complex empire, Rome's history is a rich and fascinating tale of politics, war, culture, and decline.\n\n**",
+ "loads": [
+  {
+   "concurrency": 1,
+   "clients_ok": 1,
+   "clients": 1,
+   "wall_s": 46.212,
+   "tokens_total": 64,
+   "aggregate_tok_s": 1.19,
+   "per_client_tok_s": 1.38,
+   "ttft_median_s": 3.944,
+   "options": {
+    "num_predict": 64,
+    "temperature": 0.0,
+    "seed": 7
+   },
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 46.208,
+     "ttft_s": 3.944,
+     "decode_tok_s": 1.49,
+     "tok_s": 1.39,
+     "error": null,
+     "curl_exit": 0
+    }
+   ]
+  },
+  {
+   "concurrency": 4,
+   "clients_ok": 4,
+   "clients": 4,
+   "wall_s": 49.878,
+   "tokens_total": 256,
+   "aggregate_tok_s": 2.69,
+   "per_client_tok_s": 1.28,
+   "ttft_median_s": 12.449,
+   "options": {
+    "num_predict": 64,
+    "temperature": 0.0,
+    "seed": 7
+   },
+   "per_client": [
+    {
+     "client": 0,
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 44.149,
+     "ttft_s": 3.908,
+     "decode_tok_s": 1.57,
+     "tok_s": 1.45,
+     "error": null,
+     "curl_exit": 0
+    },
+    {
+     "client": 1,
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 49.875,
+     "ttft_s": 13.105,
+     "decode_tok_s": 1.71,
+     "tok_s": 1.28,
+     "error": null,
+     "curl_exit": 0
+    },
+    {
+     "client": 2,
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 49.161,
+     "ttft_s": 12.449,
+     "decode_tok_s": 1.72,
+     "tok_s": 1.3,
+     "error": null,
+     "curl_exit": 0
+    },
+    {
+     "client": 3,
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 48.519,
+     "ttft_s": 11.627,
+     "decode_tok_s": 1.71,
+     "tok_s": 1.32,
+     "error": null,
+     "curl_exit": 0
+    }
+   ]
+  }
+ ],
+ "circuit": {
+  "bottleneck_ms": 150.607875,
+  "bottleneck_node": "[33,36)",
+  "ceiling_tok_s": 6.639759043144324,
+  "circuit_ms": 2051.749523,
+  "compute_ms": 307.303779,
+  "hop_bytes": 14943232,
+  "hops": 8,
+  "in_flight_ms": 1757.62364,
+  "inconsistent": 0,
+  "per_user_tok_s": 0.48738892773706277,
+  "prefill_chunks": 113,
+  "requests": 1,
+  "stages": [
+   {
+    "compute_ms": 43.269147000000004,
+    "node": "[0,16)",
+    "p10_ms": 42.911116,
+    "p90_ms": 44.511655999999995,
+    "tokens": 10
+   },
+   {
+    "compute_ms": 19.327489,
+    "node": "[16,33)",
+    "p10_ms": 19.085027,
+    "p90_ms": 19.766169,
+    "tokens": 10
+   },
+   {
+    "compute_ms": 163.09954199999999,
+    "node": "[33,36)",
+    "p10_ms": 126.32037500000001,
+    "p90_ms": 187.365625,
+    "tokens": 10
+   },
+   {
+    "compute_ms": 16.958997,
+    "node": "[36,44)",
+    "p10_ms": 16.695041,
+    "p90_ms": 17.491296,
+    "tokens": 10
+   },
+   {
+    "compute_ms": 24.479841,
+    "node": "[44,56)",
+    "p10_ms": 23.915974,
+    "p90_ms": 25.601089,
+    "tokens": 10
+   },
+   {
+    "compute_ms": 25.079193,
+    "node": "[56,68)",
+    "p10_ms": 24.908604,
+    "p90_ms": 25.243342,
+    "tokens": 10
+   },
+   {
+    "compute_ms": 26.630523999999998,
+    "node": "[68,80)",
+    "p10_ms": 26.28669,
+    "p90_ms": 27.180011,
+    "tokens": 10
+   }
+  ],
+  "ttft_decode_ms": 2051.749523,
+  "ttft_max_ms": 440381.01153,
+  "ttft_min_ms": 440381.01153,
+  "ttft_ms": 440381.01153,
+  "ttft_prefill_ms": 438329.262007,
+  "ttft_requests": 1,
+  "ttft_series": [
+   {
+    "ms": 440381.01153,
+    "request": "1"
+   }
+  ],
+  "ttft_unsound": 0
+ },
+ "stages": [
+  {
+   "member": "a6000",
+   "blocks": "[0,16)",
+   "held": 16,
+   "head": true,
+   "bandwidth_gbps": 645.0597726398555,
+   "predicted_ms": 45.76472195593262
+  },
+  {
+   "member": 5090,
+   "blocks": "[16,33)",
+   "held": 17,
+   "head": false,
+   "bandwidth_gbps": 1658.1545664698708,
+   "predicted_ms": 17.55625338273049
+  },
+  {
+   "member": "mac",
+   "blocks": "[33,36)",
+   "held": 3,
+   "head": false,
+   "bandwidth_gbps": 139.76871229307562,
+   "predicted_ms": 36.87325757751466
+  },
+  {
+   "member": 5080,
+   "blocks": "[36,44)",
+   "held": 8,
+   "head": false,
+   "bandwidth_gbps": 812.7861404052384,
+   "predicted_ms": 16.889144060340886
+  },
+  {
+   "member": 4090,
+   "blocks": "[44,56)",
+   "held": 12,
+   "head": false,
+   "bandwidth_gbps": 945.0932239518042,
+   "predicted_ms": 21.764203912593846
+  },
+  {
+   "member": "3090b",
+   "blocks": "[56,68)",
+   "held": 12,
+   "head": false,
+   "bandwidth_gbps": 844.742422232767,
+   "predicted_ms": 24.335882691837316
+  },
+  {
+   "member": 3090,
+   "blocks": "[68,80)",
+   "held": 12,
+   "head": false,
+   "bandwidth_gbps": 778.4274094261888,
+   "predicted_ms": 26.41464452139664
+  }
+ ],
+ "ordering": {
+  "by": "latency",
+  "circuit_latency_ms": 1440,
+  "circuit_step_ms": 4559,
+  "relayed_edges": 6,
+  "all_direct_possible": false,
+  "request_s": 419.0673345642229,
+  "reversed_for_prompts": false
+ },
+ "edges": [
+  {
+   "observer": "a6000",
+   "peer": "giafqpa",
+   "took": "21.628313975s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "a6000",
+   "peer": "3awqt6q",
+   "took": "22.92034758s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": 5090,
+   "peer": "cyzklaq",
+   "took": "20.510758929s"
+  },
+  {
+   "observer": 5090,
+   "peer": "phmdoua",
+   "took": "20.982431472s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "3090b",
+   "peer": "3awqt6q",
+   "took": "22.919920686s"
+  },
+  {
+   "observer": "3090b",
+   "peer": "x5oomha",
+   "took": "21.99947772s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": 4090,
+   "peer": "wesfvcq",
+   "took": "24.269623762s"
+  },
+  {
+   "observer": 4090,
+   "peer": "rxclylq",
+   "at": "217.164.125.5:44758",
+   "took": "3.634285119s"
+  },
+  {
+   "observer": 3090,
+   "peer": "phmdoua",
+   "took": "21.599309209s"
+  },
+  {
+   "observer": 3090,
+   "peer": "wesfvcq",
+   "took": "23.110922933s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": 5080,
+   "peer": "x5oomha",
+   "at": "94.70.140.194:46016",
+   "took": "3.721725322s"
+  },
+  {
+   "observer": 5080,
+   "peer": "cyzklaq",
+   "took": "22.344838746s",
+   "reason": "no direct path; relaying"
+  },
+  {
+   "observer": "mac",
+   "peer": "rxclylq",
+   "took": "20.723635208s"
+  },
+  {
+   "observer": "mac",
+   "peer": "giafqpa",
+   "took": "21.008646417s",
+   "reason": "no direct path; relaying"
+  }
+ ],
+ "sessions_formed": 5,
+ "sessions_attempted": 5,
+ "representative_session": 3,
+ "stable_across_sessions": {
+  "division": false,
+  "relayed_edges": false,
+  "divisions_seen": 5
+ },
+ "spread": {
+  "tok_s_median": {
+   "n": 5,
+   "min": 0.72,
+   "max": 1.34,
+   "median": 1.08,
+   "rel_range": 0.5740740740740742,
+   "stdev": 0.24172298194420822
+  },
+  "ready_s": {
+   "n": 5,
+   "min": 159,
+   "max": 504,
+   "median": 493,
+   "rel_range": 0.6997971602434077,
+   "stdev": 168.64370726475389
+  },
+  "circuit.bottleneck_ms": {
+   "n": 5,
+   "min": 43.28295,
+   "max": 172.35225000000003,
+   "median": 150.607875,
+   "rel_range": 0.8569890518673079,
+   "stdev": 52.01486134055884
+  },
+  "circuit.compute_ms": {
+   "n": 5,
+   "min": 199.00793099999999,
+   "max": 325.26253199999996,
+   "median": 307.303779,
+   "rel_range": 0.41084623629050776,
+   "stdev": 51.584515138660535
+  },
+  "circuit.in_flight_ms": {
+   "n": 5,
+   "min": 1452.602272,
+   "max": 2999.179495,
+   "median": 1757.62364,
+   "rel_range": 0.8799251374429623,
+   "stdev": 617.7176430115796
+  },
+  "circuit.circuit_ms": {
+   "n": 5,
+   "min": 1777.864804,
+   "max": 3198.187426,
+   "median": 2051.749523,
+   "rel_range": 0.6922495197772734,
+   "stdev": 572.9157250661906
+  },
+  "circuit.per_user_tok_s": {
+   "n": 5,
+   "min": 0.3126771094997107,
+   "max": 0.5624724657072406,
+   "median": 0.48738892773706277,
+   "rel_range": 0.5125175029464145,
+   "stdev": 0.09928128038504529
+  },
+  "circuit.ceiling_tok_s": {
+   "n": 5,
+   "min": 5.802071049261034,
+   "max": 23.103785670801088,
+   "median": 6.639759043144324,
+   "rel_range": 2.605774473006577,
+   "stdev": 7.4562616903177314
+  },
+  "circuit.ttft_ms": {
+   "n": 5,
+   "min": 226031.90012799998,
+   "max": 628179.4946720001,
+   "median": 440381.01153,
+   "rel_range": 0.9131810500794144,
+   "stdev": 154292.94906176304
+  },
+  "circuit.ttft_prefill_ms": {
+   "n": 5,
+   "min": 224244.477082,
+   "max": 623469.058836,
+   "median": 438329.262007,
+   "rel_range": 0.9107869730760173,
+   "stdev": 153449.26972666464
+  },
+  "circuit.ttft_decode_ms": {
+   "n": 5,
+   "min": 1777.864804,
+   "max": 4710.435836000001,
+   "median": 2051.749523,
+   "rel_range": 1.429302650799252,
+   "stdev": 1278.0993497527177
+  },
+  "circuit.hops": {
+   "n": 5,
+   "min": 4,
+   "max": 62,
+   "median": 8,
+   "rel_range": 7.25,
+   "stdev": 24.470390270692455
+  },
+  "circuit.hop_bytes": {
+   "n": 5,
+   "min": 11011072,
+   "max": 16172032,
+   "median": 14943232,
+   "rel_range": 0.3453710683204276,
+   "stdev": 2045921.4540262292
+  },
+  "circuit.requests": {
+   "n": 5,
+   "min": 1,
+   "max": 4,
+   "median": 1,
+   "rel_range": 3.0,
+   "stdev": 1.3416407864998738
+  },
+  "aggregate_tok_s@1": {
+   "n": 5,
+   "min": 0.81,
+   "max": 1.38,
+   "median": 1.19,
+   "rel_range": 0.47899159663865537,
+   "stdev": 0.2534758371127315
+  },
+  "aggregate_tok_s@4": {
+   "n": 5,
+   "min": 1.0,
+   "max": 5.13,
+   "median": 2.69,
+   "rel_range": 1.5353159851301115,
+   "stdev": 1.6744043717095343
+  }
+ },
+ "sessions": [
+  {
+   "cell": "llama-3.3-70b_k7_pinned_s1",
+   "model": "llama-3.3-70b",
+   "k": 7,
+   "allocation": "pinned",
+   "formed": true,
+   "ready_s": 159,
+   "context": 4096,
+   "concurrency": 4,
+   "temperature": 0.0,
+   "host_flags": [
+    "--drafter",
+    "auto",
+    "--pin-head"
+   ],
+   "warm": {
+    "tokens": 64,
+    "counted_from": "eval_count",
+    "prompt_tokens": 51,
+    "done_reason": 1,
+    "seconds": 95.599,
+    "ttft_s": 17.311,
+    "decode_tok_s": 0.8,
+    "tok_s": 0.67,
+    "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. Its history can be divided into several distinct periods, from its founding to its eventual fall.\n\n**The Founding of Rome (753 BCE - 509 BCE)**\n\nAccording to legend, the city of Rome was",
+    "error": null,
+    "curl_exit": 0,
+    "options": {
+     "num_predict": 64,
+     "temperature": 0.0,
+     "seed": 7
+    }
+   },
+   "runs": [
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 89.112,
+     "ttft_s": 4.69,
+     "decode_tok_s": 0.75,
+     "tok_s": 0.72,
+     "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 87.811,
+     "ttft_s": 3.439,
+     "decode_tok_s": 0.75,
+     "tok_s": 0.73,
+     "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. Its history can be divided into several distinct periods, from its founding to its eventual fall.\n\n**The Founding of Rome (753 BCE - 509 BCE)**\n\nAccording to legend, the city of Rome was",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 115.39,
+     "ttft_s": 5.121,
+     "decode_tok_s": 0.57,
+     "tok_s": 0.55,
+     "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. Its history can be divided into several distinct periods, from its founding to its eventual fall.\n\n**The Founding of Rome (753 BCE - 509 BCE)**\n\nAccording to legend, the city of Rome was",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 90.245,
+     "ttft_s": 5.446,
+     "decode_tok_s": 0.74,
+     "tok_s": 0.71,
+     "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 86.584,
+     "ttft_s": 6.172,
+     "decode_tok_s": 0.78,
+     "tok_s": 0.74,
+     "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. From its humble beginnings as a small city-state in central Italy to its rise as a vast and complex empire, Rome's history is a rich and fascinating tale of politics, war, culture, and decline.\n\n**",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    }
+   ],
+   "tok_s_median": 0.72,
+   "deterministic": false,
+   "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 78.73,
+     "tokens_total": 64,
+     "aggregate_tok_s": 0.81,
+     "per_client_tok_s": 0.81,
+     "ttft_median_s": 5.755,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     },
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 78.727,
+       "ttft_s": 5.755,
+       "decode_tok_s": 0.86,
+       "tok_s": 0.81,
+       "error": null,
+       "curl_exit": 0
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 257.041,
+     "tokens_total": 256,
+     "aggregate_tok_s": 1.0,
+     "per_client_tok_s": 0.25,
+     "ttft_median_s": 57.481,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     },
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 183.467,
+       "ttft_s": 6.434,
+       "decode_tok_s": 0.36,
+       "tok_s": 0.35,
+       "error": null,
+       "curl_exit": 0
+      },
+      {
+       "client": 1,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 252.991,
+       "ttft_s": 61.747,
+       "decode_tok_s": 0.33,
+       "tok_s": 0.25,
+       "error": null,
+       "curl_exit": 0
+      },
+      {
+       "client": 2,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 257.037,
+       "ttft_s": 55.728,
+       "decode_tok_s": 0.31,
+       "tok_s": 0.25,
+       "error": null,
+       "curl_exit": 0
+      },
+      {
+       "client": 3,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 251.747,
+       "ttft_s": 57.481,
+       "decode_tok_s": 0.32,
+       "tok_s": 0.25,
+       "error": null,
+       "curl_exit": 0
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 43.28295,
+    "bottleneck_node": "[0,16)",
+    "ceiling_tok_s": 23.103785670801088,
+    "circuit_ms": 3198.187426,
+    "compute_ms": 199.00793099999999,
+    "hop_bytes": 14763008,
+    "hops": 62,
+    "in_flight_ms": 2999.179495,
+    "inconsistent": 0,
+    "per_user_tok_s": 0.3126771094997107,
+    "prefill_chunks": 113,
+    "requests": 4,
+    "stages": [
+     {
+      "compute_ms": 43.28295,
+      "node": "[0,16)",
+      "p10_ms": 42.880449,
+      "p90_ms": 44.717167,
+      "tokens": 62
+     },
+     {
+      "compute_ms": 26.508739,
+      "node": "[16,28)",
+      "p10_ms": 25.875072999999997,
+      "p90_ms": 26.985841999999998,
+      "tokens": 62
+     },
+     {
+      "compute_ms": 25.193614999999998,
+      "node": "[28,40)",
+      "p10_ms": 25.044247,
+      "p90_ms": 25.344116,
+      "tokens": 62
+     },
+     {
+      "compute_ms": 24.805541,
+      "node": "[40,52)",
+      "p10_ms": 24.293216,
+      "p90_ms": 26.962699999999998,
+      "tokens": 62
+     },
+     {
+      "compute_ms": 17.210354000000002,
+      "node": "[52,60)",
+      "p10_ms": 17.006969,
+      "p90_ms": 17.774324,
+      "tokens": 62
+     },
+     {
+      "compute_ms": 19.189314999999997,
+      "node": "[60,77)",
+      "p10_ms": 19.074939999999998,
+      "p90_ms": 19.321667,
+      "tokens": 62
+     },
+     {
+      "compute_ms": 42.817417000000006,
+      "node": "[77,80)",
+      "p10_ms": 40.307875,
+      "p90_ms": 163.361584,
+      "tokens": 62
+     }
+    ],
+    "ttft_decode_ms": 3629.4263020000003,
+    "ttft_max_ms": 767700.665816,
+    "ttft_min_ms": 212285.648838,
+    "ttft_ms": 226031.90012799998,
+    "ttft_prefill_ms": 224244.477082,
+    "ttft_requests": 4,
+    "ttft_series": [
+     {
+      "ms": 767700.665816,
+      "request": "1"
+     },
+     {
+      "ms": 226031.90012799998,
+      "request": "9"
+     },
+     {
+      "ms": 212285.648838,
+      "request": "a"
+     },
+     {
+      "ms": 215333.96015899998,
+      "request": "b"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a6000",
+     "blocks": "[0,16)",
+     "held": 16,
+     "head": true,
+     "bandwidth_gbps": 671.5509083635618,
+     "predicted_ms": 43.95269869122314
+    },
+    {
+     "member": 3090,
+     "blocks": "[16,28)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 828.8457891478896,
+     "predicted_ms": 24.809477664432528
+    },
+    {
+     "member": "3090b",
+     "blocks": "[28,40)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 847.8059182781413,
+     "predicted_ms": 24.248003468326573
+    },
+    {
+     "member": 4090,
+     "blocks": "[40,52)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 921.8809511007654,
+     "predicted_ms": 22.33069075050354
+    },
+    {
+     "member": 5080,
+     "blocks": "[52,60)",
+     "held": 8,
+     "head": false,
+     "bandwidth_gbps": 1005.7002025260302,
+     "predicted_ms": 13.663380071281434
+    },
+    {
+     "member": 5090,
+     "blocks": "[60,77)",
+     "held": 17,
+     "head": false,
+     "bandwidth_gbps": 1633.0622513954506,
+     "predicted_ms": 17.825834223368172
+    },
+    {
+     "member": "mac",
+     "blocks": "[77,80)",
+     "held": 3,
+     "head": false,
+     "bandwidth_gbps": 139.5019099483467,
+     "predicted_ms": 36.942107075008394
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 1292,
+    "circuit_step_ms": 3974,
+    "relayed_edges": 5,
+    "all_direct_possible": false,
+    "request_s": 379.6555552742295,
+    "reversed_for_prompts": false
+   },
+   "edges": [
+    {
+     "observer": "a6000",
+     "peer": "qbx6pqa",
+     "took": "23.739752174s"
+    },
+    {
+     "observer": "a6000",
+     "peer": "ihqaq5a",
+     "took": "21.00529704s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 5090,
+     "peer": "ihqaq5a",
+     "took": "22.796706997s"
+    },
+    {
+     "observer": 5090,
+     "peer": "udwwh5a",
+     "at": "217.164.125.5:59158",
+     "took": "3.408934176s"
+    },
+    {
+     "observer": "3090b",
+     "peer": "3fe7dgy",
+     "took": "21.685239119s"
+    },
+    {
+     "observer": "3090b",
+     "peer": "qbx6pqa",
+     "took": "23.246112858s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 4090,
+     "peer": "udwwh5a",
+     "at": "217.164.125.5:59158",
+     "took": "3.524497227s"
+    },
+    {
+     "observer": 4090,
+     "peer": "drv5eoq",
+     "took": "24.613183672s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 3090,
+     "peer": "drv5eoq",
+     "took": "22.805736067s"
+    },
+    {
+     "observer": 3090,
+     "peer": "cxkn5ma",
+     "took": "21.930938957s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 5080,
+     "peer": "nq25xaa",
+     "at": "180.189.55.38:35743",
+     "took": "2.682137539s"
+    },
+    {
+     "observer": 5080,
+     "peer": "3fe7dgy",
+     "at": "94.70.140.194:49608",
+     "took": "3.729585585s"
+    },
+    {
+     "observer": "mac",
+     "peer": "cxkn5ma",
+     "took": "20.489137834s"
+    },
+    {
+     "observer": "mac",
+     "peer": "nq25xaa",
+     "took": "20.446523916s",
+     "reason": "no direct path; relaying"
+    }
+   ],
+   "_session": 1
+  },
+  {
+   "cell": "llama-3.3-70b_k7_pinned_s2",
+   "model": "llama-3.3-70b",
+   "k": 7,
+   "allocation": "pinned",
+   "formed": true,
+   "ready_s": 227,
+   "context": 4096,
+   "concurrency": 4,
+   "temperature": 0.0,
+   "host_flags": [
+    "--drafter",
+    "auto",
+    "--pin-head"
+   ],
+   "warm": {
+    "tokens": 64,
+    "counted_from": "eval_count",
+    "prompt_tokens": 51,
+    "done_reason": 1,
+    "seconds": 83.358,
+    "ttft_s": 14.122,
+    "decode_tok_s": 0.91,
+    "tok_s": 0.77,
+    "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. From its humble beginnings as a small city-state in central Italy to its rise as a vast and complex empire, Rome's history is a rich and fascinating tale of politics, war, culture, and decline.\n\n**",
+    "error": null,
+    "curl_exit": 0,
+    "options": {
+     "num_predict": 64,
+     "temperature": 0.0,
+     "seed": 7
+    }
+   },
+   "runs": [
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 48.523,
+     "ttft_s": 2.953,
+     "decode_tok_s": 1.38,
+     "tok_s": 1.32,
+     "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. From its humble beginnings as a small city-state in central Italy to its rise as a vast and complex empire, Rome's history is a rich and fascinating tale of politics, war, culture, and decline.\n\n**",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 50.461,
+     "ttft_s": 3.93,
+     "decode_tok_s": 1.35,
+     "tok_s": 1.27,
+     "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 53.097,
+     "ttft_s": 3.225,
+     "decode_tok_s": 1.26,
+     "tok_s": 1.21,
+     "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 94.39,
+     "ttft_s": 4.623,
+     "decode_tok_s": 0.7,
+     "tok_s": 0.68,
+     "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. Its history can be divided into several distinct periods, from its founding to its eventual fall.\n\n**The Founding of Rome (753 BCE - 509 BCE)**\n\nAccording to legend, the city of Rome was",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 84.51,
+     "ttft_s": 5.435,
+     "decode_tok_s": 0.8,
+     "tok_s": 0.76,
+     "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. From its humble beginnings as a small city-state in central Italy to its rise as a vast and complex empire, Rome's history is a rich and fascinating tale of politics, war, culture, and decline.\n\n**",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    }
+   ],
+   "tok_s_median": 1.21,
+   "deterministic": false,
+   "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. Its history can be divided into several distinct periods, from its founding to its eventual fall.\n\n**The Founding of Rome (753 BCE - 509 BCE)**\n\nAccording to legend, the city of Rome was",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 78.253,
+     "tokens_total": 64,
+     "aggregate_tok_s": 0.82,
+     "per_client_tok_s": 0.82,
+     "ttft_median_s": 4.813,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     },
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 78.25,
+       "ttft_s": 4.813,
+       "decode_tok_s": 0.86,
+       "tok_s": 0.82,
+       "error": null,
+       "curl_exit": 0
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 94.993,
+     "tokens_total": 256,
+     "aggregate_tok_s": 2.69,
+     "per_client_tok_s": 0.67,
+     "ttft_median_s": 25.768,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     },
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 88.954,
+       "ttft_s": 25.768,
+       "decode_tok_s": 1.0,
+       "tok_s": 0.72,
+       "error": null,
+       "curl_exit": 0
+      },
+      {
+       "client": 1,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 94.989,
+       "ttft_s": 24.677,
+       "decode_tok_s": 0.9,
+       "tok_s": 0.67,
+       "error": null,
+       "curl_exit": 0
+      },
+      {
+       "client": 2,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 90.481,
+       "ttft_s": 27.957,
+       "decode_tok_s": 1.01,
+       "tok_s": 0.71,
+       "error": null,
+       "curl_exit": 0
+      },
+      {
+       "client": 3,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 90.706,
+       "ttft_s": 18.699,
+       "decode_tok_s": 0.87,
+       "tok_s": 0.71,
+       "error": null,
+       "curl_exit": 0
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 135.902917,
+    "bottleneck_node": "[16,19)",
+    "ceiling_tok_s": 7.358193790645421,
+    "circuit_ms": 2049.15834,
+    "compute_ms": 291.5347,
+    "hop_bytes": 14943232,
+    "hops": 8,
+    "in_flight_ms": 1757.62364,
+    "inconsistent": 0,
+    "per_user_tok_s": 0.4880052363352263,
+    "prefill_chunks": 113,
+    "requests": 1,
+    "stages": [
+     {
+      "compute_ms": 43.326012999999996,
+      "node": "[0,16)",
+      "p10_ms": 43.058006000000006,
+      "p90_ms": 43.690615,
+      "tokens": 8
+     },
+     {
+      "compute_ms": 135.902917,
+      "node": "[16,19)",
+      "p10_ms": 105.445583,
+      "p90_ms": 144.571083,
+      "tokens": 8
+     },
+     {
+      "compute_ms": 26.359002999999998,
+      "node": "[19,31)",
+      "p10_ms": 26.077018,
+      "p90_ms": 27.121992000000002,
+      "tokens": 8
+     },
+     {
+      "compute_ms": 25.044578,
+      "node": "[31,43)",
+      "p10_ms": 24.841994,
+      "p90_ms": 25.396734000000002,
+      "tokens": 8
+     },
+     {
+      "compute_ms": 24.66534,
+      "node": "[43,55)",
+      "p10_ms": 24.582145999999998,
+      "p90_ms": 28.920635,
+      "tokens": 8
+     },
+     {
+      "compute_ms": 16.976566,
+      "node": "[55,63)",
+      "p10_ms": 16.595264,
+      "p90_ms": 17.27638,
+      "tokens": 8
+     },
+     {
+      "compute_ms": 19.260283,
+      "node": "[63,80)",
+      "p10_ms": 19.079391,
+      "p90_ms": 19.580064,
+      "tokens": 8
+     }
+    ],
+    "ttft_decode_ms": 2025.775087,
+    "ttft_max_ms": 563428.699682,
+    "ttft_min_ms": 563428.699682,
+    "ttft_ms": 563428.699682,
+    "ttft_prefill_ms": 561402.924595,
+    "ttft_requests": 1,
+    "ttft_series": [
+     {
+      "ms": 563428.699682,
+      "request": "1"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a6000",
+     "blocks": "[0,16)",
+     "held": 16,
+     "head": true,
+     "bandwidth_gbps": 664.1324749491034,
+     "predicted_ms": 44.45443665942383
+    },
+    {
+     "member": "mac",
+     "blocks": "[16,19)",
+     "held": 3,
+     "head": false,
+     "bandwidth_gbps": 139.8968470642374,
+     "predicted_ms": 36.83874732198716
+    },
+    {
+     "member": 3090,
+     "blocks": "[19,31)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 818.512043069498,
+     "predicted_ms": 25.117863590450284
+    },
+    {
+     "member": "3090b",
+     "blocks": "[31,43)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 847.9932902390195,
+     "predicted_ms": 24.2437809420166
+    },
+    {
+     "member": 4090,
+     "blocks": "[43,55)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 1210.2752434834495,
+     "predicted_ms": 17.005346047409052
+    },
+    {
+     "member": 5080,
+     "blocks": "[55,63)",
+     "held": 8,
+     "head": false,
+     "bandwidth_gbps": 887.936894392256,
+     "predicted_ms": 15.51161808756256
+    },
+    {
+     "member": 5090,
+     "blocks": "[63,80)",
+     "held": 17,
+     "head": false,
+     "bandwidth_gbps": 1594.8634223249298,
+     "predicted_ms": 18.252637200996872
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 1334,
+    "circuit_step_ms": 4435,
+    "relayed_edges": 5,
+    "all_direct_possible": false,
+    "request_s": 391.02407359507674,
+    "reversed_for_prompts": false
+   },
+   "edges": [
+    {
+     "observer": "a6000",
+     "peer": "mf5rrqa",
+     "took": "21.036810383s"
+    },
+    {
+     "observer": "a6000",
+     "peer": "vof7ypq",
+     "took": "20.87961235s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 5090,
+     "peer": "vrfow3i",
+     "took": "23.084725244s"
+    },
+    {
+     "observer": 5090,
+     "peer": "ek7ydsa",
+     "at": "217.164.125.5:59781",
+     "took": "3.574960092s"
+    },
+    {
+     "observer": "3090b",
+     "peer": "fhmkmta",
+     "took": "23.260556934s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "3090b",
+     "peer": "2age3ni",
+     "took": "21.808709779s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 4090,
+     "peer": "ek7ydsa",
+     "at": "217.164.125.5:59781",
+     "took": "3.771143555s"
+    },
+    {
+     "observer": 4090,
+     "peer": "l7zzfhi",
+     "took": "22.105651748s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 3090,
+     "peer": "l7zzfhi",
+     "took": "21.952811094s"
+    },
+    {
+     "observer": 3090,
+     "peer": "mf5rrqa",
+     "took": "21.338679515s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 5080,
+     "peer": "vof7ypq",
+     "at": "180.189.55.38:51471",
+     "took": "2.839901169s"
+    },
+    {
+     "observer": 5080,
+     "peer": "fhmkmta",
+     "at": "94.70.140.194:60508",
+     "took": "7.980535638s"
+    },
+    {
+     "observer": "mac",
+     "peer": "2age3ni",
+     "took": "22.38934225s"
+    },
+    {
+     "observer": "mac",
+     "peer": "vrfow3i",
+     "took": "20.740867125s",
+     "reason": "no direct path; relaying"
+    }
+   ],
+   "_session": 2
+  },
+  {
+   "cell": "llama-3.3-70b_k7_pinned_s3",
+   "model": "llama-3.3-70b",
+   "k": 7,
+   "allocation": "pinned",
+   "formed": true,
+   "ready_s": 504,
+   "context": 4096,
+   "concurrency": 4,
+   "temperature": 0.0,
+   "host_flags": [
+    "--drafter",
+    "auto",
+    "--pin-head"
+   ],
+   "warm": {
+    "tokens": 64,
+    "counted_from": "eval_count",
+    "prompt_tokens": 51,
+    "done_reason": 1,
+    "seconds": 91.495,
+    "ttft_s": 14.52,
+    "decode_tok_s": 0.82,
+    "tok_s": 0.7,
+    "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+    "error": null,
+    "curl_exit": 0,
+    "options": {
+     "num_predict": 64,
+     "temperature": 0.0,
+     "seed": 7
+    }
+   },
+   "runs": [
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 60.974,
+     "ttft_s": 3.542,
+     "decode_tok_s": 1.1,
+     "tok_s": 1.05,
+     "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. Its history can be divided into several distinct periods, from its founding to its eventual fall.\n\n**The Founding of Rome (753 BCE - 509 BCE)**\n\nAccording to legend, the city of Rome was",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 53.186,
+     "ttft_s": 3.667,
+     "decode_tok_s": 1.27,
+     "tok_s": 1.2,
+     "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. From its humble beginnings as a small city-state in central Italy to its rise as a vast and complex empire, Rome's history is a rich and fascinating tale of politics, war, culture, and decline.\n\n**",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 59.19,
+     "ttft_s": 4.02,
+     "decode_tok_s": 1.14,
+     "tok_s": 1.08,
+     "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 59.19,
+     "ttft_s": 4.65,
+     "decode_tok_s": 1.16,
+     "tok_s": 1.08,
+     "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 48.881,
+     "ttft_s": 3.993,
+     "decode_tok_s": 1.4,
+     "tok_s": 1.31,
+     "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    }
+   ],
+   "tok_s_median": 1.08,
+   "deterministic": false,
+   "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. From its humble beginnings as a small city-state in central Italy to its rise as a vast and complex empire, Rome's history is a rich and fascinating tale of politics, war, culture, and decline.\n\n**",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 46.212,
+     "tokens_total": 64,
+     "aggregate_tok_s": 1.38,
+     "per_client_tok_s": 1.38,
+     "ttft_median_s": 3.944,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     },
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 46.208,
+       "ttft_s": 3.944,
+       "decode_tok_s": 1.49,
+       "tok_s": 1.39,
+       "error": null,
+       "curl_exit": 0
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 49.878,
+     "tokens_total": 256,
+     "aggregate_tok_s": 5.13,
+     "per_client_tok_s": 1.28,
+     "ttft_median_s": 12.449,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     },
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 44.149,
+       "ttft_s": 3.908,
+       "decode_tok_s": 1.57,
+       "tok_s": 1.45,
+       "error": null,
+       "curl_exit": 0
+      },
+      {
+       "client": 1,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 49.875,
+       "ttft_s": 13.105,
+       "decode_tok_s": 1.71,
+       "tok_s": 1.28,
+       "error": null,
+       "curl_exit": 0
+      },
+      {
+       "client": 2,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 49.161,
+       "ttft_s": 12.449,
+       "decode_tok_s": 1.72,
+       "tok_s": 1.3,
+       "error": null,
+       "curl_exit": 0
+      },
+      {
+       "client": 3,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 48.519,
+       "ttft_s": 11.627,
+       "decode_tok_s": 1.71,
+       "tok_s": 1.32,
+       "error": null,
+       "curl_exit": 0
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 163.09954199999999,
+    "bottleneck_node": "[33,36)",
+    "ceiling_tok_s": 6.131225064997423,
+    "circuit_ms": 2051.749523,
+    "compute_ms": 318.844733,
+    "hop_bytes": 16172032,
+    "hops": 10,
+    "in_flight_ms": 1732.90479,
+    "inconsistent": 0,
+    "per_user_tok_s": 0.48738892773706277,
+    "prefill_chunks": 113,
+    "requests": 1,
+    "stages": [
+     {
+      "compute_ms": 43.269147000000004,
+      "node": "[0,16)",
+      "p10_ms": 42.911116,
+      "p90_ms": 44.511655999999995,
+      "tokens": 10
+     },
+     {
+      "compute_ms": 19.327489,
+      "node": "[16,33)",
+      "p10_ms": 19.085027,
+      "p90_ms": 19.766169,
+      "tokens": 10
+     },
+     {
+      "compute_ms": 163.09954199999999,
+      "node": "[33,36)",
+      "p10_ms": 126.32037500000001,
+      "p90_ms": 187.365625,
+      "tokens": 10
+     },
+     {
+      "compute_ms": 16.958997,
+      "node": "[36,44)",
+      "p10_ms": 16.695041,
+      "p90_ms": 17.491296,
+      "tokens": 10
+     },
+     {
+      "compute_ms": 24.479841,
+      "node": "[44,56)",
+      "p10_ms": 23.915974,
+      "p90_ms": 25.601089,
+      "tokens": 10
+     },
+     {
+      "compute_ms": 25.079193,
+      "node": "[56,68)",
+      "p10_ms": 24.908604,
+      "p90_ms": 25.243342,
+      "tokens": 10
+     },
+     {
+      "compute_ms": 26.630523999999998,
+      "node": "[68,80)",
+      "p10_ms": 26.28669,
+      "p90_ms": 27.180011,
+      "tokens": 10
+     }
+    ],
+    "ttft_decode_ms": 2051.749523,
+    "ttft_max_ms": 440381.01153,
+    "ttft_min_ms": 440381.01153,
+    "ttft_ms": 440381.01153,
+    "ttft_prefill_ms": 438329.262007,
+    "ttft_requests": 1,
+    "ttft_series": [
+     {
+      "ms": 440381.01153,
+      "request": "1"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a6000",
+     "blocks": "[0,16)",
+     "held": 16,
+     "head": true,
+     "bandwidth_gbps": 645.0597726398555,
+     "predicted_ms": 45.76472195593262
+    },
+    {
+     "member": 5090,
+     "blocks": "[16,33)",
+     "held": 17,
+     "head": false,
+     "bandwidth_gbps": 1658.1545664698708,
+     "predicted_ms": 17.55625338273049
+    },
+    {
+     "member": "mac",
+     "blocks": "[33,36)",
+     "held": 3,
+     "head": false,
+     "bandwidth_gbps": 139.76871229307562,
+     "predicted_ms": 36.87325757751466
+    },
+    {
+     "member": 5080,
+     "blocks": "[36,44)",
+     "held": 8,
+     "head": false,
+     "bandwidth_gbps": 812.7861404052384,
+     "predicted_ms": 16.889144060340886
+    },
+    {
+     "member": 4090,
+     "blocks": "[44,56)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 945.0932239518042,
+     "predicted_ms": 21.764203912593846
+    },
+    {
+     "member": "3090b",
+     "blocks": "[56,68)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 844.742422232767,
+     "predicted_ms": 24.335882691837316
+    },
+    {
+     "member": 3090,
+     "blocks": "[68,80)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 778.4274094261888,
+     "predicted_ms": 26.41464452139664
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 1440,
+    "circuit_step_ms": 4559,
+    "relayed_edges": 6,
+    "all_direct_possible": false,
+    "request_s": 419.0673345642229,
+    "reversed_for_prompts": false
+   },
+   "edges": [
+    {
+     "observer": "a6000",
+     "peer": "giafqpa",
+     "took": "21.628313975s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "a6000",
+     "peer": "3awqt6q",
+     "took": "22.92034758s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 5090,
+     "peer": "cyzklaq",
+     "took": "20.510758929s"
+    },
+    {
+     "observer": 5090,
+     "peer": "phmdoua",
+     "took": "20.982431472s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "3090b",
+     "peer": "3awqt6q",
+     "took": "22.919920686s"
+    },
+    {
+     "observer": "3090b",
+     "peer": "x5oomha",
+     "took": "21.99947772s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 4090,
+     "peer": "wesfvcq",
+     "took": "24.269623762s"
+    },
+    {
+     "observer": 4090,
+     "peer": "rxclylq",
+     "at": "217.164.125.5:44758",
+     "took": "3.634285119s"
+    },
+    {
+     "observer": 3090,
+     "peer": "phmdoua",
+     "took": "21.599309209s"
+    },
+    {
+     "observer": 3090,
+     "peer": "wesfvcq",
+     "took": "23.110922933s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 5080,
+     "peer": "x5oomha",
+     "at": "94.70.140.194:46016",
+     "took": "3.721725322s"
+    },
+    {
+     "observer": 5080,
+     "peer": "cyzklaq",
+     "took": "22.344838746s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "mac",
+     "peer": "rxclylq",
+     "took": "20.723635208s"
+    },
+    {
+     "observer": "mac",
+     "peer": "giafqpa",
+     "took": "21.008646417s",
+     "reason": "no direct path; relaying"
+    }
+   ],
+   "_session": 3
+  },
+  {
+   "cell": "llama-3.3-70b_k7_pinned_s4",
+   "model": "llama-3.3-70b",
+   "k": 7,
+   "allocation": "pinned",
+   "formed": true,
+   "ready_s": 493,
+   "context": 4096,
+   "concurrency": 4,
+   "temperature": 0.0,
+   "host_flags": [
+    "--drafter",
+    "auto",
+    "--pin-head"
+   ],
+   "warm": {
+    "tokens": 64,
+    "counted_from": "eval_count",
+    "prompt_tokens": 51,
+    "done_reason": 1,
+    "seconds": 76.231,
+    "ttft_s": 16.784,
+    "decode_tok_s": 1.06,
+    "tok_s": 0.84,
+    "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+    "error": null,
+    "curl_exit": 0,
+    "options": {
+     "num_predict": 64,
+     "temperature": 0.0,
+     "seed": 7
+    }
+   },
+   "runs": [
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 49.91,
+     "ttft_s": 3.072,
+     "decode_tok_s": 1.35,
+     "tok_s": 1.28,
+     "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. Its history can be divided into several distinct periods, from its founding to its eventual fall.\n\n**The Founding of Rome (753 BCE - 509 BCE)**\n\nAccording to legend, the city of Rome was",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 44.307,
+     "ttft_s": 3.1,
+     "decode_tok_s": 1.53,
+     "tok_s": 1.44,
+     "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. Its history can be divided into several distinct periods, from its founding to its eventual fall.\n\n**The Founding of Rome (753 BCE - 509 BCE)**\n\nAccording to legend, the city of Rome was",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 56.528,
+     "ttft_s": 4.631,
+     "decode_tok_s": 1.21,
+     "tok_s": 1.13,
+     "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. Its history can be divided into several distinct periods, from its founding to its eventual fall.\n\n**The Founding of Rome (753 BCE - 509 BCE)**\n\nAccording to legend, the city of Rome was",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 43.676,
+     "ttft_s": 4.182,
+     "decode_tok_s": 1.6,
+     "tok_s": 1.47,
+     "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 47.751,
+     "ttft_s": 3.899,
+     "decode_tok_s": 1.44,
+     "tok_s": 1.34,
+     "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    }
+   ],
+   "tok_s_median": 1.34,
+   "deterministic": false,
+   "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 53.52,
+     "tokens_total": 64,
+     "aggregate_tok_s": 1.2,
+     "per_client_tok_s": 1.2,
+     "ttft_median_s": 6.319,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     },
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 53.517,
+       "ttft_s": 6.319,
+       "decode_tok_s": 1.33,
+       "tok_s": 1.2,
+       "error": null,
+       "curl_exit": 0
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 4,
+     "clients": 4,
+     "wall_s": 83.15,
+     "tokens_total": 256,
+     "aggregate_tok_s": 3.08,
+     "per_client_tok_s": 0.77,
+     "ttft_median_s": 28.681,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     },
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 83.147,
+       "ttft_s": 31.572,
+       "decode_tok_s": 1.22,
+       "tok_s": 0.77,
+       "error": null,
+       "curl_exit": 0
+      },
+      {
+       "client": 1,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 81.964,
+       "ttft_s": 28.681,
+       "decode_tok_s": 1.18,
+       "tok_s": 0.78,
+       "error": null,
+       "curl_exit": 0
+      },
+      {
+       "client": 2,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 64.441,
+       "ttft_s": 4.879,
+       "decode_tok_s": 1.06,
+       "tok_s": 0.99,
+       "error": null,
+       "curl_exit": 0
+      },
+      {
+       "client": 3,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 79.37,
+       "ttft_s": 27.005,
+       "decode_tok_s": 1.2,
+       "tok_s": 0.81,
+       "error": null,
+       "curl_exit": 0
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 172.35225000000003,
+    "bottleneck_node": "[76,80)",
+    "ceiling_tok_s": 5.802071049261034,
+    "circuit_ms": 1777.864804,
+    "compute_ms": 325.26253199999996,
+    "hop_bytes": 15729664,
+    "hops": 4,
+    "in_flight_ms": 1452.602272,
+    "inconsistent": 0,
+    "per_user_tok_s": 0.5624724657072406,
+    "prefill_chunks": 113,
+    "requests": 1,
+    "stages": [
+     {
+      "compute_ms": 40.839789,
+      "node": "[0,15)",
+      "p10_ms": 40.612726,
+      "p90_ms": 41.080895,
+      "tokens": 4
+     },
+     {
+      "compute_ms": 26.288904,
+      "node": "[15,27)",
+      "p10_ms": 26.149466999999998,
+      "p90_ms": 26.477473,
+      "tokens": 4
+     },
+     {
+      "compute_ms": 25.160083,
+      "node": "[27,39)",
+      "p10_ms": 24.894028,
+      "p90_ms": 25.190669999999997,
+      "tokens": 4
+     },
+     {
+      "compute_ms": 24.562759,
+      "node": "[39,51)",
+      "p10_ms": 24.459858,
+      "p90_ms": 24.899635,
+      "tokens": 4
+     },
+     {
+      "compute_ms": 16.96632,
+      "node": "[51,59)",
+      "p10_ms": 16.920996000000002,
+      "p90_ms": 17.030213,
+      "tokens": 4
+     },
+     {
+      "compute_ms": 19.092426999999997,
+      "node": "[59,76)",
+      "p10_ms": 19.039888,
+      "p90_ms": 19.376585000000002,
+      "tokens": 4
+     },
+     {
+      "compute_ms": 172.35225000000003,
+      "node": "[76,80)",
+      "p10_ms": 171.23970799999998,
+      "p90_ms": 174.309834,
+      "tokens": 4
+     }
+    ],
+    "ttft_decode_ms": 1777.864804,
+    "ttft_max_ms": 425797.52899300004,
+    "ttft_min_ms": 425797.52899300004,
+    "ttft_ms": 425797.52899300004,
+    "ttft_prefill_ms": 424019.66418900003,
+    "ttft_requests": 1,
+    "ttft_series": [
+     {
+      "ms": 425797.52899300004,
+      "request": "1"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a6000",
+     "blocks": "[0,15)",
+     "held": 15,
+     "head": true,
+     "bandwidth_gbps": 593.158113644781,
+     "predicted_ms": 46.88494047366905
+    },
+    {
+     "member": 3090,
+     "blocks": "[15,27)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 812.0367250422951,
+     "predicted_ms": 25.31952912244033
+    },
+    {
+     "member": "3090b",
+     "blocks": "[27,39)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 859.7793405061897,
+     "predicted_ms": 23.911061714393618
+    },
+    {
+     "member": 4090,
+     "blocks": "[39,51)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 930.4221792456813,
+     "predicted_ms": 22.126412953083037
+    },
+    {
+     "member": 5080,
+     "blocks": "[51,59)",
+     "held": 8,
+     "head": false,
+     "bandwidth_gbps": 817.8329102277305,
+     "predicted_ms": 16.78621541479492
+    },
+    {
+     "member": 5090,
+     "blocks": "[59,76)",
+     "held": 17,
+     "head": false,
+     "bandwidth_gbps": 1659.6023163607194,
+     "predicted_ms": 17.541440357244014
+    },
+    {
+     "member": "mac",
+     "blocks": "[76,80)",
+     "held": 4,
+     "head": false,
+     "bandwidth_gbps": 141.02194426514214,
+     "predicted_ms": 48.680103781890885
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 1298,
+    "circuit_step_ms": 4100,
+    "relayed_edges": 5,
+    "all_direct_possible": false,
+    "request_s": 385.6511405865209,
+    "reversed_for_prompts": false
+   },
+   "edges": [
+    {
+     "observer": "a6000",
+     "peer": "7lmaedq",
+     "took": "22.851169464s"
+    },
+    {
+     "observer": "a6000",
+     "peer": "gkcpata",
+     "took": "21.038966442s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 5090,
+     "peer": "gkcpata",
+     "took": "22.931697146s"
+    },
+    {
+     "observer": 5090,
+     "peer": "lx7gdea",
+     "at": "217.164.125.5:41565",
+     "took": "3.617224159s"
+    },
+    {
+     "observer": "3090b",
+     "peer": "5w2eiba",
+     "took": "21.700353365s"
+    },
+    {
+     "observer": "3090b",
+     "peer": "7lmaedq",
+     "took": "22.589675989s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 4090,
+     "peer": "lx7gdea",
+     "at": "217.164.125.5:41565",
+     "took": "3.528917303s"
+    },
+    {
+     "observer": 4090,
+     "peer": "6wwrxay",
+     "took": "24.638021839s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 3090,
+     "peer": "6wwrxay",
+     "took": "22.205656896s"
+    },
+    {
+     "observer": 3090,
+     "peer": "mrsj35q",
+     "took": "21.588885347s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 5080,
+     "peer": "4qbnmja",
+     "at": "180.189.55.38:51143",
+     "took": "2.698781995s"
+    },
+    {
+     "observer": 5080,
+     "peer": "5w2eiba",
+     "at": "94.70.140.194:51801",
+     "took": "3.531166463s"
+    },
+    {
+     "observer": "mac",
+     "peer": "mrsj35q",
+     "took": "20.740568667s"
+    },
+    {
+     "observer": "mac",
+     "peer": "4qbnmja",
+     "took": "20.405226625s",
+     "reason": "no direct path; relaying"
+    }
+   ],
+   "_session": 4
+  },
+  {
+   "cell": "llama-3.3-70b_k7_pinned_s5",
+   "model": "llama-3.3-70b",
+   "k": 7,
+   "allocation": "pinned",
+   "formed": true,
+   "ready_s": 496,
+   "context": 4096,
+   "concurrency": 4,
+   "temperature": 0.0,
+   "host_flags": [
+    "--drafter",
+    "auto",
+    "--pin-head"
+   ],
+   "warm": {
+    "tokens": 64,
+    "counted_from": "eval_count",
+    "prompt_tokens": 51,
+    "done_reason": 1,
+    "seconds": 234.569,
+    "ttft_s": 45.638,
+    "decode_tok_s": 0.33,
+    "tok_s": 0.27,
+    "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+    "error": null,
+    "curl_exit": 0,
+    "options": {
+     "num_predict": 64,
+     "temperature": 0.0,
+     "seed": 7
+    }
+   },
+   "runs": [
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 88.246,
+     "ttft_s": 5.336,
+     "decode_tok_s": 0.76,
+     "tok_s": 0.73,
+     "text": "The Roman Empire was one of the most powerful and influential civilizations in human history, spanning over 12 centuries. Its history can be divided into several distinct periods, from its founding to its eventual fall.\n\n**The Founding of Rome (753 BCE - 509 BCE)**\n\nAccording to legend, the city of Rome was",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 67.92,
+     "ttft_s": 4.734,
+     "decode_tok_s": 1.0,
+     "tok_s": 0.94,
+     "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 69.472,
+     "ttft_s": 5.219,
+     "decode_tok_s": 0.98,
+     "tok_s": 0.92,
+     "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 69.055,
+     "ttft_s": 5.533,
+     "decode_tok_s": 0.99,
+     "tok_s": 0.93,
+     "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    },
+    {
+     "tokens": 64,
+     "counted_from": "eval_count",
+     "prompt_tokens": 51,
+     "done_reason": 1,
+     "seconds": 56.619,
+     "ttft_s": 5.392,
+     "decode_tok_s": 1.23,
+     "tok_s": 1.13,
+     "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+     "error": null,
+     "curl_exit": 0,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     }
+    }
+   ],
+   "tok_s_median": 0.93,
+   "deterministic": false,
+   "text": "The Roman Empire, one of the most influential and powerful civilizations in human history, spanned over 12 centuries, from its founding in 753 BCE to its fall in 476 CE. The empire's history can be divided into several distinct periods, each marked by significant events, figures, and transformations.\n\n**The Roman",
+   "loads": [
+    {
+     "concurrency": 1,
+     "clients_ok": 1,
+     "clients": 1,
+     "wall_s": 53.747,
+     "tokens_total": 64,
+     "aggregate_tok_s": 1.19,
+     "per_client_tok_s": 1.19,
+     "ttft_median_s": 5.414,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     },
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 64,
+       "counted_from": "eval_count",
+       "prompt_tokens": 51,
+       "done_reason": 1,
+       "seconds": 53.744,
+       "ttft_s": 5.414,
+       "decode_tok_s": 1.3,
+       "tok_s": 1.19,
+       "error": null,
+       "curl_exit": 0
+      }
+     ]
+    },
+    {
+     "concurrency": 4,
+     "clients_ok": 2,
+     "clients": 4,
+     "wall_s": 20.328,
+     "tokens_total": 24,
+     "aggregate_tok_s": 1.18,
+     "per_client_tok_s": 0.59,
+     "ttft_median_s": 20.174,
+     "options": {
+      "num_predict": 64,
+      "temperature": 0.0,
+      "seed": 7
+     },
+     "per_client": [
+      {
+       "client": 0,
+       "tokens": 0,
+       "counted_from": "stream",
+       "prompt_tokens": null,
+       "done_reason": null,
+       "seconds": 20.325,
+       "ttft_s": null,
+       "decode_tok_s": null,
+       "tok_s": 0.0,
+       "error": null,
+       "curl_exit": 52
+      },
+      {
+       "client": 1,
+       "tokens": 16,
+       "counted_from": "stream",
+       "prompt_tokens": null,
+       "done_reason": null,
+       "seconds": 20.325,
+       "ttft_s": 12.498,
+       "decode_tok_s": 1.92,
+       "tok_s": 0.79,
+       "error": null,
+       "curl_exit": 18
+      },
+      {
+       "client": 2,
+       "tokens": 8,
+       "counted_from": "stream",
+       "prompt_tokens": null,
+       "done_reason": null,
+       "seconds": 20.323,
+       "ttft_s": 20.174,
+       "decode_tok_s": 46.81,
+       "tok_s": 0.39,
+       "error": null,
+       "curl_exit": 18
+      },
+      {
+       "client": 3,
+       "tokens": 0,
+       "counted_from": "stream",
+       "prompt_tokens": null,
+       "done_reason": null,
+       "seconds": 20.322,
+       "ttft_s": null,
+       "decode_tok_s": null,
+       "tok_s": 0.0,
+       "error": null,
+       "curl_exit": 52
+      }
+     ]
+    }
+   ],
+   "circuit": {
+    "bottleneck_ms": 150.607875,
+    "bottleneck_node": "[16,19)",
+    "ceiling_tok_s": 6.639759043144324,
+    "circuit_ms": 2644.737633,
+    "compute_ms": 307.303779,
+    "hop_bytes": 11011072,
+    "hops": 8,
+    "in_flight_ms": 2337.433854,
+    "inconsistent": 0,
+    "per_user_tok_s": 0.37810933966469557,
+    "prefill_chunks": 112,
+    "requests": 1,
+    "stages": [
+     {
+      "compute_ms": 43.520955,
+      "node": "[0,16)",
+      "p10_ms": 43.04468,
+      "p90_ms": 46.416901,
+      "tokens": 8
+     },
+     {
+      "compute_ms": 150.607875,
+      "node": "[16,19)",
+      "p10_ms": 99.698708,
+      "p90_ms": 153.053459,
+      "tokens": 8
+     },
+     {
+      "compute_ms": 19.417634,
+      "node": "[19,36)",
+      "p10_ms": 19.072904,
+      "p90_ms": 19.681932,
+      "tokens": 8
+     },
+     {
+      "compute_ms": 25.098703999999998,
+      "node": "[36,48)",
+      "p10_ms": 24.930312999999998,
+      "p90_ms": 25.892866,
+      "tokens": 8
+     },
+     {
+      "compute_ms": 27.329374,
+      "node": "[48,60)",
+      "p10_ms": 26.75743,
+      "p90_ms": 46.49254,
+      "tokens": 8
+     },
+     {
+      "compute_ms": 24.569627999999998,
+      "node": "[60,72)",
+      "p10_ms": 24.117234,
+      "p90_ms": 28.076995,
+      "tokens": 8
+     },
+     {
+      "compute_ms": 16.759609,
+      "node": "[72,80)",
+      "p10_ms": 16.582554,
+      "p90_ms": 17.096635,
+      "tokens": 8
+     }
+    ],
+    "ttft_decode_ms": 4710.435836000001,
+    "ttft_max_ms": 628179.4946720001,
+    "ttft_min_ms": 628179.4946720001,
+    "ttft_ms": 628179.4946720001,
+    "ttft_prefill_ms": 623469.058836,
+    "ttft_requests": 1,
+    "ttft_series": [
+     {
+      "ms": 628179.4946720001,
+      "request": "1"
+     }
+    ],
+    "ttft_unsound": 0
+   },
+   "stages": [
+    {
+     "member": "a6000",
+     "blocks": "[0,16)",
+     "held": 16,
+     "head": true,
+     "bandwidth_gbps": 618.2250825685829,
+     "predicted_ms": 47.75056482800293
+    },
+    {
+     "member": "mac",
+     "blocks": "[16,19)",
+     "held": 3,
+     "head": false,
+     "bandwidth_gbps": 140.08678192705628,
+     "predicted_ms": 36.79006022472381
+    },
+    {
+     "member": 5090,
+     "blocks": "[19,36)",
+     "held": 17,
+     "head": false,
+     "bandwidth_gbps": 1639.7607385698955,
+     "predicted_ms": 17.752940801350594
+    },
+    {
+     "member": "3090b",
+     "blocks": "[36,48)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 837.7982321201073,
+     "predicted_ms": 24.537278304958345
+    },
+    {
+     "member": 3090,
+     "blocks": "[48,60)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 656.8590334796296,
+     "predicted_ms": 31.292275554553992
+    },
+    {
+     "member": 4090,
+     "blocks": "[60,72)",
+     "held": 12,
+     "head": false,
+     "bandwidth_gbps": 822.2676358426511,
+     "predicted_ms": 25.007657106235506
+    },
+    {
+     "member": 5080,
+     "blocks": "[72,80)",
+     "held": 8,
+     "head": false,
+     "bandwidth_gbps": 979.528730429303,
+     "predicted_ms": 14.022531175308227
+    }
+   ],
+   "ordering": {
+    "by": "latency",
+    "circuit_latency_ms": 1445,
+    "circuit_step_ms": 4529,
+    "relayed_edges": 6,
+    "all_direct_possible": false,
+    "request_s": 422.31809182257706,
+    "reversed_for_prompts": false
+   },
+   "edges": [
+    {
+     "observer": "a6000",
+     "peer": "oh7mu7a",
+     "took": "21.003421959s"
+    },
+    {
+     "observer": "a6000",
+     "peer": "zhoiisa",
+     "took": "21.362091218s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 5090,
+     "peer": "5cyym2a",
+     "took": "22.011225264s"
+    },
+    {
+     "observer": 5090,
+     "peer": "oh7mu7a",
+     "took": "20.692967439s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "3090b",
+     "peer": "nnfmuei",
+     "took": "22.389876429s"
+    },
+    {
+     "observer": "3090b",
+     "peer": "7rcvdhi",
+     "took": "21.6240111s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 4090,
+     "peer": "zhoiisa",
+     "at": "217.164.125.5:34948",
+     "took": "3.643348049s"
+    },
+    {
+     "observer": 4090,
+     "peer": "nnfmuei",
+     "took": "24.035451954s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 3090,
+     "peer": "zp36f5a",
+     "took": "21.908210689s"
+    },
+    {
+     "observer": 3090,
+     "peer": "5cyym2a",
+     "took": "22.182667486s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": 5080,
+     "peer": "2j73wzi",
+     "took": "22.292902594s"
+    },
+    {
+     "observer": 5080,
+     "peer": "zp36f5a",
+     "at": "94.70.140.194:48104",
+     "took": "3.580143639s"
+    },
+    {
+     "observer": "mac",
+     "peer": "7rcvdhi",
+     "took": "21.003525291s",
+     "reason": "no direct path; relaying"
+    },
+    {
+     "observer": "mac",
+     "peer": "2j73wzi",
+     "took": "20.486169833s",
+     "reason": "no direct path; relaying"
+    }
+   ],
+   "_session": 5
+  }
+ ]
+}

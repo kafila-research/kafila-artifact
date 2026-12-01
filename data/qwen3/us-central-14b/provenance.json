@@ -1,0 +1,70 @@
+{
+ "started": "2026-09-07T18:41:08+10:00",
+ "product": {
+  "commit": "fb4039568974adb6732325ff211d26984766062d",
+  "clean": true
+ },
+ "harness": {
+  "commit": "99d020e1f5fa94321bf078a21ae15b84e46927d8",
+  "clean": false
+ },
+ "rendezvous": "34.123.90.129:443",
+ "fleet": [
+  {
+   "name": "a100-dm3",
+   "ssh": "cl251",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep"
+  },
+  {
+   "name": "rtx5090-us",
+   "ssh": "cl031",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep"
+  },
+  {
+   "name": "rtx3090-il",
+   "ssh": "cl004",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep"
+  },
+  {
+   "name": "a6000-kc1",
+   "ssh": "cl246",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep"
+  },
+  {
+   "name": "a6000-kc2",
+   "ssh": "cl247",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep"
+  }
+ ],
+ "models": [
+  "qwen3-14b"
+ ],
+ "allocations": [
+  "even",
+  "memory",
+  "planner",
+  "pinned",
+  "counted"
+ ],
+ "concurrency": 4,
+ "context": null,
+ "loads": [
+  1,
+  4
+ ],
+ "tokens": 64,
+ "repeats": 5,
+ "prompt": "The capital of France is",
+ "sessions": 5,
+ "weights": "bf16, unquantized"
+}

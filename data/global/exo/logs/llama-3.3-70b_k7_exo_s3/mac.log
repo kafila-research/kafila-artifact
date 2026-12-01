@@ -1,0 +1,58 @@
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+/Users/user/kafila-tierb2-run/mac/exo-env/lib/python3.12/site-packages/google/protobuf/runtime_version.py:112: UserWarning: Protobuf gencode version 5.27.2 is older than the runtime version 5.28.1 at node_service.proto. Please avoid checked-in Protobuf gencode that can be obsolete.
+  warnings.warn(
+Selected inference engine: tinygrad
+[93m
+  _____  _____  
+ / _ \ \/ / _ \ 
+|  __/>  < (_) |
+ \___/_/\_\___/ 
+    [0m
+Detected system: Apple Silicon Mac
+Inference engine name after selection: tinygrad
+Using inference engine: TinygradDynamicShardInferenceEngine with shard downloader: SingletonShardDownloader
+Chat interface started:
+ - ]8;;http://10.12.247.40:52415\http://10.12.247.40:52415]8;;\
+ - ]8;;http://127.0.0.1:52415\http://127.0.0.1:52415]8;;\
+ChatGPT API endpoint served at:
+ - ]8;;http://10.12.247.40:52415/v1/chat/completions\http://10.12.247.40:52415/v1/chat/completions]8;;\
+ - ]8;;http://127.0.0.1:52415/v1/chat/completions\http://127.0.0.1:52415/v1/chat/completions]8;;\
+has_read=True, has_write=True
+  0%|                                                   | 0/724 [00:00<?, ?it/s]ram used:  0.00 GB, layers.0.attention.wq.weight                      :   0%| | ram used:  0.00 GB, layers.5.ffn_norm.weight                          :   7%| | ram used: 13.69 GB, freqs_cis                                         : 100%|█| 
+loaded weights in 8409.91 ms, 13.69 GB loaded at 1.63 GB/s
+Error collecting topology from 5080: 
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/user/kafila-tierb2-run/mac/ex-exo/exo/networking/grpc/grpc_peer_handle.py", line 180, in collect_topology
+    response = await self.stub.CollectTopology(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/kafila-tierb2-run/mac/exo-env/lib/python3.12/site-packages/grpc/aio/_call.py", line 308, in __await__
+    response = yield from self._call_response
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/user/kafila-tierb2-run/mac/ex-exo/exo/orchestration/node.py", line 563, in collect_topology
+    other_topology = await asyncio.wait_for(peer.collect_topology(visited, max_depth=max_depth - 1), timeout=5.0)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 519, in wait_for
+    async with timeouts.timeout(timeout):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/timeouts.py", line 115, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+Task exception was never retrieved
+future: <Task finished name='Task-15394' coro=<Node.forward_tensor() done, defined at /Users/user/kafila-tierb2-run/mac/ex-exo/exo/orchestration/node.py:432> exception=IndexError('list index out of range')>
+Traceback (most recent call last):
+  File "/Users/user/kafila-tierb2-run/mac/ex-exo/exo/orchestration/node.py", line 442, in forward_tensor
+    next_shard = self.get_current_shard(base_shard, target_index)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/kafila-tierb2-run/mac/ex-exo/exo/orchestration/node.py", line 468, in get_current_shard
+    return shards[index]
+           ~~~~~~^^^^^^^
+IndexError: list index out of range

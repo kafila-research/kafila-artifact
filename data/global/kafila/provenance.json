@@ -1,0 +1,190 @@
+{
+ "started": "2026-11-30T18:50:49+11:00",
+ "product": {
+  "commit": "3fc792ceeddd7bf9578f079af8d531b2acde9d54",
+  "clean": true
+ },
+ "harness": {
+  "commit": "c7a8d58e63d910b76053da18e72ad88761ea396b",
+  "clean": false
+ },
+ "rendezvous": "34.129.114.53:19400",
+ "fleet": [
+  {
+   "name": "a6000",
+   "ssh": "tierb2-a6000",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep",
+   "layout": "bundle=/root/kafila-3fc7"
+  },
+  {
+   "name": "5090",
+   "ssh": "tierb2-5090",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep",
+   "layout": "bundle=/root/kafila-3fc7"
+  },
+  {
+   "name": "3090b",
+   "ssh": "tierb2-3090b",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep",
+   "layout": "bundle=/root/kafila-3fc7"
+  },
+  {
+   "name": "4090",
+   "ssh": "tierb2-4090",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep",
+   "layout": "bundle=/root/kafila-3fc7"
+  },
+  {
+   "name": "3090",
+   "ssh": "tierb2-3090",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep",
+   "layout": "bundle=/root/kafila-3fc7"
+  },
+  {
+   "name": "5080",
+   "ssh": "tierb2-5080",
+   "serve": "9300",
+   "ring": "9301",
+   "store": "/root/sweep",
+   "layout": "bundle=/root/kafila-3fc7"
+  },
+  {
+   "name": "mac",
+   "ssh": "LOCAL",
+   "serve": "9400",
+   "ring": "9401",
+   "store": "/Users/user/kafila-tierb2-run/mac/kafila-sweep",
+   "layout": "tree=/Users/user/kafila-tierc-run/kafila-tpds-build"
+  }
+ ],
+ "models": [
+  "llama-3.3-70b"
+ ],
+ "allocations": [
+  "all"
+ ],
+ "concurrency": 4,
+ "context": 4096,
+ "loads": [
+  1,
+  4
+ ],
+ "tokens": 64,
+ "repeats": 5,
+ "prompt": "Write a detailed history of the Roman Empire, from its founding to its fall.",
+ "sessions": 5,
+ "temperatures": [
+  0.0
+ ],
+ "seed": 7,
+ "temperatures_raw": [
+  "0"
+ ],
+ "drafter": "auto",
+ "host_flags": null,
+ "profiles": null,
+ "machine_flags": {
+  "mac": [
+   "--share=balanced"
+  ]
+ },
+ "chat_template": {
+  "llama-3.2-1b": "unsloth/Llama-3.2-1B-Instruct",
+  "llama-3.3-70b": "unsloth/Llama-3.3-70B-Instruct"
+ },
+ "prompt_sent": {
+  "llama-3.3-70b": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n\n<|eot_id|><|start_header_id|>user<|end_header_id|>\n\nWrite a detailed history of the Roman Empire, from its founding to its fall.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n"
+ },
+ "rounds": [
+  {
+   "session": 1,
+   "started": "2026-11-30T20:42:53+11:00"
+  },
+  {
+   "session": 2,
+   "started": "2026-11-30T20:44:20+11:00"
+  },
+  {
+   "session": 3,
+   "started": "2026-11-30T20:45:49+11:00"
+  },
+  {
+   "session": 4,
+   "started": "2026-11-30T20:47:14+11:00"
+  },
+  {
+   "session": 5,
+   "started": "2026-11-30T20:48:43+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-11-30T21:16:29+11:00"
+  },
+  {
+   "session": 2,
+   "started": "2026-11-30T21:52:06+11:00"
+  },
+  {
+   "session": 3,
+   "started": "2026-11-30T22:44:43+11:00"
+  },
+  {
+   "session": 4,
+   "started": "2026-11-30T23:27:05+11:00"
+  },
+  {
+   "session": 5,
+   "started": "2026-11-30T23:44:31+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-12-01T00:03:10+11:00"
+  },
+  {
+   "session": 2,
+   "started": "2026-12-01T00:32:43+11:00"
+  },
+  {
+   "session": 3,
+   "started": "2026-12-01T00:48:43+11:00"
+  },
+  {
+   "session": 4,
+   "started": "2026-12-01T01:07:21+11:00"
+  },
+  {
+   "session": 5,
+   "started": "2026-12-01T01:25:33+11:00"
+  },
+  {
+   "session": 1,
+   "started": "2026-12-01T01:59:04+11:00"
+  },
+  {
+   "session": 2,
+   "started": "2026-12-01T02:39:11+11:00"
+  },
+  {
+   "session": 3,
+   "started": "2026-12-01T03:06:21+11:00"
+  },
+  {
+   "session": 4,
+   "started": "2026-12-01T03:29:03+11:00"
+  },
+  {
+   "session": 5,
+   "started": "2026-12-01T03:53:56+11:00"
+  }
+ ]
+}
