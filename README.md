@@ -22,6 +22,12 @@ data/
   global/          results from the Global fleet for Kafila, Petals and exo
 ```
 
+Both Kafila snapshots carry one change made after the experiments:
+`x/cluster/session/partition.go` now gives spare blocks to the fastest stages
+instead of to the earliest stages in ring order. This keeps the bottleneck and
+lowers the total compute per trip. None of the recorded planner sessions had
+spare blocks at the chosen bound, so the recorded results are unaffected.
+
 Each result folder holds one JSON file per session
 (`<model>_k<members>_<division>_s<n>.json`), a trace per session, the logs of
 every machine, and a `provenance.json` with the commits and settings used.

@@ -282,3 +282,87 @@ func TestAMemoryLimitCanMakeItInfeasible(t *testing.T) {
 		t.Fatal("28 blocks were divided between two machines that can hold three each")
 	}
 }
+
+// Among the divisions that reach the best bottleneck, the exact algorithm must
+// return one with the lowest total compute per trip: spare blocks go to the
+// fastest stages, wherever they sit in the ring.
+func TestSpareBlocksGoToTheFastestStages(t *testing.T) {
+	r := rand.New(rand.NewSource(20261210))
+
+	for trial := range 400 {
+		n := 2 + r.Intn(4)
+		blocks := n + r.Intn(16)
+		caps := randomCaps(r, n, blocks)
+
+		got, ok := Partition(blocks, caps)
+		if !ok {
+			continue
+		}
+		best := Bottleneck(got, caps)
+
+		// Exhaustively, the least total compute among divisions no slower than
+		// the bottleneck the algorithm reached.
+		total := func(sizes []int) float64 {
+			t := 0.0
+			for i, c := range sizes {
+				t += fixed(i, caps[i]) + float64(c)*caps[i].PerBlock
+			}
+			return t
+		}
+		least := -1.0
+		var walk func(at, left int, acc []int)
+		walk = func(at, left int, acc []int) {
+			if at == n-1 {
+				if left < 1 {
+					return
+				}
+				if m := limit(at, caps[at]); m > 0 && left > m || m < 0 {
+					return
+				}
+				sizes := append(append([]int{}, acc...), left)
+				if Bottleneck(sizes, caps) <= best*(1+1e-9) {
+					if t := total(sizes); least < 0 || t < least {
+						least = t
+					}
+				}
+				return
+			}
+			top := left - (n - at - 1)
+			if m := limit(at, caps[at]); m > 0 && top > m {
+				top = m
+			} else if m < 0 {
+				return
+			}
+			for c := 1; c <= top; c++ {
+				walk(at+1, left-c, append(acc, c))
+			}
+		}
+		walk(0, blocks, nil)
+
+		if least >= 0 && total(got) > least*(1+1e-9) {
+			t.Fatalf("trial %d: total compute %.6f, but %.6f is reachable at the same bottleneck %.6f\n  got  %v\n  caps %+v",
+				trial, total(got), least, best, got, caps)
+		}
+	}
+}
+
+// A slow machine first in the ring must not take spare blocks a faster one
+// later in the ring has room for.
+func TestASlowFirstStageDoesNotTakeTheSpareBlocks(t *testing.T) {
+	caps := []Capacity{
+		{PerBlock: 1.5, Overhead: 0}, // the head, and the slowest
+		{PerBlock: 1, Overhead: 0},
+		{PerBlock: 1, Overhead: 0},
+	}
+	// 6 blocks: the best bottleneck is 3, at which the head could hold two and
+	// each fast stage three, eight in all. The two spare blocks belong on the
+	// fast stages (1, 3, 2 costs 6.5 per trip); taken in ring order they would
+	// load the head (2, 3, 1 costs 7) for the same bottleneck.
+	got, ok := Partition(6, caps)
+	if !ok {
+		t.Fatal("no division")
+	}
+	if got[0] != 1 {
+		t.Fatalf("the slow head took %d blocks (%v); the spare belongs on a fast stage", got[0], got)
+	}
+}

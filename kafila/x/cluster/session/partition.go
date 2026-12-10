@@ -10,16 +10,15 @@ import "sort"
 // average. That is the bottleneck objective, and on a chain of contiguous parts
 // it can be solved exactly rather than approximated.
 //
-// # Why exactly, and why contiguous matters
+// # Why exactly, and why the order does not matter here
 //
 // This is the chain-on-chain partitioning problem: a sequence divided into
-// contiguous pieces across processors of differing speed. With the processor
-// order fixed it is polynomial and exactly solvable; allowing the order to
-// change as well makes it NP-complete (Pinar, Tabak and Aykanat, JPDC 2008).
-//
-// That is why the planner decides order separately, from reachability, before
-// coming here. It is not a convenience — it is what keeps this from being a
-// search.
+// contiguous pieces across processors of differing speed (Pinar, Tabak and
+// Aykanat, JPDC 2008). Here every block costs the same on a given machine and
+// every boundary carries the same activations, so a stage's time depends only
+// on how many blocks it holds, never on where it sits in the ring. Placement is
+// therefore independent of the order, and the planner chooses the order
+// separately, from measured edge costs, as a travelling-salesman problem.
 //
 // # Why placing the head is still exact
 //
@@ -252,16 +251,25 @@ func fixed(i int, s Capacity) float64 {
 	return s.Overhead
 }
 
-// fill gives each stage in turn as many blocks as it can hold within the bound,
-// and reports whether every block was placed and every stage got one.
+// fill reports whether a bound admits a division, and returns the one that
+// keeps the total compute per trip lowest among those within it.
 //
-// Greedy is optimal here because the parts are contiguous and taken in order: a
-// stage that could take another block and does not simply forces a later one to
-// take it, and no later stage is helped by that.
+// Feasibility does not depend on the order of the stages: every block costs the
+// same on a given machine, so a stage's time depends only on how many blocks it
+// holds. The bound admits a division exactly when every stage can hold at least
+// one block within it and their capacities together reach the total.
+//
+// Where the capacities exceed the total, the spare blocks could go anywhere
+// without raising the bottleneck, but not without changing the time a token
+// takes round the ring: each block adds PerBlock to its stage. So every stage
+// starts with one block and the rest go to the fastest stages first, which keeps
+// the sum of stage times, and with it the single-user trip, as short as the
+// bound allows. (Giving them to the earliest stages in ring order, as this did
+// before, left the bottleneck unchanged but could load a slow machine where a
+// fast one had room.)
 func fill(blocks int, caps []Capacity, bound float64) ([]int, bool) {
-	out := make([]int, len(caps))
-	left := blocks
-
+	most := make([]int, len(caps))
+	room := 0
 	for i, s := range caps {
 		f := fixed(i, s)
 		if f > bound {
@@ -279,19 +287,35 @@ func fill(blocks int, caps []Capacity, bound float64) ([]int, bool) {
 		} else if m < 0 {
 			return nil, false // cannot hold the indivisible part of this role
 		}
-		// Leave at least one block for each stage still to come, or they end up
-		// holding nothing and are not in the ring at all.
-		if spare := left - (len(caps) - i - 1); n > spare {
-			n = spare
-		}
 		if n < 1 {
-			return nil, false
+			return nil, false // a stage holding nothing is not in the ring
 		}
-		out[i] = n
-		left -= n
+		most[i] = n
+		room += n
 	}
-	if left != 0 {
+	if room < blocks {
 		return nil, false
+	}
+
+	out := make([]int, len(caps))
+	for i := range out {
+		out[i] = 1
+	}
+	left := blocks - len(caps)
+	order := make([]int, len(caps))
+	for i := range order {
+		order[i] = i
+	}
+	// Fastest first; the lower index wins a tie, so the same input always
+	// produces the same plan.
+	sort.SliceStable(order, func(a, b int) bool { return caps[order[a]].PerBlock < caps[order[b]].PerBlock })
+	for _, i := range order {
+		add := most[i] - 1
+		if add > left {
+			add = left
+		}
+		out[i] += add
+		left -= add
 	}
 	return out, true
 }
